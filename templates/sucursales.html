@@ -2,7 +2,7 @@
 {% block main %}
 <section class="wrap space"><div class="tag">Visítanos</div><h1>Nuestras sucursales</h1>
 <div class="grid locations">{% for city,b in branches.items() %}
-<article class="panel"><h2><i class="fa-solid fa-location-dot"></i> {{city}}</h2>
+<article class="panel" id="{{city|lower|replace(' ','-')}}"><h2><i class="fa-solid fa-location-dot"></i> {{city}}</h2>
 <p>{{b[1]}}</p><p><strong>WhatsApp</strong> +591 {{b[0]}}</p>
 <hr><h3>Horarios de atención</h3>
 <p>Lunes a viernes de 09:00 a 13:00 y de {{b[3]}}<br>Sábados de 09:00 a 13:30<br>Domingos, horario no informado</p>

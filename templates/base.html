@@ -15,18 +15,17 @@
 <html lang="es-BO">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{{ nav.get(request.path,'Mi lista de repuestos') }} | Auto Repuestos MAZA Bolivia</title>
+<title>{{ nav.get(request.path,'Lista de mis productos') }} | Auto Repuestos MAZA Bolivia</title>
 <meta name="description" content="Repuestos automotrices por mayor y menor en Cochabamba y Santa Cruz. Busca por código o vehículo y solicita tu cotización con MAZA.">
 <link rel="icon" href="/static/images/logo/maza.png">
-{% for css in ['bootstrap.min','all.min','styles'] %}<link rel="stylesheet" href="/static/css/{{css}}.css">{% endfor %}
-<script src="/static/js/main.js" defer></script>
+{% for css in ['bootstrap.min','all.min','styles'] %}<link rel="stylesheet" href="/static/css/{{css}}.css?v=6">{% endfor %}
+<script src="/static/js/main.js?v=6" defer></script>
 </head>
 <body>
 <header><div class="wrap bar">
-{{logo()}}
+<a href="/" class="brand" aria-label="Auto Repuestos MAZA · Inicio"><img src="/static/images/logo/maza-cabecera.jpg" alt="Auto Repuestos MAZA"></a>
 <nav id="menu">{% for path,label in nav.items() %}<a href="{{path}}" {% if request.path==path %}aria-current="page"{% endif %}>{{label}}</a>{% endfor %}</nav>
-{{social()}}
-<a class="action listLink" href="/lista" aria-label="Mi lista de repuestos"><i class="fa-solid fa-list-check"></i><span>Mi lista de repuestos</span><b id="count">0</b></a>
+<a class="action listLink" href="/lista" title="Lista de mis productos" aria-label="Lista de mis productos"><i class="fa-solid fa-list-check"></i><span>Lista de mis productos</span><b id="count">0</b></a>
 <button id="burger" aria-controls="menu" aria-expanded="false" aria-label="Menú"><i class="fa-solid fa-bars"></i></button>
 </div></header>
 <main>{% block main %}{% endblock %}</main>

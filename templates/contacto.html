@@ -1,7 +1,7 @@
 {% extends 'base.html' %}
 {% block main %}
-<section class="wrap space split"><div><div class="tag">Contacto</div><h1>¿Qué repuesto buscas?</h1>
+<section class="wrap space split contact"><div><div class="tag">Contacto</div><h1>¿Qué repuesto <em>buscas?</em></h1>
 <p>Escríbenos con el código del repuesto o la marca, el modelo y el año de tu vehículo.</p>
-<a class="more" href="/sucursales">Ver direcciones y horarios →</a></div>
+<a class="more" href="/sucursales"><i class="fa-solid fa-location-dot"></i> Ver direcciones y horarios</a></div>
 <div class="panel"><h2>Habla con MAZA</h2>{{choices()}}<hr><h3>Síguenos en redes sociales</h3>{{social()}}</div></section>
 {% endblock %}

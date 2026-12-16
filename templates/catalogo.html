@@ -1,6 +1,6 @@
 {% extends 'base.html' %}
 {% block main %}
-<section class="wrap space">
+<section class="wrap space catalog">
 <div class="tag">Auto Repuestos MAZA</div><h1>Catálogo de repuestos</h1>
 <div class="tabs">{% for c in ['']+categories.keys()|list %}
 <a class="{{'selected' if c==cat}}" href="{{url_for('catalogo',categoria=c)}}">{{c or 'Todos los productos'}}</a>{% endfor %}</div>
@@ -17,7 +17,7 @@
 {% for p in items %}
 <article class="panel product" data-id="{{p.id}}">
 {% if p.imagen %}<img loading="lazy" src="{{p.imagen}}" alt="{{p.nombre}} {{p.codigo}}">{% else %}<div class="missing">Fotografía no disponible</div>{% endif %}
-<small>{{p.categoria}}</small>
+<small>{{p.subcategoria or p.categoria}}</small>
 <h3>{{p.nombre}} {{p.marca}}</h3>
 <b>{{p.codigo}}</b>
 <p>{{p.descripcion or 'Aplicación no indicada'}}</p>
@@ -32,7 +32,7 @@
 <p>{{p.descripcion or 'Descripción no disponible'}}</p>
 <ul>{% for line in p.caracteristicas %}<li>{{line}}</li>{% else %}<li>Sin datos técnicos adicionales</li>{% endfor %}</ul>
 <p>Consulta el precio y la disponibilidad por WhatsApp.</p>
-<small>{{p.archivo}} · Página {{p.pagina}}</small></dialog>
+</dialog>
 </article>
 {% else %}<p>No encontramos repuestos. Prueba con otro código o quita los filtros.</p>{% endfor %}
 </div>

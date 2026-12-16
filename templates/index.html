@@ -2,13 +2,25 @@
 {% block main %}
 <section class="hero"><div class="wrap">
 <div class="tag">Auto Repuestos MAZA</div>
-<h1>CALIDAD QUE<br>MUEVE <em>TU</em><br><em>VEHÍCULO</em></h1>
+<h1>CALIDAD QUE<br>MUEVE TU<br><em>VEHÍCULO</em></h1>
 <p>Importadora y distribuidora de repuestos automotrices. Venta por mayor y menor en Cochabamba y Santa Cruz.</p>
 <div class="actions"><a class="action" href="/catalogo">Explorar catálogo <i class="fa-solid fa-arrow-right"></i></a>
 <button class="action outline" data-quote>{{whatsapp()}} Solicitar cotización</button></div>
 </div></section>
-<section class="wrap space">
-<div class="heading"><h2>Categorías de productos</h2><a class="more" href="/catalogo">Ver catálogo completo <i class="fa-solid fa-arrow-right"></i></a></div>
+<section class="wrap purpose" aria-label="Misión y visión de MAZA">
+  <article>
+    <i class="fa-solid fa-bullseye" aria-hidden="true"></i>
+    <div><h2>Misión</h2>
+    <p>Ayudar a conductores, talleres y tiendas de repuestos a encontrar la pieza adecuada para cada vehículo, con atención personalizada y venta por mayor y menor.</p></div>
+  </article>
+  <article>
+    <i class="fa-solid fa-eye" aria-hidden="true"></i>
+    <div><h2>Visión</h2>
+    <p>Ser una empresa de referencia en Bolivia por la variedad de nuestros repuestos y la confianza que construimos con cada cliente.</p></div>
+  </article>
+</section>
+<section class="wrap space collection">
+<div class="heading"><h2>Explora por categoría</h2><a class="more" href="/catalogo">Ver catálogo completo <i class="fa-solid fa-arrow-right"></i></a></div>
 <div class="grid categories">{% for name,pic in categories.items() %}
 <a class="tile" href="{{url_for('catalogo',categoria=name)}}">{% if pic %}<img src="{{pic}}" alt="{{name}}">{% endif %}<span>{{'Capuchones de bobina' if name=='Capuchones' else name}} <i class="fa-solid fa-arrow-right"></i></span></a>
 {% endfor %}</div></section>

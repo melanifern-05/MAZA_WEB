@@ -95,21 +95,22 @@ window.addEventListener('pageshow', refresh);
 window.addEventListener('storage', refresh);
 refresh();
 
+const greeting = 'Hola, Auto Repuestos MAZA.\n\nLes escribo desde su página web.';
 all('[data-quote]').forEach(btn => btn.onclick = () => {
   if (!one('#rows') && units()) {
     location.href = '/lista';
     return;
   }
-  const lines = entries().map(([id,n]) => {
+  const lines = entries().map(([id,n], index) => {
     const p = products[id];
-    return '📦 ' + [p.nombre,p.marca].filter(Boolean).join(' ') +
+    return (index + 1) + '. ' + [p.nombre,p.marca].filter(Boolean).join(' ') +
       '\nCódigo: ' + p.codigo + '\nCantidad: ' + n + (n === 1 ? ' unidad' : ' unidades');
   });
   all('#quote a').forEach(link => {
-    const msg = ['Hola, Auto Repuestos MAZA. Me gustaría solicitar una cotización' +
+    const msg = [greeting + ' Me gustaría solicitar una cotización' +
       (lines.length ? ' de los siguientes productos:' : '.'), ...lines];
     if (lines.length) msg.push('Total de unidades solicitadas: ' + units() + '.');
-    msg.push('Sucursal: ' + link.dataset.city + '.', 'Por favor, confirmar precios y disponibilidad. Muchas gracias.');
+    msg.push('¿Podrían confirmarme los precios y la disponibilidad? Muchas gracias.');
     link.href = link.href.split('?')[0] + '?text=' + encodeURIComponent(msg.join('\n\n'));
   });
   one('#quote').showModal();
@@ -119,11 +120,10 @@ const form = one('#wholesale');
 if (form) form.onsubmit = event => {
   event.preventDefault();
   const branch = form.elements.sucursal;
-  const lines = ['Hola, Auto Repuestos MAZA. Solicito una cotización por volumen.'];
+  const lines = [greeting + ' Me gustaría solicitar una cotización por volumen.\n'];
   for (const [name, value] of new FormData(form)) {
     if (value.trim() && name !== 'sucursal') lines.push(name + ': ' + value.trim());
   }
-  lines.push('Sucursal: ' + branch.selectedOptions[0].textContent);
   window.open('https://wa.me/591' + branch.value + '?text=' +
     encodeURIComponent(lines.join('\n')), '_blank', 'noopener');
 };
