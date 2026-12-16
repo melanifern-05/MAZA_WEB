@@ -1,0 +1,43 @@
+{% extends 'base.html' %}
+{% block main %}
+<section class="wrap space">
+<div class="tag">Auto Repuestos MAZA</div><h1>Catálogo de repuestos</h1>
+<div class="tabs">{% for c in ['']+categories.keys()|list %}
+<a class="{{'selected' if c==cat}}" href="{{url_for('catalogo',categoria=c)}}">{{c or 'Todos los productos'}}</a>{% endfor %}</div>
+<form id="filters" class="panel" action="/catalogo">
+<input type="hidden" name="categoria" value="{{cat}}">
+<input class="form-control" type="search" name="q" value="{{q}}" aria-label="Buscar repuestos" placeholder="Código, repuesto, marca o modelo…">
+{% for key,label,values,current in [('vehiculo','Todas las marcas de vehículo',cars,car),('tipo','Todos los tipos',types,sub)] %}
+{% if values %}<select class="form-select" name="{{key}}" aria-label="{{label}}"><option value="">{{label}}</option>{% for value in values %}<option {{'selected' if value==current}}>{{value}}</option>{% endfor %}</select>{% endif %}
+{% endfor %}
+<button class="action"><i class="fa-solid fa-magnifying-glass"></i> Buscar</button>
+</form>
+<div class="heading mt-4"><strong>{{total}} {{'resultado' if total==1 else 'resultados'}}</strong><a class="more" href="/catalogo">Limpiar filtros</a></div>
+<div class="grid results">
+{% for p in items %}
+<article class="panel product" data-id="{{p.id}}">
+{% if p.imagen %}<img loading="lazy" src="{{p.imagen}}" alt="{{p.nombre}} {{p.codigo}}">{% else %}<div class="missing">Fotografía no disponible</div>{% endif %}
+<small>{{p.categoria}}</small>
+<h3>{{p.nombre}} {{p.marca}}</h3>
+<b>{{p.codigo}}</b>
+<p>{{p.descripcion or 'Aplicación no indicada'}}</p>
+<div class="technical">{{p.caracteristicas|join(' · ') or 'Sin características adicionales'}}</div>
+<div class="bottom"><div class="heading"><strong>Consultar precio</strong><button class="more detail">Ver detalles</button></div>
+<div class="actions"><input type="number" class="form-control qty" aria-label="Cantidad" min="1" value="1" required>
+<button class="action add"><i class="fa-solid fa-plus"></i> Añadir a mi lista</button></div></div>
+<dialog><button class="closeBox" aria-label="Cerrar">×</button>
+{% if p.imagen %}<img loading="lazy" src="{{p.imagen}}" alt="{{p.codigo}}">{% else %}Fotografía no disponible{% endif %}
+<h2>{{p.nombre}}</h2><b>Código: {{p.codigo}}</b>
+<p>Marca del repuesto: {{p.marca or 'No indicada'}}<br>Vehículos: {{p.vehiculos|join(', ') or 'No especificados'}}</p>
+<p>{{p.descripcion or 'Descripción no disponible'}}</p>
+<ul>{% for line in p.caracteristicas %}<li>{{line}}</li>{% else %}<li>Sin datos técnicos adicionales</li>{% endfor %}</ul>
+<p>Consulta el precio y la disponibilidad por WhatsApp.</p>
+<small>{{p.archivo}} · Página {{p.pagina}}</small></dialog>
+</article>
+{% else %}<p>No encontramos repuestos. Prueba con otro código o quita los filtros.</p>{% endfor %}
+</div>
+{% if pages>1 %}<div class="pager">
+{% if num>1 %}<a href="{{link(num-1)}}" aria-label="Anterior">←</a>{% endif %}
+{% for n in range(1,pages+1) %}{% if n in [1,pages] or (num-n)|abs<=1 %}<a class="{{'selected' if num==n}}" href="{{link(n)}}">{{n}}</a>{% elif (num-n)|abs==2 %}…{% endif %}{% endfor %}
+{% if num<pages %}<a href="{{link(num+1)}}" aria-label="Siguiente">→</a>{% endif %}</div>{% endif %}
+</section>{% endblock %}

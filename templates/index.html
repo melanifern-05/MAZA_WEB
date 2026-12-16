@@ -1,0 +1,22 @@
+{% extends 'base.html' %}
+{% block main %}
+<section class="hero"><div class="wrap">
+<div class="tag">Auto Repuestos MAZA</div>
+<h1>CALIDAD QUE<br>MUEVE <em>TU</em><br><em>VEHÍCULO</em></h1>
+<p>Importadora y distribuidora de repuestos automotrices. Venta por mayor y menor en Cochabamba y Santa Cruz.</p>
+<div class="actions"><a class="action" href="/catalogo">Explorar catálogo <i class="fa-solid fa-arrow-right"></i></a>
+<button class="action outline" data-quote>{{whatsapp()}} Solicitar cotización</button></div>
+</div></section>
+<section class="wrap space">
+<div class="heading"><h2>Categorías de productos</h2><a class="more" href="/catalogo">Ver catálogo completo <i class="fa-solid fa-arrow-right"></i></a></div>
+<div class="grid categories">{% for name,pic in categories.items() %}
+<a class="tile" href="{{url_for('catalogo',categoria=name)}}">{% if pic %}<img src="{{pic}}" alt="{{name}}">{% endif %}<span>{{'Capuchones de bobina' if name=='Capuchones' else name}} <i class="fa-solid fa-arrow-right"></i></span></a>
+{% endfor %}</div></section>
+<section class="dark"><div class="wrap space about"><div><div class="tag">Sobre nosotros</div><h2>Auto Repuestos MAZA</h2></div>
+<p>Auto Repuestos MAZA es una empresa dedicada a la importación y distribución de repuestos automotrices, ofreciendo soluciones para diferentes marcas y modelos de vehículos. Atendemos a clientes particulares, talleres mecánicos, comerciantes y distribuidores, brindando atención especializada en nuestras sucursales de Cochabamba y Santa Cruz.</p></div></section>
+<section class="wrap space"><h2>¿Por qué elegir MAZA?</h2><div class="grid benefits">
+{% for icon,label in [('gears','Variedad de repuestos'),('boxes-stacked','Venta por mayor y menor'),('headset','Atención personalizada'),('car','Diferentes marcas y modelos de vehículos'),('location-dot','Dos sucursales en Bolivia'),('comments','Cotizaciones rápidas mediante WhatsApp')] %}
+<div class="panel"><i class="fa-solid fa-{{icon}}"></i>{{label}}</div>{% endfor %}</div>
+<h2>Marcas de vehículos compatibles</h2>
+<div class="makes">{% for m in ['Toyota','Nissan','Suzuki','Mitsubishi','Mazda','Honda','Hyundai','Subaru','Changan','Renault','Great Wall','JAC','Kia','Geely'] %}<a href="{{url_for('catalogo',vehiculo=m)}}">{{m}}</a>{% endfor %}</div></section>
+{% endblock %}

@@ -1,0 +1,13 @@
+{% extends 'base.html' %}
+{% block main %}
+<section class="wrap space"><div class="tag">Cotización</div><h1>Mi lista de repuestos</h1>
+<script type="application/json" id="products">{{items|tojson}}</script>
+<div id="rows"></div>
+<template id="row"><div class="panel rowItem"><img alt=""><div><h3></h3><b></b></div>
+<input class="form-control qty" type="number" min="1" aria-label="Cantidad" required>
+<button class="more" aria-label="Eliminar repuesto"><i class="fa-solid fa-trash"></i></button></div></template>
+<div id="summary"><div class="heading"><h3>Total de unidades: <span id="units"></span></h3><button id="empty" class="more">Vaciar mi lista</button></div>
+<p>Confirmaremos los precios y la disponibilidad por WhatsApp.</p>
+<button class="action" data-quote>{{whatsapp()}} Solicitar cotización</button></div>
+<a class="more d-inline-block mt-4" href="/catalogo">← Seguir explorando el catálogo</a>
+</section>{% endblock %}

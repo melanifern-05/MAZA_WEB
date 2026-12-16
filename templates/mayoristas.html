@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+{% block main %}
+<section class="wrap space split">
+<div><div class="tag">Mayoristas</div><h1>HAZ CRECER TU NEGOCIO CON <em>MAZA</em></h1>
+<p>Encuentra repuestos automotrices para tu negocio y solicita cotizaciones personalizadas por volumen.</p>
+<p>Atendemos a talleres mecánicos, tiendas de repuestos, distribuidores, comerciantes y clientes mayoristas.</p></div>
+<form class="panel" id="wholesale">
+{% for label in ['Nombre completo','Nombre de la empresa o negocio','Ciudad','Teléfono','Productos de interés','Mensaje adicional'] %}
+<label>{{label}}{% if loop.index>4 %}<textarea rows="2" class="form-control" name="{{label}}" {{'required' if not loop.last}}></textarea>
+{% else %}<input class="form-control" type="{{'tel' if loop.index==4 else 'text'}}" name="{{label}}" required pattern=".*\S.*">{% endif %}</label>
+{% endfor %}
+<label>Sucursal de preferencia<select required class="form-select" name="sucursal"><option value="">Elige una sucursal</option>{% for city,b in branches.items() %}<option value="{{b[0]}}">{{city}}</option>{% endfor %}</select></label>
+<button class="action wa">{{whatsapp()}} Cotizar por WhatsApp</button>
+</form></section>{% endblock %}

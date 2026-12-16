@@ -1,0 +1,11 @@
+{% extends 'base.html' %}
+{% block main %}
+<section class="wrap space"><div class="tag">Visítanos</div><h1>Nuestras sucursales</h1>
+<div class="grid locations">{% for city,b in branches.items() %}
+<article class="panel"><h2><i class="fa-solid fa-location-dot"></i> {{city}}</h2>
+<p>{{b[1]}}</p><p><strong>WhatsApp</strong> +591 {{b[0]}}</p>
+<hr><h3>Horarios de atención</h3>
+<p>Lunes a viernes de 09:00 a 13:00 y de {{b[3]}}<br>Sábados de 09:00 a 13:30<br>Domingos, horario no informado</p>
+<div class="actions"><a class="action" href="https://maps.app.goo.gl/{{b[2]}}" target="_blank" rel="noopener"><i class="fa-solid fa-route"></i> Cómo llegar</a>
+<a class="action wa" href="https://wa.me/591{{b[0]}}" target="_blank" rel="noopener">{{whatsapp()}} Contactar por WhatsApp</a></div></article>
+{% endfor %}</div></section>{% endblock %}

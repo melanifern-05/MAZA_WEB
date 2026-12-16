@@ -1,0 +1,129 @@
+'use strict';
+const one = selector => document.querySelector(selector);
+const all = selector => document.querySelectorAll(selector);
+const key = 'maza.lista.v1';
+const read = () => JSON.parse(localStorage.getItem(key) || '{}');
+let list = read();
+const products = JSON.parse(one('#products')?.textContent || '{}');
+const units = () => Object.values(list).reduce((sum, n) => sum + n, 0);
+const entries = () => Object.entries(list).filter(([id]) => products[id]);
+const update = () => {
+  one('#count').textContent = units();
+  if (one('#units')) one('#units').textContent = units();
+};
+function save() {
+  localStorage.setItem(key, JSON.stringify(list));
+  update();
+}
+function toggle(button, target) {
+  button.onclick = () => {
+    target.hidden = !target.hidden;
+    button.setAttribute('aria-expanded', String(!target.hidden));
+  };
+}
+toggle(one('#chat'), one('#options'));
+one('#burger').onclick = event => {
+  const open = one('#menu').classList.toggle('open');
+  event.currentTarget.setAttribute('aria-expanded', String(open));
+};
+all('#filters select').forEach(s => s.onchange = () => s.form.requestSubmit());
+all('.closeBox').forEach(btn => btn.onclick = () => btn.closest('dialog').close());
+all('dialog').forEach(d => d.onclick = event => {
+  if (event.target === d && !d.matches(':hover')) d.close();
+});
+
+let timer;
+all('.product').forEach(card => {
+  const id = card.dataset.id;
+  card.querySelector('.detail').onclick = () => card.querySelector('dialog').showModal();
+  card.querySelector('.add').onclick = () => {
+    const input = card.querySelector('input');
+    if (!input.reportValidity()) return;
+    list[id] = (list[id] || 0) + input.valueAsNumber;
+    save();
+    one('#notice').hidden = false;
+    clearTimeout(timer);
+    timer = setTimeout(() => one('#notice').hidden = true, 3000);
+  };
+});
+
+function renderList() {
+  const rows = one('#rows');
+  if (!rows) return;
+  rows.replaceChildren();
+  one('#summary').hidden = !entries().length;
+  if (!entries().length) rows.textContent = 'Tu lista está vacía. Añade repuestos desde el catálogo.';
+  for (const [id, n] of entries()) {
+    const product = products[id];
+    const row = one('#row').content.firstElementChild.cloneNode(true);
+    if (product.imagen) row.querySelector('img').src = product.imagen;
+    else row.querySelector('img').replaceWith('Sin foto');
+    row.querySelector('h3').textContent = product.nombre + ' ' + product.marca;
+    row.querySelector('b').textContent = product.codigo;
+    const qty = row.querySelector('input');
+    qty.value = n;
+    qty.oninput = () => {
+      if (!qty.checkValidity()) return;
+      list[id] = qty.valueAsNumber;
+      save();
+    };
+    qty.onchange = () => qty.value = list[id];
+    row.querySelector('button').onclick = () => {
+      delete list[id];
+      save();
+      renderList();
+    };
+    rows.append(row);
+  }
+  one('#empty').onclick = () => {
+    if (!confirm('¿Vaciar tu lista de repuestos?')) return;
+    list = {};
+    save();
+    renderList();
+  };
+}
+function refresh() {
+  list = read();
+  if (one('#rows')) {
+    list = Object.fromEntries(entries());
+    save();
+  }
+  update();
+  renderList();
+}
+window.addEventListener('pageshow', refresh);
+window.addEventListener('storage', refresh);
+refresh();
+
+all('[data-quote]').forEach(btn => btn.onclick = () => {
+  if (!one('#rows') && units()) {
+    location.href = '/lista';
+    return;
+  }
+  const lines = entries().map(([id,n]) => {
+    const p = products[id];
+    return '📦 ' + [p.nombre,p.marca].filter(Boolean).join(' ') +
+      '\nCódigo: ' + p.codigo + '\nCantidad: ' + n + (n === 1 ? ' unidad' : ' unidades');
+  });
+  all('#quote a').forEach(link => {
+    const msg = ['Hola, Auto Repuestos MAZA. Me gustaría solicitar una cotización' +
+      (lines.length ? ' de los siguientes productos:' : '.'), ...lines];
+    if (lines.length) msg.push('Total de unidades solicitadas: ' + units() + '.');
+    msg.push('Sucursal: ' + link.dataset.city + '.', 'Por favor, confirmar precios y disponibilidad. Muchas gracias.');
+    link.href = link.href.split('?')[0] + '?text=' + encodeURIComponent(msg.join('\n\n'));
+  });
+  one('#quote').showModal();
+});
+
+const form = one('#wholesale');
+if (form) form.onsubmit = event => {
+  event.preventDefault();
+  const branch = form.elements.sucursal;
+  const lines = ['Hola, Auto Repuestos MAZA. Solicito una cotización por volumen.'];
+  for (const [name, value] of new FormData(form)) {
+    if (value.trim() && name !== 'sucursal') lines.push(name + ': ' + value.trim());
+  }
+  lines.push('Sucursal: ' + branch.selectedOptions[0].textContent);
+  window.open('https://wa.me/591' + branch.value + '?text=' +
+    encodeURIComponent(lines.join('\n')), '_blank', 'noopener');
+};

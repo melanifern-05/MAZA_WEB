@@ -1,0 +1,42 @@
+{% macro social() %}
+<div class="social">
+<a href="https://www.instagram.com/autorepuestos.maza/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+<a href="https://www.tiktok.com/@auto.repuestos.maza" target="_blank" rel="noopener" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+</div>
+{% endmacro %}
+{% macro whatsapp() %}<i class="fa-brands fa-whatsapp"></i>{% endmacro %}
+{% macro choices() %}
+<div class="choices">{% for city,b in branches.items() %}
+<a class="action wa" href="https://wa.me/591{{b[0]}}" data-city="{{city}}" target="_blank" rel="noopener">{{whatsapp()}} WhatsApp {{city}}</a>
+{% endfor %}</div>
+{% endmacro %}
+{% macro logo() %}<a href="/"><img class="logo" src="/static/images/logo/maza.png" alt="Auto Repuestos MAZA"></a>{% endmacro %}
+<!doctype html>
+<html lang="es-BO">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ nav.get(request.path,'Mi lista de repuestos') }} | Auto Repuestos MAZA Bolivia</title>
+<meta name="description" content="Repuestos automotrices por mayor y menor en Cochabamba y Santa Cruz. Busca por código o vehículo y solicita tu cotización con MAZA.">
+<link rel="icon" href="/static/images/logo/maza.png">
+{% for css in ['bootstrap.min','all.min','styles'] %}<link rel="stylesheet" href="/static/css/{{css}}.css">{% endfor %}
+<script src="/static/js/main.js" defer></script>
+</head>
+<body>
+<header><div class="wrap bar">
+{{logo()}}
+<nav id="menu">{% for path,label in nav.items() %}<a href="{{path}}" {% if request.path==path %}aria-current="page"{% endif %}>{{label}}</a>{% endfor %}</nav>
+{{social()}}
+<a class="action listLink" href="/lista" aria-label="Mi lista de repuestos"><i class="fa-solid fa-list-check"></i><span>Mi lista de repuestos</span><b id="count">0</b></a>
+<button id="burger" aria-controls="menu" aria-expanded="false" aria-label="Menú"><i class="fa-solid fa-bars"></i></button>
+</div></header>
+<main>{% block main %}{% endblock %}</main>
+<footer><div class="wrap">
+<div class="grid foot">
+<div>{{logo()}}<p>Importación y distribución de repuestos automotrices por mayor y menor en Bolivia.</p>{{social()}}</div>
+<div><h3>Explora</h3>{% for path,label in nav.items() %}<a href="{{path}}">{{label}}</a><br>{% endfor %}</div>
+{% for city,b in branches.items() %}<div><h3>{{city}}</h3><p>{{b[1]}}</p><a href="https://wa.me/591{{b[0]}}" target="_blank" rel="noopener">{{whatsapp()}} +591 {{b[0]}}</a></div>{% endfor %}
+</div><hr>© Auto Repuestos MAZA. Todos los derechos reservados.</div></footer>
+<div class="floating"><div hidden id="options">{{choices()}}</div><button id="chat" aria-label="Contactar por WhatsApp" aria-expanded="false">{{whatsapp()}}</button></div>
+<div id="notice" role="status" hidden>Repuesto añadido <a href="/lista">Ver mi lista →</a></div>
+<dialog id="quote"><button class="closeBox" aria-label="Cerrar">×</button><h2>¿A qué sucursal deseas enviar tu solicitud de cotización?</h2>{{choices()}}</dialog>
+</body></html>
