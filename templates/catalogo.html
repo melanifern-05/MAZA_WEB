@@ -1,4 +1,12 @@
 {% extends 'base.html' %}
+{% macro photo(p) %}
+{% if p.imagen %}
+<button type="button" class="photoOpen" aria-haspopup="dialog" aria-label="Ampliar imagen de {{p.nombre}} {{p.codigo}}">
+<img loading="lazy" src="{{p.imagen}}" alt="{{p.nombre}} {{p.codigo}}">
+<span><i class="fa-solid fa-magnifying-glass-plus" aria-hidden="true"></i> Ampliar</span>
+</button>
+{% else %}<div class="missing">Fotografía no disponible</div>{% endif %}
+{% endmacro %}
 {% block main %}
 <section class="wrap space catalog">
 <div class="tag">Auto Repuestos MAZA</div><h1>Catálogo de repuestos</h1>
@@ -16,7 +24,7 @@
 <div class="grid results">
 {% for p in items %}
 <article class="panel product" data-id="{{p.id}}">
-{% if p.imagen %}<img loading="lazy" src="{{p.imagen}}" alt="{{p.nombre}} {{p.codigo}}">{% else %}<div class="missing">Fotografía no disponible</div>{% endif %}
+{{photo(p)}}
 <small>{{p.subcategoria or p.categoria}}</small>
 <h3>{{p.nombre}} {{p.marca}}</h3>
 <b>{{p.codigo}}</b>
@@ -30,7 +38,7 @@
 <div class="actions"><input type="number" class="form-control qty" aria-label="Cantidad" min="1" value="1" required>
 <button class="action add"><i class="fa-solid fa-plus"></i> Añadir a mi lista</button></div></div>
 <dialog><button class="closeBox" aria-label="Cerrar">×</button>
-{% if p.imagen %}<img loading="lazy" src="{{p.imagen}}" alt="{{p.codigo}}">{% else %}Fotografía no disponible{% endif %}
+{{photo(p)}}
 <h2>{{p.nombre}}</h2><b>Código: {{p.codigo}}</b>
 <p>Marca del repuesto: {{p.marca or 'No indicada'}}<br>Vehículos: {{p.vehiculos|join(', ') or 'No especificados'}}</p>
 <p>{{p.descripcion or 'Descripción no disponible'}}</p>
@@ -44,4 +52,11 @@
 {% if num>1 %}<a href="{{link(num-1)}}" aria-label="Anterior">←</a>{% endif %}
 {% for n in range(1,pages+1) %}{% if n in [1,pages] or (num-n)|abs<=1 %}<a class="{{'selected' if num==n}}" href="{{link(n)}}">{{n}}</a>{% elif (num-n)|abs==2 %}…{% endif %}{% endfor %}
 {% if num<pages %}<a href="{{link(num+1)}}" aria-label="Siguiente">→</a>{% endif %}</div>{% endif %}
-</section>{% endblock %}
+</section>
+<dialog id="photoViewer" aria-labelledby="photoTitle">
+<div class="photoBar"><strong id="photoTitle"></strong>
+<button type="button" class="zoomPhoto">2×</button>
+<button type="button" class="closeBox" aria-label="Cerrar imagen" autofocus>×</button></div>
+<div class="photoFrame" tabindex="0"><img alt=""></div>
+</dialog>
+{% endblock %}

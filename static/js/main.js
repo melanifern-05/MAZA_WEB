@@ -35,6 +35,29 @@ all('dialog').forEach(d => d.onclick = event => {
   if (event.target === d && !d.matches(':hover')) d.close();
 });
 
+const viewer = document.querySelector('#photoViewer');
+if (viewer) {
+  const frame = viewer.querySelector('.photoFrame');
+  const image = frame.querySelector('img');
+  const zoom = viewer.querySelector('.zoomPhoto');
+  function setZoom(enlarged) {
+    frame.classList.toggle('enlarged', enlarged);
+    zoom.textContent = enlarged ? '1×' : '2×';
+    zoom.setAttribute('aria-label', enlarged ? 'Ver imagen completa' : 'Ampliar al doble');
+    frame.scrollLeft = (frame.scrollWidth - frame.clientWidth) / 2;
+    frame.scrollTop = (frame.scrollHeight - frame.clientHeight) / 2;
+  }
+  zoom.onclick = image.onclick = () => setZoom(!frame.classList.contains('enlarged'));
+  all('.photoOpen').forEach(button => button.onclick = () => {
+    const source = button.querySelector('img');
+    image.src = source.src;
+    image.alt = source.alt;
+    viewer.querySelector('strong').textContent = source.alt;
+    viewer.showModal();
+    setZoom(false);
+  });
+}
+
 let timer;
 all('.product').forEach(card => {
   const id = card.dataset.id;
@@ -106,8 +129,12 @@ all('[data-quote]').forEach(btn => btn.onclick = () => {
   }
   const lines = entries().map(([id,n], index) => {
     const p = products[id];
-    return (index + 1) + '. ' + [p.nombre,p.marca].filter(Boolean).join(' ') +
-      '\nCódigo: ' + p.codigo + '\nCantidad: ' + n + (n === 1 ? ' unidad' : ' unidades');
+    const name = [p.nombre, p.marca].filter(Boolean).join(' ');
+    return [
+      `*${index + 1}.* ${name}`,
+      `Código: *${p.codigo.trim()}*`,
+      `Cantidad: *${n}* ${n === 1 ? 'unidad' : 'unidades'}`
+    ].join('\n');
   });
   all('#quote a').forEach(link => {
     const msg = [greeting + ' Me gustaría solicitar una cotización' +

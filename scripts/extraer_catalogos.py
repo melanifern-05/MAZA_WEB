@@ -57,6 +57,27 @@ def medidas_manguera(record):
 
 
 def photo(parts, uid):
+    # Segunda fila de mangueras en la página 58. Las dos primeras
+    # fotos están reflejadas y la tercera tiene un giro oblicuo.
+    hoses = ('varios-08-04', 'varios-08-05', 'varios-09-01')
+    if uid in hoses:
+        import math
+        with pymupdf.open(next((ROOT/'catalogos/archivos_pdf').glob('*SEPT 2026.pdf'))) as pdf:
+            blocks = pdf[57].get_text('dict')['blocks']
+            row = sorted((b for b in blocks if b['type'] and 230 < b['bbox'][1] < 255),
+                         key=lambda b: b['bbox'][0])
+            if len(row) != 3:
+                raise ValueError('Revisar la segunda fila de mangueras del PDF')
+            block = row[hoses.index(uid)]
+            a, b, c, d, *_ = block['transform']
+            im = Image.open(io.BytesIO(block['image'])).convert('RGB')
+            if a*d < b*c:
+                im = im.transpose(Image.Transpose.TRANSPOSE if b > 0 else Image.Transpose.TRANSVERSE)
+            else:
+                im = im.rotate(-math.degrees(math.atan2(b, a)), Image.Resampling.BICUBIC,
+                               expand=True, fillcolor='white')
+            im.save(OUT / (uid+'.webp'), quality=96)
+            return '/static/images/productos/'+uid+'.webp'
     if uid == 'varios-08-02':
         # La foto de IH-30005A se incorporó en septiembre de 2026.
         with pymupdf.open(next((ROOT/'catalogos/archivos_pdf').glob('*SEPT 2026.pdf'))) as pdf:
@@ -92,7 +113,15 @@ def photo(parts, uid):
         im = Image.open(io.BytesIO(b['image'])).convert('RGB')
         if b.get('mask'):
             im.putalpha(Image.open(io.BytesIO(b['mask'])).convert('L').resize(im.size))
-        if uid.startswith('sep26-'):
+        if uid.startswith(('bobinas-', 'munones-')):
+            a, b_y, _, scale_y, *_ = b['transform']
+            if abs(b_y) > 1:
+                im = im.transpose(Image.Transpose.ROTATE_270 if b_y > 0 else Image.Transpose.ROTATE_90)
+            elif a < 0 and scale_y < 0:
+                im = im.transpose(Image.Transpose.ROTATE_180)
+            elif a < 0:
+                im = im.transpose(Image.Transpose.FLIP_LEFT_RIGHT)
+        elif uid.startswith('sep26-'):
             # El PDF gira algunas fotos dentro de la ficha.
             a, b_y, *_ = b['transform']
             if abs(b_y)>1:
@@ -100,6 +129,9 @@ def photo(parts, uid):
             elif a<0:
                 im = im.transpose(Image.Transpose.ROTATE_180)
         im = im.resize((round((r-x)*4), round((d-y)*4)), Image.Resampling.LANCZOS)
+        if uid in ('sep26-05-02', 'bobinas-14-05', 'bobinas-15-02') and x > left:
+            # Separar las vistas cuyos recuadros se solapan en el PDF.
+            x = max(part['bbox'][2] for part in parts if part['bbox'][0] == left) + 3
         canvas.paste(im, (round((x-left)*4), round((y-top)*4)), im if im.mode=='RGBA' else None)
     box = ImageChops.invert(canvas.convert('L')).point(lambda v: 255 if v>20 else 0).getbbox()
     if not box:
