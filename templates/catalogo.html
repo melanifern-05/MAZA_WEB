@@ -21,7 +21,11 @@
 <h3>{{p.nombre}} {{p.marca}}</h3>
 <b>{{p.codigo}}</b>
 <p>{{p.descripcion or 'Aplicación no indicada'}}</p>
+{% if p.subcategoria == 'Mangueras' %}
+<div class="hoseSpecs">{% for line in p.caracteristicas %}<div>{{line}}</div>{% endfor %}</div>
+{% else %}
 <div class="technical">{{p.caracteristicas|join(' · ') or 'Sin características adicionales'}}</div>
+{% endif %}
 <div class="bottom"><div class="heading"><strong>Consultar precio</strong><button class="more detail">Ver detalles</button></div>
 <div class="actions"><input type="number" class="form-control qty" aria-label="Cantidad" min="1" value="1" required>
 <button class="action add"><i class="fa-solid fa-plus"></i> Añadir a mi lista</button></div></div>

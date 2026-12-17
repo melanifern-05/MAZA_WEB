@@ -2,7 +2,10 @@
 const one = selector => document.querySelector(selector);
 const all = selector => document.querySelectorAll(selector);
 const key = 'maza.lista.v1';
-const read = () => JSON.parse(localStorage.getItem(key) || '{}');
+const activeIds = new Set(JSON.parse(one('#active-products').textContent));
+const read = () => Object.fromEntries(
+  Object.entries(JSON.parse(localStorage.getItem(key) || '{}')).filter(([id]) => activeIds.has(id))
+);
 let list = read();
 const products = JSON.parse(one('#products')?.textContent || '{}');
 const units = () => Object.values(list).reduce((sum, n) => sum + n, 0);

@@ -24,7 +24,8 @@ branches = {
     'Santa Cruz': ('71028190','Doble Vía La Guardia, entre avenida Cuarto Anillo y calle Jorochito, acera sur.',
                    'im6461uGEgevcZoe9','14:00 a 18:00')
 }
-app.jinja_env.globals.update(nav=nav, branches=branches, categories=categories)
+app.jinja_env.globals.update(nav=nav, branches=branches, categories=categories,
+                            product_ids=[p['id'] for p in products])
 
 
 def normalize(text):

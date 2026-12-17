@@ -263,22 +263,6 @@
     "categoria": "Bobinas",
     "nombre": "Bobina de encendido",
     "subcategoria": "",
-    "codigo": "F01R02A027",
-    "marca": "",
-    "descripcion": "CHEVROLET N300 SECA",
-    "vehiculos": [
-      "Chevrolet"
-    ],
-    "caracteristicas": [],
-    "id": "bobinas-03-07",
-    "imagen": "/static/images/productos/bobinas-03-07.webp",
-    "archivo": "Catálogo BOBINAS 11 de sep .pdf",
-    "pagina": 3
-  },
-  {
-    "categoria": "Bobinas",
-    "nombre": "Bobina de encendido",
-    "subcategoria": "",
     "codigo": "F01R00A045",
     "marca": "",
     "descripcion": "FOTON T3, CHANGAN M80",
@@ -3741,239 +3725,6 @@
     "categoria": "Bujías",
     "nombre": "Bujía",
     "subcategoria": "",
-    "codigo": "BKR5E",
-    "marca": "NGK",
-    "descripcion": "TOYOTA STARLET, COROLLA, TERCEL, CORONA",
-    "vehiculos": [
-      "Toyota"
-    ],
-    "caracteristicas": [
-      "LLAVE: 16 ROSCA: 14",
-      "Nº ELECTRODOS: 1"
-    ],
-    "id": "bujias-04-04",
-    "imagen": "/static/images/productos/bujias-04-04.webp",
-    "archivo": "Catálogo BUJÍAS 27-AGOSTO-2025.pdf",
-    "pagina": 4
-  },
-  {
-    "categoria": "Bujías",
-    "nombre": "Bujía",
-    "subcategoria": "",
-    "codigo": "BKR6EKB-11",
-    "marca": "NGK",
-    "descripcion": "TOYOTA STARLET, COROLLA, TERCEL, CORONA GAS/GASOLINA",
-    "vehiculos": [
-      "Toyota"
-    ],
-    "caracteristicas": [
-      "LLAVE: 16 ROSCA: 14",
-      "Nº ELECTRODOS: 2"
-    ],
-    "id": "bujias-04-05",
-    "imagen": "/static/images/productos/bujias-04-05.webp",
-    "archivo": "Catálogo BUJÍAS 27-AGOSTO-2025.pdf",
-    "pagina": 4
-  },
-  {
-    "categoria": "Bujías",
-    "nombre": "Bujía",
-    "subcategoria": "",
-    "codigo": "BKUR6ET",
-    "marca": "NGK",
-    "descripcion": "TOYOTA COROLLA / VOLKSWAGEN GOLF, VARIANT/ AUDI 4X4",
-    "vehiculos": [
-      "Audi",
-      "Toyota",
-      "Volkswagen"
-    ],
-    "caracteristicas": [
-      "LLAVE: 16 ROSCA: 14",
-      "Nº ELECTRODOS: 3"
-    ],
-    "id": "bujias-04-06",
-    "imagen": "/static/images/productos/bujias-04-06.webp",
-    "archivo": "Catálogo BUJÍAS 27-AGOSTO-2025.pdf",
-    "pagina": 4
-  },
-  {
-    "categoria": "Bujías",
-    "nombre": "Bujía",
-    "subcategoria": "",
-    "codigo": "BKR6EGP",
-    "marca": "NGK",
-    "descripcion": "PLATINADA G-POWER",
-    "vehiculos": [],
-    "caracteristicas": [
-      "LLAVE: 16 ROSCA: 14",
-      "Nº ELECTRODOS: G POWER"
-    ],
-    "id": "bujias-05-01",
-    "imagen": "/static/images/productos/bujias-05-01.webp",
-    "archivo": "Catálogo BUJÍAS 27-AGOSTO-2025.pdf",
-    "pagina": 5
-  },
-  {
-    "categoria": "Bujías",
-    "nombre": "Bujía",
-    "subcategoria": "",
-    "codigo": "BKR5EIX",
-    "marca": "NGK",
-    "descripcion": "IRIDIUM (ALTERNATIVO BKR6EIX )",
-    "vehiculos": [],
-    "caracteristicas": [
-      "LLAVE: 16 ROSCA: 14",
-      "Nº ELECTRODOS: IRIDIUM"
-    ],
-    "id": "bujias-05-02",
-    "imagen": "/static/images/productos/bujias-05-02.webp",
-    "archivo": "Catálogo BUJÍAS 27-AGOSTO-2025.pdf",
-    "pagina": 5
-  },
-  {
-    "categoria": "Bujías",
-    "nombre": "Bujía",
-    "subcategoria": "",
-    "codigo": "BPR5EY",
-    "marca": "NGK",
-    "descripcion": "ROSCA CORTA",
-    "vehiculos": [],
-    "caracteristicas": [
-      "LLAVE: 21 ROSCA: 14",
-      "Nº ELECTRODOS: 1"
-    ],
-    "id": "bujias-05-03",
-    "imagen": "/static/images/productos/bujias-05-03.webp",
-    "archivo": "Catálogo BUJÍAS 27-AGOSTO-2025.pdf",
-    "pagina": 5
-  },
-  {
-    "categoria": "Bujías",
-    "nombre": "Bujía",
-    "subcategoria": "",
-    "codigo": "BPR6EIX",
-    "marca": "NGK",
-    "descripcion": "ROSCA CORTA",
-    "vehiculos": [],
-    "caracteristicas": [
-      "LLAVE: 21 ROSCA: 14",
-      "Nº ELECTRODOS: IRIDIUM"
-    ],
-    "id": "bujias-05-04",
-    "imagen": "/static/images/productos/bujias-05-04.webp",
-    "archivo": "Catálogo BUJÍAS 27-AGOSTO-2025.pdf",
-    "pagina": 5
-  },
-  {
-    "categoria": "Bujías",
-    "nombre": "Bujía",
-    "subcategoria": "",
-    "codigo": "LFR5A-11",
-    "marca": "NGK",
-    "descripcion": "ROSCA LARGA NISSAN INFINITI, PATHFINDER, SENTRA, MURANO, QUEST, TITAN, X-TERRA, VQ35DE,QR25DE, VK56DE, VQ40DE / RENAULT (ROSCA LARGA)",
-    "vehiculos": [
-      "Nissan",
-      "Renault"
-    ],
-    "caracteristicas": [
-      "LLAVE: 16 ROSCA: 14",
-      "Nº ELECTRODOS: 1"
-    ],
-    "id": "bujias-05-05",
-    "imagen": "/static/images/productos/bujias-05-05.webp",
-    "archivo": "Catálogo BUJÍAS 27-AGOSTO-2025.pdf",
-    "pagina": 5
-  },
-  {
-    "categoria": "Bujías",
-    "nombre": "Bujía",
-    "subcategoria": "",
-    "codigo": "LFR5AIX-11",
-    "marca": "NGK",
-    "descripcion": "ROSCA LARGA NISSAN INFINITI, PATHFINDER, SENTRA, MURANO, QUEST, TITAN, X-TERRA, VQ35DE,QR25DE, VK56DE, VQ40DE / RENAULT (ROSCA LARGA)",
-    "vehiculos": [
-      "Nissan",
-      "Renault"
-    ],
-    "caracteristicas": [
-      "LLAVE: 16 ROSCA: 14",
-      "Nº ELECTRODOS: IRIDIUM"
-    ],
-    "id": "bujias-05-06",
-    "imagen": "/static/images/productos/bujias-05-06.webp",
-    "archivo": "Catálogo BUJÍAS 27-AGOSTO-2025.pdf",
-    "pagina": 5
-  },
-  {
-    "categoria": "Bujías",
-    "nombre": "Bujía",
-    "subcategoria": "",
-    "codigo": "DCPR7EA",
-    "marca": "NGK",
-    "descripcion": "SUZUKI ALTO,CARRY,WAGON,CHEVROLET N300, MITSUBISHI, TOYOTA, FIAT (ROSCA CORTA)",
-    "vehiculos": [
-      "Chevrolet",
-      "Fiat",
-      "Mitsubishi",
-      "Suzuki",
-      "Toyota"
-    ],
-    "caracteristicas": [
-      "LLAVE: 16 ROSCA: 12",
-      "Nº ELECTRODOS: 1"
-    ],
-    "id": "bujias-06-01",
-    "imagen": "/static/images/productos/bujias-06-01.webp",
-    "archivo": "Catálogo BUJÍAS 27-AGOSTO-2025.pdf",
-    "pagina": 6
-  },
-  {
-    "categoria": "Bujías",
-    "nombre": "Bujía",
-    "subcategoria": "",
-    "codigo": "DCPR7EIX",
-    "marca": "NGK",
-    "descripcion": "SUZUKI ALTO, CARRY, WAGON, CHEVROLET, MITSUBISHI, TOYOTA, FIAT (ROSCA CORTA)",
-    "vehiculos": [
-      "Chevrolet",
-      "Fiat",
-      "Mitsubishi",
-      "Suzuki",
-      "Toyota"
-    ],
-    "caracteristicas": [
-      "LLAVE: 16 ROSCA: 12",
-      "Nº ELECTRODOS: IRIDIUM"
-    ],
-    "id": "bujias-06-02",
-    "imagen": "/static/images/productos/bujias-06-02.webp",
-    "archivo": "Catálogo BUJÍAS 27-AGOSTO-2025.pdf",
-    "pagina": 6
-  },
-  {
-    "categoria": "Bujías",
-    "nombre": "Bujía",
-    "subcategoria": "",
-    "codigo": "LZKR6B",
-    "marca": "NGK",
-    "descripcion": "ROSCA DELGADA LARGA/HYUNDAI ELANTRA, ACCENT/KIA RIO, SOUL (ROSCA LARGA)",
-    "vehiculos": [
-      "Hyundai",
-      "Kia"
-    ],
-    "caracteristicas": [
-      "LLAVE: 16 ROSCA: 12",
-      "Nº ELECTRODOS: 1"
-    ],
-    "id": "bujias-06-03",
-    "imagen": "/static/images/productos/bujias-06-03.webp",
-    "archivo": "Catálogo BUJÍAS 27-AGOSTO-2025.pdf",
-    "pagina": 6
-  },
-  {
-    "categoria": "Bujías",
-    "nombre": "Bujía",
-    "subcategoria": "",
     "codigo": "B7RTC-9",
     "marca": "TORCH",
     "descripcion": "AUTOS CHINOS, ROSCA FINA 10MM (ROSCA CORTA)",
@@ -4154,25 +3905,6 @@
     ],
     "id": "bujias-08-02",
     "imagen": "/static/images/productos/bujias-08-02.webp",
-    "archivo": "Catálogo BUJÍAS 27-AGOSTO-2025.pdf",
-    "pagina": 8
-  },
-  {
-    "categoria": "Bujías",
-    "nombre": "Bujía",
-    "subcategoria": "",
-    "codigo": "KL6RTC",
-    "marca": "TORCH",
-    "descripcion": "BUJIA JAC S2/S3 DONGFENG, BAIC, BRILLANCE (ROSCA CORTA)",
-    "vehiculos": [
-      "Baic",
-      "Brilliance",
-      "Dongfeng",
-      "JAC"
-    ],
-    "caracteristicas": [],
-    "id": "bujias-08-03",
-    "imagen": "",
     "archivo": "Catálogo BUJÍAS 27-AGOSTO-2025.pdf",
     "pagina": 8
   },
@@ -4871,23 +4603,6 @@
     "imagen": "/static/images/productos/capuchones-07-09.webp",
     "archivo": "Catálogo CAPUCHONES 27-AGOSTO-2025.pdf",
     "pagina": 7
-  },
-  {
-    "categoria": "Capuchones",
-    "nombre": "Capuchón de bobina",
-    "subcategoria": "",
-    "codigo": "CBH-006",
-    "marca": "",
-    "descripcion": "HYUNDAI: XG300, XG350 // KIA: SORENTO",
-    "vehiculos": [
-      "Hyundai",
-      "Kia"
-    ],
-    "caracteristicas": [],
-    "id": "capuchones-08-01",
-    "imagen": "",
-    "archivo": "Catálogo CAPUCHONES 27-AGOSTO-2025.pdf",
-    "pagina": 8
   },
   {
     "categoria": "Capuchones",
@@ -7714,3761 +7429,6 @@
     "categoria": "Filtros de aire",
     "nombre": "Filtro de aire",
     "subcategoria": "",
-    "codigo": "11090140-B0100",
-    "marca": "",
-    "descripcion": "Baic Kembo M20 minivan chino",
-    "vehiculos": [
-      "Baic"
-    ],
-    "caracteristicas": [
-      "LARGO 300 mm",
-      "ANCHO 190 mm",
-      "ALTURA 38 mm",
-      "ORIGINALES 11090140-B0100"
-    ],
-    "id": "filtros-02-01",
-    "imagen": "/static/images/productos/filtros-02-01.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 2
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "A00031477",
-    "marca": "",
-    "descripcion": "Baic X35 M60 15",
-    "vehiculos": [
-      "Baic"
-    ],
-    "caracteristicas": [
-      "LARGO 277.5 mm",
-      "ANCHO 177.5 mm",
-      "ALTURA 56 mm",
-      "ORIGINALES A00031477"
-    ],
-    "id": "filtros-02-02",
-    "imagen": "/static/images/productos/filtros-02-02.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 2
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "IHA-0025/5",
-    "marca": "",
-    "descripcion": "Brilliance V3 1.5 Turbo",
-    "vehiculos": [
-      "Brilliance"
-    ],
-    "caracteristicas": [
-      "LARGO 257 mm",
-      "ANCHO 157 mm",
-      "ALTURA 47 mm",
-      "ORIGINALES 5481025-5"
-    ],
-    "id": "filtros-02-03",
-    "imagen": "/static/images/productos/filtros-02-03.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 2
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "3480924-6",
-    "marca": "",
-    "descripcion": "Brilliance V5 1,5 16",
-    "vehiculos": [
-      "Brilliance"
-    ],
-    "caracteristicas": [
-      "LARGO 252 mm",
-      "ANCHO 173 mm",
-      "ALTURA 43 mm",
-      "ORIGINALES 3480924-6"
-    ],
-    "id": "filtros-02-04",
-    "imagen": "/static/images/productos/filtros-02-04.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 2
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "4280925-5",
-    "marca": "",
-    "descripcion": "Brilliance H220 H230 V3 Carro Chino con malla y esponja",
-    "vehiculos": [
-      "Brilliance"
-    ],
-    "caracteristicas": [
-      "LARGO 252 mm",
-      "ANCHO 160 mm",
-      "ALTURA 40 mm",
-      "ORIGINALES 4280925-5"
-    ],
-    "id": "filtros-02-05",
-    "imagen": "/static/images/productos/filtros-02-05.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 2
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "47060615",
-    "marca": "",
-    "descripcion": "BYD F0 80 Jac Hyundai Sonata BYDLK-8101014",
-    "vehiculos": [
-      "BYD",
-      "Hyundai",
-      "JAC"
-    ],
-    "caracteristicas": [
-      "LARGO 222 mm",
-      "ANCHO 163 mm",
-      "ALTURA 40 mm",
-      "ORIGINALES 47060615"
-    ],
-    "id": "filtros-03-01",
-    "imagen": "/static/images/productos/filtros-03-01.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 3
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "50016901",
-    "marca": "",
-    "descripcion": "MG (Saic)51.5 12 Roewe",
-    "vehiculos": [
-      "MG"
-    ],
-    "caracteristicas": [
-      "LARGO 236 mm",
-      "ANCHO 192 mm",
-      "ALTURA 48 mm",
-      "ORIGINALES 30025813"
-    ],
-    "id": "filtros-03-02",
-    "imagen": "/static/images/productos/filtros-03-02.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 3
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "9674725580",
-    "marca": "",
-    "descripcion": "Citroen Elyses 1.2 01,,03 Cctus 2.0 14",
-    "vehiculos": [
-      "Citroën"
-    ],
-    "caracteristicas": [
-      "LARGO 240 mm",
-      "ANCHO 121 mm",
-      "ALTURA 58 mm",
-      "ORIGINALES 96 747 255 80"
-    ],
-    "id": "filtros-03-03",
-    "imagen": "/static/images/productos/filtros-03-03.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 3
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "9805552080",
-    "marca": "",
-    "descripcion": "Citroen Cactus C4 1.2L 14 Peugeot 308 1.2L 14",
-    "vehiculos": [
-      "Citroën",
-      "Peugeot"
-    ],
-    "caracteristicas": [
-      "LARGO 351 mm",
-      "ANCHO 136 mm",
-      "ALTURA 44 mm",
-      "ORIGINALES 96 783 359 80"
-    ],
-    "id": "filtros-03-04",
-    "imagen": "/static/images/productos/filtros-03-04.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 3
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "1109120-VC04",
-    "marca": "",
-    "descripcion": "Chana Dongfeng (13780.82J00I)",
-    "vehiculos": [
-      "Chana",
-      "Dongfeng"
-    ],
-    "caracteristicas": [
-      "LARGO 227 mm",
-      "ANCHO 198 mm",
-      "ALTURA 50 mm",
-      "ORIGINALES 1109120-VC04"
-    ],
-    "id": "filtros-03-05",
-    "imagen": "/static/images/productos/filtros-03-05.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 3
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "1109100-C01-03",
-    "marca": "",
-    "descripcion": "Changan Benben",
-    "vehiculos": [
-      "Changan"
-    ],
-    "caracteristicas": [
-      "LARGO 260 mm",
-      "ANCHO 230 mm",
-      "ALTURA 54 mm",
-      "ORIGINALES 1109100-C01-03"
-    ],
-    "id": "filtros-04-01",
-    "imagen": "/static/images/productos/filtros-04-01.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 4
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "1109013-H01",
-    "marca": "",
-    "descripcion": "Changan CS75 2.0L",
-    "vehiculos": [
-      "Changan"
-    ],
-    "caracteristicas": [
-      "LARGO 253 mm",
-      "ANCHO 137 mm",
-      "ALTURA 59 mm",
-      "ORIGINALES 1109013-H01"
-    ],
-    "id": "filtros-04-02",
-    "imagen": "/static/images/productos/filtros-04-02.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 4
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "1109013-M01",
-    "marca": "",
-    "descripcion": "Changhe CS75 Chanan",
-    "vehiculos": [
-      "Changhe"
-    ],
-    "caracteristicas": [
-      "LARGO 282 mm",
-      "ANCHO 234 mm",
-      "ALTURA 50 mm",
-      "ORIGINALES 1109013-M01"
-    ],
-    "id": "filtros-04-03",
-    "imagen": "/static/images/productos/filtros-04-03.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 4
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "1109013-U02",
-    "marca": "",
-    "descripcion": "Changan CX70 1.6L 17 20",
-    "vehiculos": [
-      "Changan"
-    ],
-    "caracteristicas": [
-      "LARGO 272 mm",
-      "ANCHO 172 mm",
-      "ALTURA 57 mm",
-      "ORIGINALES 17801-0D060"
-    ],
-    "id": "filtros-04-04",
-    "imagen": "/static/images/productos/filtros-04-04.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 4
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "1109190-CR01",
-    "marca": "",
-    "descripcion": "Changan Chana Unit-K 24",
-    "vehiculos": [
-      "Chana",
-      "Changan"
-    ],
-    "caracteristicas": [
-      "LARGO 255 mm",
-      "ANCHO 185 mm",
-      "ALTURA 55 mm",
-      "ORIGINALES 1109013-W01"
-    ],
-    "id": "filtros-04-05",
-    "imagen": "/static/images/productos/filtros-04-05.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 4
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "1109013-W01",
-    "marca": "",
-    "descripcion": "Changan CS35",
-    "vehiculos": [
-      "Changan"
-    ],
-    "caracteristicas": [
-      "LARGO 255 mm",
-      "ANCHO 185 mm",
-      "ALTURA 55 mm",
-      "ORIGINALES 1109013-W01"
-    ],
-    "id": "filtros-04-06",
-    "imagen": "/static/images/productos/filtros-04-06.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 4
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "1109013-Y01/ Y01S",
-    "marca": "",
-    "descripcion": "Changan Van Turismo Lada moder c/malla y esponja",
-    "vehiculos": [
-      "Changan",
-      "Lada"
-    ],
-    "caracteristicas": [
-      "LARGO 215 mm",
-      "ANCHO 210 mm",
-      "ALTURA 52 mm",
-      "ORIGINALES 1109013-Y01"
-    ],
-    "id": "filtros-05-01",
-    "imagen": "/static/images/productos/filtros-05-01.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 5
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "1109190-BK01",
-    "marca": "",
-    "descripcion": "Changan X70A 1.5L Honor S 1.5L con malla y esponja",
-    "vehiculos": [
-      "Changan"
-    ],
-    "caracteristicas": [
-      "LARGO 243 mm",
-      "ANCHO 198 mm",
-      "ALTURA 57 mm",
-      "ORIGINALES 1109190-BK01"
-    ],
-    "id": "filtros-05-02",
-    "imagen": "/static/images/productos/filtros-05-02.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 5
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "IHA-BQ01",
-    "marca": "",
-    "descripcion": "Changan CS35 Plus 21  camioneta",
-    "vehiculos": [
-      "Changan"
-    ],
-    "caracteristicas": [
-      "LARGO 240 mm",
-      "ANCHO 182 mm",
-      "ALTURA 56 mm",
-      "ORIGINALES 1109190-BQ01"
-    ],
-    "id": "filtros-05-03",
-    "imagen": "/static/images/productos/filtros-05-03.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 5
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "1109013-G03 / 1109190-BE01",
-    "marca": "",
-    "descripcion": "Changan CS15 SUV JL473QF CHANGAN NEW VAN 1.5 JL473Q con malla y esponja",
-    "vehiculos": [
-      "Changan"
-    ],
-    "caracteristicas": [
-      "LARGO 241 mm",
-      "ANCHO 141 mm",
-      "ALTURA 67 mm",
-      "1109013-G03",
-      "ORIGINALES",
-      "DA-129"
-    ],
-    "id": "filtros-05-04",
-    "imagen": "/static/images/productos/filtros-05-04.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 5
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "IHA-BS01 /1109190-BS01",
-    "marca": "",
-    "descripcion": "Changan Alsvin",
-    "vehiculos": [
-      "Changan"
-    ],
-    "caracteristicas": [
-      "LARGO 236 mm",
-      "ANCHO 179 mm",
-      "ALTURA 58 mm",
-      "ORIGINALES IHA-BS01"
-    ],
-    "id": "filtros-05-05",
-    "imagen": "/static/images/productos/filtros-05-05.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 5
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "IHA-BU02",
-    "marca": "",
-    "descripcion": "1109190-BU02 Hunter Pick Up F70",
-    "vehiculos": [
-      "Changan"
-    ],
-    "caracteristicas": [
-      "LARGO 320 mm",
-      "ANCHO 225 mm",
-      "ALTURA 60 mm",
-      "1109190-BU02",
-      "ORIGINALES",
-      "PC201012-0501"
-    ],
-    "id": "filtros-05-06",
-    "imagen": "/static/images/productos/filtros-05-06.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 5
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "IHA-BU101",
-    "marca": "",
-    "descripcion": "CHANGAN HUNTER 2.0 PLUS 2023",
-    "vehiculos": [
-      "Changan"
-    ],
-    "caracteristicas": [
-      "LARGO 308 mm",
-      "ANCHO 242 mm",
-      "ALTURA 58 mm",
-      "ORIGINALES 1109108-BU101"
-    ],
-    "id": "filtros-06-01",
-    "imagen": "/static/images/productos/filtros-06-01.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 6
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "1109100-DS01L / ( 1109013-J02)",
-    "marca": "",
-    "descripcion": "Changan 4500",
-    "vehiculos": [
-      "Changan"
-    ],
-    "caracteristicas": [
-      "LARGO 270 mm",
-      "ANCHO 165 mm",
-      "ALTURA 50 mm",
-      "ORIGINALES 1109100-DS01L"
-    ],
-    "id": "filtros-06-02",
-    "imagen": "/static/images/productos/filtros-06-02.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 6
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "IHA-PT01",
-    "marca": "",
-    "descripcion": "CHANGAN X7 SUV CAMIONETA MODERNO 2023-UP",
-    "vehiculos": [
-      "Changan"
-    ],
-    "caracteristicas": [
-      "LARGO -",
-      "ANCHO -",
-      "ALTURA -",
-      "ORIGINALES -"
-    ],
-    "id": "filtros-06-03",
-    "imagen": "/static/images/productos/filtros-06-03.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 6
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "1109013-V01",
-    "marca": "",
-    "descripcion": "Changhe 1.5 c/ malla y esponja",
-    "vehiculos": [
-      "Changhe"
-    ],
-    "caracteristicas": [
-      "LARGO 238 mm",
-      "ANCHO 139 mm",
-      "ALTURA 64 mm",
-      "17801-77050",
-      "ORIGINALES",
-      "17801-AZC03"
-    ],
-    "id": "filtros-06-04",
-    "imagen": "/static/images/productos/filtros-06-04.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 6
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "13780-DF7200",
-    "marca": "",
-    "descripcion": "Changhe Baic H2 Suzuki",
-    "vehiculos": [
-      "Baic",
-      "Changhe",
-      "Suzuki"
-    ],
-    "caracteristicas": [
-      "LARGO 280 mm",
-      "ANCHO 168 mm",
-      "ALTURA 33 mm",
-      "ORIGINALES 13780-DF7200"
-    ],
-    "id": "filtros-06-05",
-    "imagen": "/static/images/productos/filtros-06-05.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 6
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "A11-1109111DA",
-    "marca": "",
-    "descripcion": "Chery A3 1,6L 10 15",
-    "vehiculos": [
-      "Chery"
-    ],
-    "caracteristicas": [
-      "LARGO 272 mm",
-      "ANCHO 179 mm",
-      "ALTURA 47 mm",
-      "ORIGINALES A11-1109111DA"
-    ],
-    "id": "filtros-07-01",
-    "imagen": "/static/images/productos/filtros-07-01.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 7
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "A13-1109111FA",
-    "marca": "",
-    "descripcion": "Fulwin Saloon 1.5 04 06",
-    "vehiculos": [
-      "Chery"
-    ],
-    "caracteristicas": [
-      "LARGO 292 mm",
-      "ANCHO 211 mm",
-      "ALTURA 42 mm",
-      "A13-1109111-FA",
-      "ORIGINALES",
-      "FA-91111"
-    ],
-    "id": "filtros-07-02",
-    "imagen": "/static/images/productos/filtros-07-02.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 7
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "A21-1109111",
-    "marca": "",
-    "descripcion": "Tiggo DR 1.8 09 12",
-    "vehiculos": [
-      "Chery"
-    ],
-    "caracteristicas": [
-      "LARGO 245 mm",
-      "ANCHO 218 mm",
-      "ALTURA 42 mm",
-      "ORIGINALES A21-1109111"
-    ],
-    "id": "filtros-07-03",
-    "imagen": "/static/images/productos/filtros-07-03.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 7
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "J52-1109111/1109102-K00",
-    "marca": "",
-    "descripcion": "Chery E3 13",
-    "vehiculos": [
-      "Chery"
-    ],
-    "caracteristicas": [
-      "LARGO 257 mm",
-      "ANCHO 167 mm",
-      "ALTURA 56 mm",
-      "ORIGINALES J52-1109111"
-    ],
-    "id": "filtros-07-04",
-    "imagen": "/static/images/productos/filtros-07-04.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 7
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "J60-1109111AB",
-    "marca": "",
-    "descripcion": "Chery Arrizo 5 20",
-    "vehiculos": [
-      "Chery"
-    ],
-    "caracteristicas": [
-      "LARGO 272 mm",
-      "ANCHO 186 mm",
-      "ALTURA 49 mm",
-      "ORIGINALES J60-1109111AB"
-    ],
-    "id": "filtros-07-05",
-    "imagen": "/static/images/productos/filtros-07-05.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 7
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "J62-1109111",
-    "marca": "",
-    "descripcion": "Chery Tiggo 5 2.0",
-    "vehiculos": [
-      "Chery"
-    ],
-    "caracteristicas": [
-      "LARGO 218 mm",
-      "ANCHO 198 mm",
-      "ALTURA 58 mm",
-      "ORIGINALES J62-1109111"
-    ],
-    "id": "filtros-07-06",
-    "imagen": "/static/images/productos/filtros-07-06.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 7
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "J69-1109111",
-    "marca": "",
-    "descripcion": "Chery Tiggo 2 17 18",
-    "vehiculos": [
-      "Chery"
-    ],
-    "caracteristicas": [
-      "LARGO 264 mm",
-      "ANCHO 167 mm",
-      "ALTURA 49 mm",
-      "ORIGINALES J69-1109111"
-    ],
-    "id": "filtros-08-01",
-    "imagen": "/static/images/productos/filtros-08-01.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 8
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "IHA-006",
-    "marca": "",
-    "descripcion": "Chery New Tiggo 2 Pro 2021",
-    "vehiculos": [
-      "Chery"
-    ],
-    "caracteristicas": [
-      "LARGO 205 mm",
-      "ANCHO 165 mm",
-      "ALTURA 65 mm",
-      "ORIGINALES IHA-006"
-    ],
-    "id": "filtros-08-02",
-    "imagen": "/static/images/productos/filtros-08-02.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 8
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "IHA-KU00A / 1109110XKU00A",
-    "marca": "",
-    "descripcion": "Chery Tiggo 7 Haval H7",
-    "vehiculos": [
-      "Chery",
-      "Haval"
-    ],
-    "caracteristicas": [
-      "LARGO 325 mm",
-      "ANCHO 181 mm",
-      "ALTURA 70 mm",
-      "ORIGINALES IHA-KU00A"
-    ],
-    "id": "filtros-08-03",
-    "imagen": "/static/images/productos/filtros-08-03.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 8
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "T11-1109111 LA",
-    "marca": "",
-    "descripcion": "Chery Tiggo 1.6 2011",
-    "vehiculos": [
-      "Chery"
-    ],
-    "caracteristicas": [
-      "LARGO 264 mm",
-      "ANCHO 194 mm",
-      "ALTURA 46 mm",
-      "ORIGINALES T11-1109111LA"
-    ],
-    "id": "filtros-08-04",
-    "imagen": "/static/images/productos/filtros-08-04.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 8
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "T11-1109111",
-    "marca": "",
-    "descripcion": "CHERY TIGGO 2.0 MOD. 2006 - UP",
-    "vehiculos": [
-      "Chery"
-    ],
-    "caracteristicas": [
-      "LARGO -",
-      "ANCHO -",
-      "ALTURA -",
-      "ORIGINALES -"
-    ],
-    "id": "filtros-08-05",
-    "imagen": "/static/images/productos/filtros-08-05.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 8
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "T11-1109111-AC",
-    "marca": "",
-    "descripcion": "Chery Tiggo 2015",
-    "vehiculos": [
-      "Chery"
-    ],
-    "caracteristicas": [
-      "LARGO 260 mm",
-      "ANCHO 194 mm",
-      "ALTURA 45 mm",
-      "ORIGINALES T11-1109111-AC"
-    ],
-    "id": "filtros-08-06",
-    "imagen": "/static/images/productos/filtros-08-06.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 8
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "T21-1109111",
-    "marca": "",
-    "descripcion": "T21.8106011 Cherry Tiggo 7",
-    "vehiculos": [
-      "Chery"
-    ],
-    "caracteristicas": [
-      "LARGO - mm",
-      "ANCHO - mm",
-      "ALTURA - mm",
-      "ORIGINALES IHC-T21"
-    ],
-    "id": "filtros-09-01",
-    "imagen": "/static/images/productos/filtros-09-01.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 9
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "Q21-1109111",
-    "marca": "",
-    "descripcion": "Cherry QQ22 (91736122)",
-    "vehiculos": [
-      "Chery"
-    ],
-    "caracteristicas": [
-      "LARGO 241 mm",
-      "ANCHO 187 mm",
-      "ALTURA 37 mm",
-      "ORIGINALES Q21-1109111"
-    ],
-    "id": "filtros-09-02",
-    "imagen": "/static/images/productos/filtros-09-02.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 9
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "S18B-110911",
-    "marca": "",
-    "descripcion": "CHERY QQ 520",
-    "vehiculos": [
-      "Chery"
-    ],
-    "caracteristicas": [
-      "LARGO -",
-      "ANCHO -",
-      "ALTURA -",
-      "ORIGINALES -"
-    ],
-    "id": "filtros-09-03",
-    "imagen": "/static/images/productos/filtros-09-03.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 9
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "25899727",
-    "marca": "",
-    "descripcion": "Equinox 2.4 10  Terrain V6 15",
-    "vehiculos": [
-      "Chevrolet"
-    ],
-    "caracteristicas": [
-      "LARGO 278 mm",
-      "ANCHO 224.5 mm",
-      "ALTURA 51.5 mm",
-      "ORIGINALES 25899727"
-    ],
-    "id": "filtros-09-04",
-    "imagen": "/static/images/productos/filtros-09-04.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 9
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "IHA-79657",
-    "marca": "",
-    "descripcion": "Ertiga 1.4 1 18",
-    "vehiculos": [
-      "Chevrolet"
-    ],
-    "caracteristicas": [
-      "LARGO 269 mm",
-      "ANCHO 205 mm",
-      "ALTURA 42 mm",
-      "ORIGINALES 23289657"
-    ],
-    "id": "filtros-09-05",
-    "imagen": "/static/images/productos/filtros-09-05.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 9
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "IHA-96275 / 92196275",
-    "marca": "",
-    "descripcion": "New Ertiga 19 20 con esponja y malla",
-    "vehiculos": [
-      "Chevrolet"
-    ],
-    "caracteristicas": [
-      "LARGO 284 mm",
-      "ANCHO 235 mm",
-      "ALTURA 55 mm",
-      "ORIGINALES IHA-96275"
-    ],
-    "id": "filtros-10-01",
-    "imagen": "/static/images/productos/filtros-10-01.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 10
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "23909020 / IHA-23909",
-    "marca": "",
-    "descripcion": "23909020 Chevrolet Captiva 20",
-    "vehiculos": [
-      "Chevrolet"
-    ],
-    "caracteristicas": [
-      "LARGO 240 mm",
-      "ANCHO 170 mm",
-      "ALTURA 58 mm",
-      "ORIGINALES 23909020"
-    ],
-    "id": "filtros-10-02",
-    "imagen": "/static/images/productos/filtros-10-02.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 10
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "96628890",
-    "marca": "",
-    "descripcion": "Captiva 2.2 03 11 Daewoo(22745823)",
-    "vehiculos": [
-      "Daewoo"
-    ],
-    "caracteristicas": [
-      "LARGO 283 mm",
-      "ANCHO 230 mm",
-      "ALTURA 50 mm",
-      "ORIGINALES 19315623",
-      "PUROLATOR FA-28890",
-      "SAKURA A6540"
-    ],
-    "id": "filtros-10-03",
-    "imagen": "/static/images/productos/filtros-10-03.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 10
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "96815102",
-    "marca": "",
-    "descripcion": "Chevrolet Captiva Sport 16  Hummer",
-    "vehiculos": [
-      "Chevrolet"
-    ],
-    "caracteristicas": [
-      "LARGO 283 mm",
-      "ANCHO 224 mm",
-      "ALTURA 55 mm",
-      "ORIGINALES 996815102"
-    ],
-    "id": "filtros-10-04",
-    "imagen": "/static/images/productos/filtros-10-04.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 10
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "13271190",
-    "marca": "",
-    "descripcion": "Chevrolet Cruze Sonic Onix Prisma",
-    "vehiculos": [
-      "Chevrolet"
-    ],
-    "caracteristicas": [
-      "LARGO 242 mm",
-      "ANCHO 204 mm",
-      "ALTURA 36 mm",
-      "13271190",
-      "ORIGINALES 13271191",
-      "332766591"
-    ],
-    "id": "filtros-10-05",
-    "imagen": "/static/images/productos/filtros-10-05.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 10
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "13272719",
-    "marca": "",
-    "descripcion": "Chevrolet Cruze 2.0 05 09 Orlando 2.0 02 11",
-    "vehiculos": [
-      "Chevrolet"
-    ],
-    "caracteristicas": [
-      "LARGO 266 mm",
-      "ANCHO 260 mm",
-      "ALTURA 40 mm",
-      "ORIGINALES 13272719"
-    ],
-    "id": "filtros-10-06",
-    "imagen": "/static/images/productos/filtros-10-06.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 10
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "24512521",
-    "marca": "",
-    "descripcion": "Chevrolet N300 N200 MInivan 2010  Con malla y esponja",
-    "vehiculos": [
-      "Chevrolet"
-    ],
-    "caracteristicas": [
-      "LARGO 252 mm",
-      "ANCHO 192 mm",
-      "ALTURA 37 mm",
-      "AFL-2099",
-      "ORIGINALES 24512521",
-      "DA-2521"
-    ],
-    "id": "filtros-11-01",
-    "imagen": "/static/images/productos/filtros-11-01.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 11
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "24547195",
-    "marca": "",
-    "descripcion": "N300 moderno 2016",
-    "vehiculos": [
-      "Chevrolet"
-    ],
-    "caracteristicas": [
-      "LARGO 254 mm",
-      "ANCHO 154 mm",
-      "ALTURA 48 mm",
-      "ORIGINALES 24547195",
-      "PUROLATOR FA-7195"
-    ],
-    "id": "filtros-11-02",
-    "imagen": "/static/images/productos/filtros-11-02.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 11
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "24552164B",
-    "marca": "",
-    "descripcion": "N400 20",
-    "vehiculos": [
-      "Chevrolet"
-    ],
-    "caracteristicas": [
-      "LARGO 275 mm",
-      "ANCHO 200 mm",
-      "ALTURA 38 mm",
-      "ORIGINALES 24552164B"
-    ],
-    "id": "filtros-11-03",
-    "imagen": "/static/images/productos/filtros-11-03.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 11
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "9041833",
-    "marca": "",
-    "descripcion": "Spark Sail 1.7 06 10 c/ malla y esponja",
-    "vehiculos": [
-      "Chevrolet"
-    ],
-    "caracteristicas": [
-      "LARGO 258 mm",
-      "ANCHO 205 mm",
-      "ALTURA 38 mm",
-      "ORIGINALES 09041833",
-      "PUROLATOR FA-41833"
-    ],
-    "id": "filtros-11-04",
-    "imagen": "/static/images/productos/filtros-11-04.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 11
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "90799322",
-    "marca": "",
-    "descripcion": "Sail 2015 c/ malla y esponja",
-    "vehiculos": [
-      "Chevrolet"
-    ],
-    "caracteristicas": [
-      "LARGO 305 mm",
-      "ANCHO 230 mm",
-      "ALTURA 50/195 mm",
-      "ORIGINALES 90799322",
-      "PUROLATOR FA-9322",
-      "SAKURA A65710"
-    ],
-    "id": "filtros-11-05",
-    "imagen": "/static/images/productos/filtros-11-05.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 11
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "IHA-41944 / 26241944",
-    "marca": "",
-    "descripcion": "26241944 Chevrolet Onix turbo 19",
-    "vehiculos": [
-      "Chevrolet"
-    ],
-    "caracteristicas": [
-      "LARGO 229 mm",
-      "ANCHO 171 mm",
-      "ALTURA 50 mm",
-      "ORIGINALES 26241944"
-    ],
-    "id": "filtros-11-06",
-    "imagen": "/static/images/productos/filtros-11-06.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 11
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "96666076",
-    "marca": "",
-    "descripcion": "Daewo Damas Moderno",
-    "vehiculos": [
-      "Daewoo"
-    ],
-    "caracteristicas": [
-      "LARGO 177 mm",
-      "ANCHO 165 mm",
-      "ALTURA 45 mm",
-      "ORIGINALES 96666076"
-    ],
-    "id": "filtros-12-01",
-    "imagen": "/static/images/productos/filtros-12-01.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 12
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "13780-78B00",
-    "marca": "",
-    "descripcion": "Daewo Tico Antigup Auto-1995-2000",
-    "vehiculos": [
-      "Daewoo"
-    ],
-    "caracteristicas": [
-      "LARGO 219 mm",
-      "ANCHO 33 mm",
-      "ALTURA 31 mm",
-      "A-1413",
-      "ORIGINALES AFL-2002",
-      "DA-2002"
-    ],
-    "id": "filtros-12-02",
-    "imagen": "/static/images/productos/filtros-12-02.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 12
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "IHA-B16576 / B016575",
-    "marca": "",
-    "descripcion": "DONFENF AEOLUS PLUS, T5L, YIXUANG S, 2024 - UP. B016575",
-    "vehiculos": [
-      "Dongfeng"
-    ],
-    "caracteristicas": [
-      "LARGO -",
-      "ANCHO -",
-      "ALTURA -",
-      "ORIGINALES -"
-    ],
-    "id": "filtros-12-03",
-    "imagen": "/static/images/productos/filtros-12-03.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 12
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "IHA-SX6PRO",
-    "marca": "",
-    "descripcion": "Donfeng SX6 PRO",
-    "vehiculos": [
-      "Dongfeng"
-    ],
-    "caracteristicas": [
-      "LARGO 327 mm",
-      "ANCHO 280 mm",
-      "ALTURA 35 mm",
-      "ORIGINALES DFM SX6 PRO"
-    ],
-    "id": "filtros-12-04",
-    "imagen": "/static/images/productos/filtros-12-04.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 12
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "IHA-0009",
-    "marca": "",
-    "descripcion": "Donfeng Yixuan GS SUV Aeolous",
-    "vehiculos": [
-      "Dongfeng"
-    ],
-    "caracteristicas": [
-      "LARGO 230 mm",
-      "ANCHO 157 mm",
-      "ALTURA 61 mm",
-      "ORIGINALES D000"
-    ],
-    "id": "filtros-12-05",
-    "imagen": "/static/images/productos/filtros-12-05.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 12
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "IHA-SX5G / SX5G-1109012",
-    "marca": "",
-    "descripcion": "DONFENG T5 EVO SUV CAMIONETA MODERNO",
-    "vehiculos": [
-      "Dongfeng"
-    ],
-    "caracteristicas": [
-      "LARGO -",
-      "ANCHO -",
-      "ALTURA -",
-      "ORIGINALES -"
-    ],
-    "id": "filtros-12-06",
-    "imagen": "/static/images/productos/filtros-12-06.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 12
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "IHA-T5L",
-    "marca": "",
-    "descripcion": "Donfeng T5L SX6 PRO",
-    "vehiculos": [
-      "Dongfeng"
-    ],
-    "caracteristicas": [
-      "LARGO 330 mm",
-      "ANCHO 192 mm",
-      "ALTURA 42 mm",
-      "ORIGINALES DFM T5L SX6 PRO"
-    ],
-    "id": "filtros-13-01",
-    "imagen": "/static/images/productos/filtros-13-01.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 13
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "1109120-SA03",
-    "marca": "",
-    "descripcion": "Donfeng Suv 580 1.5L 18",
-    "vehiculos": [
-      "Dongfeng"
-    ],
-    "caracteristicas": [
-      "LARGO 204 mm",
-      "ANCHO 191 mm",
-      "ALTURA 45 mm",
-      "ORIGINALES 1109120-SA03"
-    ],
-    "id": "filtros-13-02",
-    "imagen": "/static/images/productos/filtros-13-02.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 13
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "IHA-BS3-J / BS3-1109011",
-    "marca": "",
-    "descripcion": "BS3-1109011-J Donfeng Joyear X5 13  MODELO JEBE",
-    "vehiculos": [
-      "Dongfeng"
-    ],
-    "caracteristicas": [
-      "LARGO 245 mm",
-      "ANCHO 191 mm",
-      "ALTURA 50 mm",
-      "ORIGINALES BS3-1109011-J"
-    ],
-    "id": "filtros-13-03",
-    "imagen": "/static/images/productos/filtros-13-03.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 13
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "Q33101-020",
-    "marca": "",
-    "descripcion": "HAIMA II",
-    "vehiculos": [
-      "Haima"
-    ],
-    "caracteristicas": [
-      "LARGO 294 mm",
-      "ANCHO 156 mm",
-      "ALTURA 49 mm",
-      "ORIGINALES Q33101-020"
-    ],
-    "id": "filtros-13-04",
-    "imagen": "/static/images/productos/filtros-13-04.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 13
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "1107020-FA01 / IHA-2FA01",
-    "marca": "",
-    "descripcion": "DFSK GLORY 330 DK15",
-    "vehiculos": [
-      "DFSK"
-    ],
-    "caracteristicas": [
-      "LARGO 245 mm",
-      "ANCHO 191 mm",
-      "ALTURA 50 mm",
-      "ORIGINALES BS3-1109011-J"
-    ],
-    "id": "filtros-13-05",
-    "imagen": "",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 13
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "1109120-FB01",
-    "marca": "",
-    "descripcion": "DFSK GLORY 370 1.5L",
-    "vehiculos": [
-      "DFSK"
-    ],
-    "caracteristicas": [
-      "LARGO 294 mm",
-      "ANCHO 156 mm",
-      "ALTURA 49 mm",
-      "ORIGINALES Q33101-020"
-    ],
-    "id": "filtros-13-06",
-    "imagen": "/static/images/productos/filtros-13-06.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 13
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "1109120-SA01",
-    "marca": "",
-    "descripcion": "DSFK GLORY SUV 580 1.5L TURBO",
-    "vehiculos": [
-      "DFSK"
-    ],
-    "caracteristicas": [
-      "LARGO -",
-      "ANCHO -",
-      "ALTURA -",
-      "ORIGINALES -"
-    ],
-    "id": "filtros-14-01",
-    "imagen": "/static/images/productos/filtros-14-01.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 14
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "1109120-SA02",
-    "marca": "",
-    "descripcion": "Dfsk DFM Glory 580",
-    "vehiculos": [
-      "DFM",
-      "DFSK"
-    ],
-    "caracteristicas": [
-      "LARGO 228 mm",
-      "ANCHO 177 mm",
-      "ALTURA 45 mm",
-      "ORIGINALES 1109120-SA02",
-      "PUROLATOR FA-2102"
-    ],
-    "id": "filtros-14-02",
-    "imagen": "/static/images/productos/filtros-14-02.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 14
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "IHA-0SN01 / 1109130-SN01",
-    "marca": "",
-    "descripcion": "1109120-SN01 Glory 500 20",
-    "vehiculos": [
-      "DFSK"
-    ],
-    "caracteristicas": [
-      "LARGO 276 mm",
-      "ANCHO 175 mm",
-      "ALTURA 59 mm",
-      "ORIGINALES 1109120-SN01"
-    ],
-    "id": "filtros-14-03",
-    "imagen": "/static/images/productos/filtros-14-03.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 14
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "1109120-FK03",
-    "marca": "",
-    "descripcion": "DFSK GLORY 560 1.8 SUV. C/MALLA",
-    "vehiculos": [
-      "DFSK"
-    ],
-    "caracteristicas": [
-      "LARGO -",
-      "ANCHO -",
-      "ALTURA -",
-      "ORIGINALES -"
-    ],
-    "id": "filtros-14-04",
-    "imagen": "/static/images/productos/filtros-14-04.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 14
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "IHA-SF01",
-    "marca": "",
-    "descripcion": "Dfsk Glory IX5",
-    "vehiculos": [
-      "DFSK"
-    ],
-    "caracteristicas": [
-      "LARGO 300 mm",
-      "ANCHO 240 mm",
-      "ALTURA 55 mm",
-      "ORIGINALES 1109120-SF01"
-    ],
-    "id": "filtros-14-05",
-    "imagen": "/static/images/productos/filtros-14-05.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 14
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "51854598",
-    "marca": "",
-    "descripcion": "Fiorino 87CV1.4L 14  Palio 85CV 1.4L 12",
-    "vehiculos": [
-      "Fiat"
-    ],
-    "caracteristicas": [
-      "LARGO 284 mm",
-      "ANCHO 109 mm",
-      "ALTURA 70 mm",
-      "ORIGINALES 51882349"
-    ],
-    "id": "filtros-15-01",
-    "imagen": "/static/images/productos/filtros-15-01.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 15
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "52046268",
-    "marca": "",
-    "descripcion": "Fiat Nuevo Uno II 1.3L 17",
-    "vehiculos": [
-      "Fiat"
-    ],
-    "caracteristicas": [
-      "LARGO 305 mm",
-      "ANCHO 233 mm",
-      "ALTURA 39 mm",
-      "ORIGINALES 52046268"
-    ],
-    "id": "filtros-15-02",
-    "imagen": "/static/images/productos/filtros-15-02.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 15
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "IHA-108E1",
-    "marca": "",
-    "descripcion": "Faw V70 V80",
-    "vehiculos": [
-      "FAW"
-    ],
-    "caracteristicas": [
-      "LARGO 242 mm",
-      "ANCHO 162 mm",
-      "ALTURA 32 mm",
-      "ORIGINALES IHA-108E1"
-    ],
-    "id": "filtros-15-03",
-    "imagen": "/static/images/productos/filtros-15-03.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 15
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "1109020-4V7",
-    "marca": "",
-    "descripcion": "Faw R7 SUV Moderno",
-    "vehiculos": [
-      "FAW"
-    ],
-    "caracteristicas": [
-      "LARGO - mm",
-      "ANCHO - mm",
-      "ALTURA - mm",
-      "ORIGINALES 1109020-4V7"
-    ],
-    "id": "filtros-15-04",
-    "imagen": "/static/images/productos/filtros-15-04.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 15
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "CN15-9601-AB",
-    "marca": "",
-    "descripcion": "FORD ECOSPORT 2.0L MOD. 2014-2019",
-    "vehiculos": [
-      "Ford"
-    ],
-    "caracteristicas": [
-      "LARGO - mm",
-      "ANCHO - mm",
-      "ALTURA - mm",
-      "ORIGINALES 1109020-4V7"
-    ],
-    "id": "filtros-15-05",
-    "imagen": "/static/images/productos/filtros-15-05.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 15
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "IHA-2N1U",
-    "marca": "",
-    "descripcion": "2N1U-9601-BD Fiesta V 1.6 03 16 Ecosport",
-    "vehiculos": [
-      "Ford"
-    ],
-    "caracteristicas": [
-      "LARGO 412 mm",
-      "ANCHO 129 mm",
-      "ALTURA 29 mm",
-      "ORIGINALES 2N1U-9601-BD"
-    ],
-    "id": "filtros-15-06",
-    "imagen": "/static/images/productos/filtros-15-06.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 15
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "AB39-9601-AB",
-    "marca": "",
-    "descripcion": "BT-50 MZ 2.2L 15  Ford Ranger T22 2.2L 11",
-    "vehiculos": [
-      "Ford"
-    ],
-    "caracteristicas": [
-      "DIÁMETRO EXTERNO 242 mm",
-      "DIÁMETRO INTERNO 162 mm",
-      "ALTURA 32 mm",
-      "SFA U2Y0",
-      "ORIGINALES 1D00-13-Z40",
-      "U201-13-Z40"
-    ],
-    "id": "filtros-16-01",
-    "imagen": "/static/images/productos/filtros-16-01.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 16
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "YLSU9601AA",
-    "marca": "",
-    "descripcion": "Ford Ranger 2.5 2.8",
-    "vehiculos": [
-      "Ford"
-    ],
-    "caracteristicas": [
-      "DIÁMETRO EXTERNO 173 mm",
-      "DIÁMETRO INTERNO 92 mm",
-      "ALTURA 192 mm",
-      "ORIGINALES YL5U-9601-AA"
-    ],
-    "id": "filtros-16-02",
-    "imagen": "/static/images/productos/filtros-16-02.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 16
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "IHA-C5119 / C5119019001A0",
-    "marca": "",
-    "descripcion": "FOTON GRATOUR MIDI 1.5L",
-    "vehiculos": [
-      "Foton"
-    ],
-    "caracteristicas": [
-      "DIÁMETRO EXTERNO -",
-      "DIÁMETRO INTERNO -",
-      "ALTURA -",
-      "ORIGINALES -"
-    ],
-    "id": "filtros-16-03",
-    "imagen": "/static/images/productos/filtros-16-03.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 16
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "AHP-0001 / F09022106",
-    "marca": "",
-    "descripcion": "Foton Vn Grantour 19 20 (F09022106) con malla",
-    "vehiculos": [
-      "Foton"
-    ],
-    "caracteristicas": [
-      "LARGO - mm",
-      "ANCHO - mm",
-      "ALTURA - mm",
-      "ORIGINALES F09022106"
-    ],
-    "id": "filtros-16-04",
-    "imagen": "/static/images/productos/filtros-16-04.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 16
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "IHA-L01190",
-    "marca": "",
-    "descripcion": "Foton Mini Truck (BJ5036/1036)",
-    "vehiculos": [
-      "Foton"
-    ],
-    "caracteristicas": [
-      "LARGO - mm",
-      "ANCHO - mm",
-      "ALTURA - mm",
-      "ORIGINALES -"
-    ],
-    "id": "filtros-16-05",
-    "imagen": "/static/images/productos/filtros-16-05.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 16
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "IHA-8014A0 / L0129218014A0",
-    "marca": "",
-    "descripcion": "L0129218014A0 Foton TM2 Camioncito",
-    "vehiculos": [
-      "Foton"
-    ],
-    "caracteristicas": [
-      "LARGO - mm",
-      "ANCHO - mm",
-      "ALTURA - mm",
-      "ORIGINALES 1109120-SA02"
-    ],
-    "id": "filtros-16-06",
-    "imagen": "/static/images/productos/filtros-16-06.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 16
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "P1119019001A0",
-    "marca": "",
-    "descripcion": "Foton Tunland 2.8L 14",
-    "vehiculos": [
-      "Foton"
-    ],
-    "caracteristicas": [
-      "LARGO 320 mm",
-      "ANCHO 260 mm",
-      "ALTURA 55 mm",
-      "ORIGINALES P1119019001A0"
-    ],
-    "id": "filtros-17-01",
-    "imagen": "/static/images/productos/filtros-17-01.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 17
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "IHA-0011",
-    "marca": "",
-    "descripcion": "GAC GS3 GS4 GS5 TURBO 21",
-    "vehiculos": [
-      "GAC"
-    ],
-    "caracteristicas": [
-      "LARGO 278 mm",
-      "ANCHO 196 mm",
-      "ALTURA 56 mm",
-      "ORIGINALES 2010005ASV000"
-    ],
-    "id": "filtros-17-02",
-    "imagen": "/static/images/productos/filtros-17-02.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 17
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "IHA-40500",
-    "marca": "",
-    "descripcion": "Geely Coolray Suv",
-    "vehiculos": [
-      "Geely"
-    ],
-    "caracteristicas": [
-      "LARGO 252 mm",
-      "ANCHO 239 mm",
-      "ALTURA 44 mm",
-      "2032040200",
-      "ORIGINALES 2032078900",
-      "6600131687"
-    ],
-    "id": "filtros-17-03",
-    "imagen": "/static/images/productos/filtros-17-03.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 17
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "AHP-003",
-    "marca": "",
-    "descripcion": "Geely GX3 Suv 1.5L 18 20",
-    "vehiculos": [
-      "Geely"
-    ],
-    "caracteristicas": [
-      "LARGO - mm",
-      "ANCHO - mm",
-      "ALTURA - mm",
-      "ORIGINALES MHELX4935"
-    ],
-    "id": "filtros-17-04",
-    "imagen": "/static/images/productos/filtros-17-04.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 17
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "IHA-9600",
-    "marca": "",
-    "descripcion": "Geely GS Geely Emgrand EC7",
-    "vehiculos": [
-      "Geely"
-    ],
-    "caracteristicas": [
-      "LARGO 228 mm",
-      "ANCHO 210 mm",
-      "ALTURA 36 mm",
-      "ORIGINALES 2032009600"
-    ],
-    "id": "filtros-18-01",
-    "imagen": "/static/images/productos/filtros-18-01.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 18
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "1109013-Q01",
-    "marca": "",
-    "descripcion": "Changhe CX20 11",
-    "vehiculos": [
-      "Changhe"
-    ],
-    "caracteristicas": [
-      "LARGO 289 mm",
-      "ANCHO 172 mm",
-      "ALTURA 55 mm",
-      "ORIGINALES 1109013-Q01"
-    ],
-    "id": "filtros-18-02",
-    "imagen": "/static/images/productos/filtros-18-02.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 18
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "1109110-XJZ08A",
-    "marca": "",
-    "descripcion": "C50 Gran Muralla C50",
-    "vehiculos": [
-      "Great Wall"
-    ],
-    "caracteristicas": [
-      "LARGO 260 mm",
-      "ANCHO 193 mm",
-      "ALTURA 43 mm",
-      "ORIGINALES 1109110-XJZ08A"
-    ],
-    "id": "filtros-18-03",
-    "imagen": "/static/images/productos/filtros-18-03.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 18
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "1109101-XS16XB",
-    "marca": "",
-    "descripcion": "Voolex C30 Hover M1",
-    "vehiculos": [
-      "Great Wall"
-    ],
-    "caracteristicas": [
-      "LARGO 245 mm",
-      "ANCHO 117 mm",
-      "ALTURA 45 mm",
-      "ORIGINALES 1109101-XS16XB"
-    ],
-    "id": "filtros-18-04",
-    "imagen": "/static/images/productos/filtros-18-04.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 18
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "1109110-P64",
-    "marca": "",
-    "descripcion": "Great Wall Sted 5 Pickup 13",
-    "vehiculos": [
-      "Great Wall"
-    ],
-    "caracteristicas": [
-      "LARGO -",
-      "ANCHO -",
-      "ALTURA -",
-      "ORIGINALES -"
-    ],
-    "id": "filtros-18-05",
-    "imagen": "/static/images/productos/filtros-18-05.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 18
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "K11109020 / 1109104.K00J / 1109120-A13-B1",
-    "marca": "",
-    "descripcion": "GREAT WALL H5 2010-UP",
-    "vehiculos": [
-      "Great Wall"
-    ],
-    "caracteristicas": [
-      "LARGO -",
-      "ANCHO -",
-      "ALTURA -",
-      "ORIGINALES -"
-    ],
-    "id": "filtros-19-01",
-    "imagen": "/static/images/productos/filtros-19-01.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 19
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "1109104XGW02A",
-    "marca": "",
-    "descripcion": "GREAT WALL HAVAL JOLION 2019 UP 2022",
-    "vehiculos": [
-      "Great Wall",
-      "Haval"
-    ],
-    "caracteristicas": [
-      "LARGO -",
-      "ANCHO -",
-      "ALTURA -",
-      "ORIGINALES -"
-    ],
-    "id": "filtros-19-02",
-    "imagen": "/static/images/productos/filtros-19-02.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 19
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "1109101-K80",
-    "marca": "",
-    "descripcion": "GREAT WALL HOVER 2010 - UP",
-    "vehiculos": [
-      "Great Wall"
-    ],
-    "caracteristicas": [
-      "LARGO -",
-      "ANCHO -",
-      "ALTURA -",
-      "ORIGINALES -"
-    ],
-    "id": "filtros-19-03",
-    "imagen": "/static/images/productos/filtros-19-03.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 19
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "1109110XSZ08A",
-    "marca": "",
-    "descripcion": "GREAT WALL HAVAL H2 SUV CAMIONETA 2014 - UP",
-    "vehiculos": [
-      "Great Wall",
-      "Haval"
-    ],
-    "caracteristicas": [
-      "LARGO -",
-      "ANCHO -",
-      "ALTURA -",
-      "ORIGINALES -"
-    ],
-    "id": "filtros-19-04",
-    "imagen": "/static/images/productos/filtros-19-04.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 19
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "1109110-XKZ16A",
-    "marca": "",
-    "descripcion": "GREAT WALL HOVER H6",
-    "vehiculos": [
-      "Great Wall"
-    ],
-    "caracteristicas": [
-      "LARGO -",
-      "ANCHO -",
-      "ALTURA -",
-      "ORIGINALES -"
-    ],
-    "id": "filtros-19-05",
-    "imagen": "/static/images/productos/filtros-19-05.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 19
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "1109110XKY00A",
-    "marca": "",
-    "descripcion": "GREAT WALL HAVAL H6 2.0",
-    "vehiculos": [
-      "Great Wall",
-      "Haval"
-    ],
-    "caracteristicas": [
-      "LARGO -",
-      "ANCHO -",
-      "ALTURA -",
-      "ORIGINALES -"
-    ],
-    "id": "filtros-19-06",
-    "imagen": "/static/images/productos/filtros-19-06.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 19
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "IHA-XP6EXA",
-    "marca": "",
-    "descripcion": "Great Wall Poer Pick Up 2.0L",
-    "vehiculos": [
-      "Great Wall"
-    ],
-    "caracteristicas": [
-      "LARGO 309 mm",
-      "ANCHO 202 mm",
-      "ALTURA 60 mm",
-      "ORIGINALES 1109110XP6EXA"
-    ],
-    "id": "filtros-20-01",
-    "imagen": "/static/images/productos/filtros-20-01.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 20
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "1109110-XP64XA",
-    "marca": "",
-    "descripcion": "Great Wall Wingle 5 Pickup",
-    "vehiculos": [
-      "Great Wall"
-    ],
-    "caracteristicas": [
-      "LARGO -",
-      "ANCHO -",
-      "ALTURA -",
-      "ORIGINALES -"
-    ],
-    "id": "filtros-20-02",
-    "imagen": "/static/images/productos/filtros-20-02.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 20
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "17220-5LA-A00",
-    "marca": "",
-    "descripcion": "Honda CR-V 2.4 16",
-    "vehiculos": [
-      "Honda"
-    ],
-    "caracteristicas": [
-      "LARGO 284 mm",
-      "ANCHO 190 mm",
-      "ALTURA 49 mm",
-      "ORIGINALES 17220-5LA-A00"
-    ],
-    "id": "filtros-20-03",
-    "imagen": "/static/images/productos/filtros-20-03.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 20
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "17220-5PH-A00",
-    "marca": "",
-    "descripcion": "Honda CR-V 17",
-    "vehiculos": [
-      "Honda"
-    ],
-    "caracteristicas": [
-      "LARGO 277 mm",
-      "ANCHO 179 mm",
-      "ALTURA 49 mm",
-      "ORIGINALES 17220-5PH-A01"
-    ],
-    "id": "filtros-20-04",
-    "imagen": "/static/images/productos/filtros-20-04.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 20
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "17220-P2J-003",
-    "marca": "",
-    "descripcion": "Civic D15 1.4L 97 00 CR-V B20 2.0L 97 01 HR-V 1.6L99 05",
-    "vehiculos": [
-      "Honda"
-    ],
-    "caracteristicas": [
-      "LARGO 200 mm",
-      "ANCHO 191 mm",
-      "ALTURA 43 mm",
-      "ORIGINALES 17220-P2J-000",
-      "LYS AFL2028",
-      "PUROLATOR FA-20201",
-      "SAKURA A1621"
-    ],
-    "id": "filtros-20-05",
-    "imagen": "/static/images/productos/filtros-20-05.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 20
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "17220-5AA-A00",
-    "marca": "",
-    "descripcion": "HONDA CIVIC 1.5 2016 - UP CR-V 1.5 2017 - UP",
-    "vehiculos": [
-      "Honda"
-    ],
-    "caracteristicas": [
-      "LARGO -",
-      "ANCHO -",
-      "ALTURA -",
-      "ORIGINALES -"
-    ],
-    "id": "filtros-20-06",
-    "imagen": "/static/images/productos/filtros-20-06.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 20
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "17220-R40-A00",
-    "marca": "",
-    "descripcion": "Accord K24Z 2.4L 08 12 Accord Coupe K24 2.4L 08 12",
-    "vehiculos": [
-      "Honda"
-    ],
-    "caracteristicas": [
-      "LARGO 267 mm",
-      "ANCHO 220 mm",
-      "ALTURA 52 mm",
-      "ORIGINALES 17220-R40-A00"
-    ],
-    "id": "filtros-21-01",
-    "imagen": "/static/images/productos/filtros-21-01.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 21
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "17220-REZ-A00",
-    "marca": "",
-    "descripcion": "Honda CR-V K24 2.4L 06 11",
-    "vehiculos": [
-      "Honda"
-    ],
-    "caracteristicas": [
-      "LARGO 264 mm",
-      "ANCHO 190 mm",
-      "ALTURA 55 mm",
-      "ORIGINALES 17220-REZ-A00"
-    ],
-    "id": "filtros-21-02",
-    "imagen": "/static/images/productos/filtros-21-02.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 21
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "17220-R70-A00",
-    "marca": "",
-    "descripcion": "Accord 3.0L 11",
-    "vehiculos": [
-      "Honda"
-    ],
-    "caracteristicas": [
-      "LARGO 260 mm",
-      "ANCHO 200 mm",
-      "ALTURA 43 mm",
-      "ORIGINALES 17220-RK2-A00"
-    ],
-    "id": "filtros-21-03",
-    "imagen": "/static/images/productos/filtros-21-03.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 21
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "17220-RAA-A00",
-    "marca": "",
-    "descripcion": "17220-RAA-Y01 Honda Accord VII 2.4 02 12",
-    "vehiculos": [
-      "Honda"
-    ],
-    "caracteristicas": [
-      "LARGO 341 mm",
-      "ANCHO 151 mm",
-      "ALTURA 40 mm",
-      "17220-RAA-505",
-      "ORIGINALES 17220-RAA-A01"
-    ],
-    "id": "filtros-21-04",
-    "imagen": "/static/images/productos/filtros-21-04.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 21
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "17200-RV0-A00",
-    "marca": "",
-    "descripcion": "Honda Odyssey 17",
-    "vehiculos": [
-      "Honda"
-    ],
-    "caracteristicas": [
-      "LARGO 302 mm",
-      "ANCHO 171 mm",
-      "ALTURA 47 mm",
-      "ORIGINALES 17220-RV0-A00"
-    ],
-    "id": "filtros-21-05",
-    "imagen": "/static/images/productos/filtros-21-05.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 21
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "17220-5J6-A10",
-    "marca": "",
-    "descripcion": "HONDA ODYSSEY 3.5L 2017 - UP, PASSPORT 3.5L 2019 - UP, PILOT 3.5L 2016 - UP",
-    "vehiculos": [
-      "Honda"
-    ],
-    "caracteristicas": [
-      "LARGO -",
-      "ANCHO -",
-      "ALTURA -",
-      "ORIGINALES -"
-    ],
-    "id": "filtros-21-06",
-    "imagen": "/static/images/productos/filtros-21-06.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 21
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "28113-04000",
-    "marca": "",
-    "descripcion": "Hyundai Kia Picanto Hyundai I10",
-    "vehiculos": [
-      "Hyundai",
-      "Kia"
-    ],
-    "caracteristicas": [
-      "LARGO 214 mm",
-      "ANCHO 133 mm",
-      "ALTURA 34 mm",
-      "ORIGINALES 28113-1Y100",
-      "PUROLATOR FA-3040",
-      "SAKURA A28690"
-    ],
-    "id": "filtros-22-01",
-    "imagen": "/static/images/productos/filtros-22-01.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 22
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "28113-08000",
-    "marca": "",
-    "descripcion": "Tucson 08 10 Kia Sportage 2.0 04 19 Cerato 1.5 05 07",
-    "vehiculos": [
-      "Kia"
-    ],
-    "caracteristicas": [
-      "LARGO 254 mm",
-      "ANCHO 174 mm",
-      "ALTURA 45 mm",
-      "ORIGINALES 28113-08000",
-      "LYS AFL1540",
-      "PUROLATOR FA-25584",
-      "SAKURA A2839"
-    ],
-    "id": "filtros-22-02",
-    "imagen": "/static/images/productos/filtros-22-02.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 22
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "28113-0X000",
-    "marca": "",
-    "descripcion": "Hyundai I.10 AFL2158",
-    "vehiculos": [
-      "Hyundai"
-    ],
-    "caracteristicas": [
-      "LARGO 235 mm",
-      "ANCHO 179 mm",
-      "ALTURA 31 mm",
-      "ORIGINALES 28113-0X000"
-    ],
-    "id": "filtros-22-03",
-    "imagen": "/static/images/productos/filtros-22-03.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 22
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "28113-2S000",
-    "marca": "",
-    "descripcion": "Tucson 10 2.4 08 13 Sportage 2.4 07 11 Carens 2.4 07 11",
-    "vehiculos": [
-      "Hyundai"
-    ],
-    "caracteristicas": [
-      "LARGO 256 mm",
-      "ANCHO 165 mm",
-      "ALTURA 54,5 mm",
-      "ORIGINALES 28113-25000",
-      "PUROLATOR FA-3200",
-      "SAKURA A28590"
-    ],
-    "id": "filtros-22-04",
-    "imagen": "/static/images/productos/filtros-22-04.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 22
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "28113-3X000",
-    "marca": "",
-    "descripcion": "Creta 12.4 06 15 Cerato 2.0 01 15",
-    "vehiculos": [
-      "Hyundai"
-    ],
-    "caracteristicas": [
-      "LARGO 256 mm",
-      "ANCHO 163 mm",
-      "ALTURA 51 mm",
-      "ORIGINALES 28113-3X000",
-      "LYS AFL2811",
-      "PUROLATOR FA-300",
-      "SAKURA A28590"
-    ],
-    "id": "filtros-22-05",
-    "imagen": "/static/images/productos/filtros-22-05.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 22
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "28113-4H000",
-    "marca": "",
-    "descripcion": "H1 Starex 2.5 08 11 Grand Starex 2.5 08 15 (AFL1134)",
-    "vehiculos": [
-      "Hyundai"
-    ],
-    "caracteristicas": [
-      "LARGO 267 mm",
-      "ANCHO 190 mm",
-      "ALTURA 51 mm",
-      "ORIGINALES 28113-4H000",
-      "LYS AFL1134",
-      "PUROLATOR FA-8000",
-      "SAKURA A28550"
-    ],
-    "id": "filtros-22-06",
-    "imagen": "/static/images/productos/filtros-22-06.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 22
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "28113-4F000",
-    "marca": "",
-    "descripcion": "Hyundai H100 D4BB D4CB D44BH Porter",
-    "vehiculos": [
-      "Hyundai"
-    ],
-    "caracteristicas": [
-      "LARGO 254 mm",
-      "ANCHO 150 mm",
-      "ALTURA 136 mm",
-      "28113-4F000",
-      "AFL-1524HD",
-      "ORIGINALES",
-      "A-28530",
-      "DA-4000"
-    ],
-    "id": "filtros-23-01",
-    "imagen": "/static/images/productos/filtros-23-01.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 23
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "28113-H9100",
-    "marca": "",
-    "descripcion": "RIO 1.4 06 17 Hyundai Accent 17 (28113-H8100)",
-    "vehiculos": [
-      "Hyundai"
-    ],
-    "caracteristicas": [
-      "LARGO 252 mm",
-      "ANCHO 145 mm",
-      "ALTURA 54 mm",
-      "ORIGINALES 28113-H8100",
-      "PUROLATOR FA-88100",
-      "SAKURA A28950"
-    ],
-    "id": "filtros-23-02",
-    "imagen": "/static/images/productos/filtros-23-02.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 23
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "28113-1R100 / S281131R100",
-    "marca": "",
-    "descripcion": "HYUNDAI ACCENT IV 1.6 2010 - 2012, I20 1.4 2011 - 2014, KIA SAUL 1.60 2006 - 2011, RIO II 1",
-    "vehiculos": [
-      "Hyundai",
-      "Kia"
-    ],
-    "caracteristicas": [
-      "LARGO - mm",
-      "ANCHO - mm",
-      "ALTURA - mm",
-      "ORIGINALES -"
-    ],
-    "id": "filtros-23-03",
-    "imagen": "/static/images/productos/filtros-23-03.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 23
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "28113-1W000",
-    "marca": "",
-    "descripcion": "HYUNDAI ACCENT 2017 - UP, KIA RIO III 1.25 2009 - 2011",
-    "vehiculos": [
-      "Hyundai",
-      "Kia"
-    ],
-    "caracteristicas": [
-      "LARGO - mm",
-      "ANCHO - mm",
-      "ALTURA - mm",
-      "ORIGINALES -"
-    ],
-    "id": "filtros-23-04",
-    "imagen": "/static/images/productos/filtros-23-04.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 23
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "IHA-C4200 / 28113-C4200 / 28113-2G300",
-    "marca": "",
-    "descripcion": "28113-C4200 Hyundai Atos 2020 2021",
-    "vehiculos": [
-      "Hyundai"
-    ],
-    "caracteristicas": [
-      "LARGO 247 mm",
-      "ANCHO 160 mm",
-      "ALTURA 38 mm",
-      "ORIGINALES 28113-2G300"
-    ],
-    "id": "filtros-23-05",
-    "imagen": "/static/images/productos/filtros-23-05.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 23
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "IHA-AA100",
-    "marca": "",
-    "descripcion": "28113-AA100 Hyundai Accent 2022",
-    "vehiculos": [
-      "Hyundai"
-    ],
-    "caracteristicas": [
-      "LARGO 213 mm",
-      "ANCHO 197 mm",
-      "ALTURA 50 mm",
-      "ORIGINALES 28113-AA100"
-    ],
-    "id": "filtros-23-06",
-    "imagen": "/static/images/productos/filtros-23-06.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 23
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "28113-F2000 / 28113-F0000",
-    "marca": "",
-    "descripcion": "Elantra 16 1.6 10 15 Kia 15",
-    "vehiculos": [
-      "Kia"
-    ],
-    "caracteristicas": [
-      "LARGO 242 mm",
-      "ANCHO 162 mm",
-      "ALTURA 53 mm",
-      "ORIGINALES 28113-F0000",
-      "LYS AFL2220",
-      "PUROLATOR FA-62000",
-      "SAKURA A28930"
-    ],
-    "id": "filtros-24-01",
-    "imagen": "/static/images/productos/filtros-24-01.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 24
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "28113-2F800",
-    "marca": "",
-    "descripcion": "Hyundai Elantra Kia Cerato",
-    "vehiculos": [
-      "Hyundai",
-      "Kia"
-    ],
-    "caracteristicas": [
-      "LARGO 250 mm",
-      "ANCHO 172 mm",
-      "ALTURA 45 mm",
-      "ORIGINALES 28113-2F800"
-    ],
-    "id": "filtros-24-02",
-    "imagen": "/static/images/productos/filtros-24-02.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 24
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "IHC-4A900",
-    "marca": "",
-    "descripcion": "Hyundai Staria JAC Refine M1",
-    "vehiculos": [
-      "Hyundai",
-      "JAC"
-    ],
-    "caracteristicas": [
-      "LARGO - mm",
-      "ANCHO - mm",
-      "ALTURA - mm",
-      "ORIGINALES 97406-4A900"
-    ],
-    "id": "filtros-24-03",
-    "imagen": "/static/images/productos/filtros-24-03.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 24
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "28113-3K010",
-    "marca": "",
-    "descripcion": "Hyundai Sonata",
-    "vehiculos": [
-      "Hyundai"
-    ],
-    "caracteristicas": [
-      "LARGO 234 mm",
-      "ANCHO 193 mm",
-      "ALTURA 58 mm",
-      "28113-3K000",
-      "ORIGINALES",
-      "281133KS00"
-    ],
-    "id": "filtros-24-04",
-    "imagen": "/static/images/productos/filtros-24-04.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 24
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "1109230-HN",
-    "marca": "",
-    "descripcion": "Hyundai Sonara Vehículo Chino",
-    "vehiculos": [
-      "Hyundai"
-    ],
-    "caracteristicas": [
-      "LARGO 315 mm",
-      "ANCHO 275 mm",
-      "ALTURA 48 mm",
-      "ORIGINALES 1109230-HN"
-    ],
-    "id": "filtros-24-05",
-    "imagen": "/static/images/productos/filtros-24-05.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 24
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "28113-L1000 / IHA-N9000 / 28113-N9000",
-    "marca": "",
-    "descripcion": "Hyundai Santa Fe Sorento Moderno 2020",
-    "vehiculos": [
-      "Hyundai"
-    ],
-    "caracteristicas": [
-      "LARGO 280 mm",
-      "ANCHO 162 mm",
-      "ALTURA 43 mm",
-      "28113-N9000",
-      "ORIGINALES",
-      "28113-L1000"
-    ],
-    "id": "filtros-24-06",
-    "imagen": "/static/images/productos/filtros-24-06.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 24
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "28113-4X000 / 28113-0U000",
-    "marca": "",
-    "descripcion": "Kia Soluto Soul Hyundai Verna 1.4L 2019 2",
-    "vehiculos": [
-      "Hyundai",
-      "Kia"
-    ],
-    "caracteristicas": [
-      "LARGO 244 mm",
-      "ANCHO 129 mm",
-      "ALTURA 44 mm",
-      "28113-2K000",
-      "ORIGINALES A-28620",
-      "DA-602"
-    ],
-    "id": "filtros-25-01",
-    "imagen": "/static/images/productos/filtros-25-01.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 25
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "1109130-U1510",
-    "marca": "",
-    "descripcion": "JAC S5 Suv 16 18",
-    "vehiculos": [
-      "JAC"
-    ],
-    "caracteristicas": [
-      "LARGO 238 mm",
-      "ANCHO 158 mm",
-      "ALTURA 53 mm",
-      "ORIGINALES 1109130-U1510"
-    ],
-    "id": "filtros-25-02",
-    "imagen": "/static/images/productos/filtros-25-02.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 25
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "1109120-U2210",
-    "marca": "",
-    "descripcion": "JAC Refine S3 Hyundai Santa Fe",
-    "vehiculos": [
-      "Hyundai",
-      "JAC"
-    ],
-    "caracteristicas": [
-      "LARGO 234 mm",
-      "ANCHO 190 mm",
-      "ALTURA 55 mm",
-      "ORIGINALES 1109120U2210"
-    ],
-    "id": "filtros-25-03",
-    "imagen": "/static/images/productos/filtros-25-03.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 25
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "110130-U8050",
-    "marca": "",
-    "descripcion": "JAC J2 Hafei Lobo 16",
-    "vehiculos": [
-      "Hafei",
-      "JAC"
-    ],
-    "caracteristicas": [
-      "LARGO 230 mm",
-      "ANCHO 160 mm",
-      "ALTURA 40 mm",
-      "ORIGINALES 68037 059AA"
-    ],
-    "id": "filtros-25-04",
-    "imagen": "/static/images/productos/filtros-25-04.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 25
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "1109120-U8510",
-    "marca": "",
-    "descripcion": "JAC J4 Sedan 18",
-    "vehiculos": [
-      "JAC"
-    ],
-    "caracteristicas": [
-      "LARGO 258 mm",
-      "ANCHO 129 mm",
-      "ALTURA 45 mm",
-      "ORIGINALES 1109120-U8510"
-    ],
-    "id": "filtros-25-05",
-    "imagen": "/static/images/productos/filtros-25-05.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 25
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "1109120-U8710",
-    "marca": "",
-    "descripcion": "JAC S2 1.51L 15 20",
-    "vehiculos": [
-      "JAC"
-    ],
-    "caracteristicas": [
-      "LARGO 323 mm",
-      "ANCHO 218 mm",
-      "ALTURA 42 mm",
-      "ORIGINALES 1109120-U8710"
-    ],
-    "id": "filtros-26-01",
-    "imagen": "/static/images/productos/filtros-26-01.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 26
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "1109130-U9020 / 1109101-M16",
-    "marca": "",
-    "descripcion": "JAC Great Wall c/borde de jebe (1109101-M16)",
-    "vehiculos": [
-      "Great Wall",
-      "JAC"
-    ],
-    "caracteristicas": [
-      "LARGO 254 mm",
-      "ANCHO 124 mm",
-      "ALTURA 48 mm",
-      "ORIGINALES 1109130-U9020"
-    ],
-    "id": "filtros-26-02",
-    "imagen": "/static/images/productos/filtros-26-02.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 26
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "IHA-0007 / 1109120V5070",
-    "marca": "",
-    "descripcion": "1109120-V5070 Jac JS4 camioneta 21",
-    "vehiculos": [
-      "JAC"
-    ],
-    "caracteristicas": [
-      "LARGO 313 mm",
-      "ANCHO 209 mm",
-      "ALTURA 39 mm",
-      "ORIGINALES 19021501"
-    ],
-    "id": "filtros-26-03",
-    "imagen": "/static/images/productos/filtros-26-03.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 26
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "1109130-V6500",
-    "marca": "",
-    "descripcion": "JAC Refine 2.0 L 16",
-    "vehiculos": [
-      "JAC"
-    ],
-    "caracteristicas": [
-      "LARGO 276 mm",
-      "ANCHO 212 mm",
-      "ALTURA 50 mm",
-      "ORIGINALES 1109130-V6500"
-    ],
-    "id": "filtros-26-04",
-    "imagen": "/static/images/productos/filtros-26-04.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 26
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "IHA-E010",
-    "marca": "",
-    "descripcion": "HFC-1204 JAC CAMION",
-    "vehiculos": [
-      "JAC"
-    ],
-    "caracteristicas": [
-      "DIÁMETRO EXTERNO 288 mm",
-      "DIÁMETRO INTERNO 243 mm",
-      "ALTURA 134 mm",
-      "ORIGINALES HFC-1204"
-    ],
-    "id": "filtros-26-05",
-    "imagen": "/static/images/productos/filtros-26-05.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 26
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "HA-P3030/ 1109130-P3030",
-    "marca": "",
-    "descripcion": "1109130-P3030 JAC T6",
-    "vehiculos": [
-      "JAC"
-    ],
-    "caracteristicas": [
-      "LARGO - mm",
-      "ANCHO - mm",
-      "ALTURA - mm",
-      "ORIGINALES 1109130-P3030"
-    ],
-    "id": "filtros-26-06",
-    "imagen": "/static/images/productos/filtros-26-06.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 26
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "IHA-P3040 / 1109130-P3040",
-    "marca": "",
-    "descripcion": "1109130-P3040 JAC T6 T8 Pickup Petrolero",
-    "vehiculos": [
-      "JAC"
-    ],
-    "caracteristicas": [
-      "LARGO 299 mm",
-      "ANCHO 232 mm",
-      "ALTURA 33 mm",
-      "ORIGINALES 1109130-P3040"
-    ],
-    "id": "filtros-27-01",
-    "imagen": "/static/images/productos/filtros-27-01.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 27
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "S11090010-A7",
-    "marca": "",
-    "descripcion": "JAC Sunray 2,8 Wngle 6",
-    "vehiculos": [
-      "JAC"
-    ],
-    "caracteristicas": [
-      "LARGO 270 mm",
-      "ANCHO 210 mm",
-      "ALTURA 60 mm",
-      "ORIGINALES S11090010-A7"
-    ],
-    "id": "filtros-27-02",
-    "imagen": "/static/images/productos/filtros-27-02.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 27
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "IHA-00148AA",
-    "marca": "",
-    "descripcion": "JAC Sunray 2,8 Wngle 6",
-    "vehiculos": [
-      "JAC"
-    ],
-    "caracteristicas": [
-      "LARGO 270 mm",
-      "ANCHO 210 mm",
-      "ALTURA 60 mm",
-      "ORIGINALES S11090010-A7"
-    ],
-    "id": "filtros-27-03",
-    "imagen": "/static/images/productos/filtros-27-03.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 27
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "IHA-T15",
-    "marca": "",
-    "descripcion": "Jetour X70",
-    "vehiculos": [
-      "Jetour"
-    ],
-    "caracteristicas": [
-      "LARGO 264.5 mm",
-      "ANCHO 187.5 mm",
-      "ALTURA 47.5 mm",
-      "ORIGINALES IHA-T15"
-    ],
-    "id": "filtros-27-04",
-    "imagen": "/static/images/productos/filtros-27-04.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 27
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "IHA-F08HD/ F08-1108211",
-    "marca": "",
-    "descripcion": "Jetour X70 Plus Modelo Jebe",
-    "vehiculos": [
-      "Jetour"
-    ],
-    "caracteristicas": [
-      "LARGO 315 mm",
-      "ANCHO 186 mm",
-      "ALTURA 55 mm",
-      "ORIGINALES F08HD-1109111HD"
-    ],
-    "id": "filtros-27-05",
-    "imagen": "/static/images/productos/filtros-27-05.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 27
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "IHA-EJP1",
-    "marca": "",
-    "descripcion": "JMC Vigus New 22",
-    "vehiculos": [
-      "JMC"
-    ],
-    "caracteristicas": [
-      "LARGO 314 mm",
-      "ANCHO 245 mm",
-      "ALTURA 47 mm",
-      "ORIGINALES EJP1-9601"
-    ],
-    "id": "filtros-28-01",
-    "imagen": "/static/images/productos/filtros-28-01.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 28
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "E9P2-9601-AA / E9P2-9601AA",
-    "marca": "",
-    "descripcion": "JMC VIGUS PICKUP DIESEL 2.4L 2011-UP, FORD.",
-    "vehiculos": [
-      "Ford",
-      "JMC"
-    ],
-    "caracteristicas": [
-      "LARGO -",
-      "ANCHO -",
-      "ALTURA -",
-      "ORIGINALES -"
-    ],
-    "id": "filtros-28-02",
-    "imagen": "/static/images/productos/filtros-28-02.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 28
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "AHP0002",
-    "marca": "",
-    "descripcion": "Keyton EX80 Mini Van (EX80-01)",
-    "vehiculos": [
-      "Keyton"
-    ],
-    "caracteristicas": [
-      "LARGO - mm",
-      "ANCHO - mm",
-      "ALTURA - mm",
-      "ORIGINALES AHP0002"
-    ],
-    "id": "filtros-28-03",
-    "imagen": "/static/images/productos/filtros-28-03.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 28
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "M1109160",
-    "marca": "",
-    "descripcion": "Lifan Foison MInivan",
-    "vehiculos": [
-      "Lifan"
-    ],
-    "caracteristicas": [
-      "LARGO 222 mm",
-      "ANCHO 182 mm",
-      "ALTURA 50 mm",
-      "ORIGINALES M1109160"
-    ],
-    "id": "filtros-28-04",
-    "imagen": "/static/images/productos/filtros-28-04.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 28
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "S1109160",
-    "marca": "",
-    "descripcion": "LIFAN X60 MINIVAN",
-    "vehiculos": [
-      "Lifan"
-    ],
-    "caracteristicas": [
-      "LARGO -",
-      "ANCHO -",
-      "ALTURA -",
-      "ORIGINALES -"
-    ],
-    "id": "filtros-28-05",
-    "imagen": "/static/images/productos/filtros-28-05.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 28
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "IHA-111578",
-    "marca": "",
-    "descripcion": "MAXUS G10",
-    "vehiculos": [
-      "Maxus"
-    ],
-    "caracteristicas": [
-      "LARGO -",
-      "ANCHO -",
-      "ALTURA -",
-      "ORIGINALES -"
-    ],
-    "id": "filtros-29-01",
-    "imagen": "/static/images/productos/filtros-29-01.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 29
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "IHA-32809",
-    "marca": "",
-    "descripcion": "Maxus T60 Pickup",
-    "vehiculos": [
-      "Maxus"
-    ],
-    "caracteristicas": [
-      "LARGO 340 mm",
-      "ANCHO 164,5 mm",
-      "ALTURA 46 mm",
-      "ORIGINALES IHA-32809"
-    ],
-    "id": "filtros-29-02",
-    "imagen": "/static/images/productos/filtros-29-02.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 29
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "IHA-2662",
-    "marca": "",
-    "descripcion": "Maxus T60 2023",
-    "vehiculos": [
-      "Maxus"
-    ],
-    "caracteristicas": [
-      "LARGO 290 mm",
-      "ANCHO 258 mm",
-      "ALTURA 61 mm",
-      "ORIGINALES C00522662"
-    ],
-    "id": "filtros-29-03",
-    "imagen": "/static/images/productos/filtros-29-03.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 29
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "IHA-85321",
-    "marca": "",
-    "descripcion": "Maxus T60 Pickup con malla",
-    "vehiculos": [
-      "Maxus"
-    ],
-    "caracteristicas": [
-      "LARGO 296 mm",
-      "ANCHO 264 mm",
-      "ALTURA 52 mm",
-      "ORIGINALES Q33101-020"
-    ],
-    "id": "filtros-29-04",
-    "imagen": "/static/images/productos/filtros-29-04.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 29
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "IHA-MXV90",
-    "marca": "",
-    "descripcion": "Maxus V90 Van Pasajeros",
-    "vehiculos": [
-      "Maxus"
-    ],
-    "caracteristicas": [
-      "LARGO 319 mm",
-      "ANCHO 155 mm",
-      "ALTURA 52 mm",
-      "ORIGINALES IHA-MXV90"
-    ],
-    "id": "filtros-29-05",
-    "imagen": "/static/images/productos/filtros-29-05.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 29
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "AJ57-13-Z40",
-    "marca": "",
-    "descripcion": "Mazda CX7 2.3 07 10",
-    "vehiculos": [
-      "Mazda"
-    ],
-    "caracteristicas": [
-      "LARGO 310 mm",
-      "ANCHO 176 mm",
-      "ALTURA 49 mm",
-      "ORIGINALES AJ57-13-Z40"
-    ],
-    "id": "filtros-30-01",
-    "imagen": "/static/images/productos/filtros-30-01.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 30
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "CY01-13-Z40",
-    "marca": "",
-    "descripcion": "CX9 V6 3.5L 10  Ford Fusion V6 3.5L 10 (CY09-13-Z40A)",
-    "vehiculos": [
-      "Ford"
-    ],
-    "caracteristicas": [
-      "LARGO 304 mm",
-      "ANCHO 169 mm",
-      "ALTURA 43 mm",
-      "ORIGINALES CY01-13-Z40"
-    ],
-    "id": "filtros-30-02",
-    "imagen": "/static/images/productos/filtros-30-02.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 30
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "IHA-02650 / CA100009070",
-    "marca": "",
-    "descripcion": "8981402650 Mazda BT50 21",
-    "vehiculos": [
-      "Mazda"
-    ],
-    "caracteristicas": [
-      "LARGO 253 mm",
-      "ANCHO 232 mm",
-      "ALTURA 61 mm",
-      "19334583",
-      "ORIGINALES",
-      "93618634"
-    ],
-    "id": "filtros-30-03",
-    "imagen": "/static/images/productos/filtros-30-03.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 30
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "IHA-3A0A-J",
-    "marca": "",
-    "descripcion": "PAH9-13-3A0A Mazda CX-30 moder",
-    "vehiculos": [
-      "Mazda"
-    ],
-    "caracteristicas": [
-      "LARGO 259 mm",
-      "ANCHO 183 mm",
-      "ALTURA 55 mm",
-      "ORIGINALES PAH9-13-3A0A"
-    ],
-    "id": "filtros-30-04",
-    "imagen": "/static/images/productos/filtros-30-04.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 30
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "LF50-13-Z40A",
-    "marca": "",
-    "descripcion": "Mazda 3 LF 2.0L 03 13 Mazda 5 L5 2.5L 10 17",
-    "vehiculos": [
-      "Mazda"
-    ],
-    "caracteristicas": [
-      "LARGO 323 mm",
-      "ANCHO 240 mm",
-      "ALTURA 55 mm",
-      "ORIGINALES 50E-13-Z40AA",
-      "LF501-13-Z40",
-      "PUROLATOR FA-5013",
-      "SAKURA A1768"
-    ],
-    "id": "filtros-30-05",
-    "imagen": "/static/images/productos/filtros-30-05.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 30
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "P501-13-3A0",
-    "marca": "",
-    "descripcion": "CX-3 S5 1.5L 15  Demio P5 1.5L 15",
-    "vehiculos": [
-      "Mazda"
-    ],
-    "caracteristicas": [
-      "LARGO 228 mm",
-      "ANCHO 173 mm",
-      "ALTURA 48 mm",
-      "P501-133A0-Z03",
-      "ORIGINALES",
-      "P51F-13-3A0"
-    ],
-    "id": "filtros-30-06",
-    "imagen": "/static/images/productos/filtros-30-06.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 30
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "P501-13-3A0A",
-    "marca": "",
-    "descripcion": "CX5 PE 2.0L 11 17 PY 2.5L 11 17 Mazda 6PY 2.5L 15 18",
-    "vehiculos": [
-      "Mazda"
-    ],
-    "caracteristicas": [
-      "LARGO 269 mm",
-      "ANCHO 151 mm",
-      "ALTURA 37,5 mm",
-      "ORIGINALES PE07-13-3A0A",
-      "PE07-13-3A0",
-      "LYS AFL2223",
-      "PUROLATOR FA-3101",
-      "SAKURA A17200"
-    ],
-    "id": "filtros-31-01",
-    "imagen": "/static/images/productos/filtros-31-01.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 31
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "PE07-13-3A0A",
-    "marca": "",
-    "descripcion": "CX-5 SH 2.2L 11 17 CX-9 PY 2.5L 17 19 Mazda 6SH 2.2L 12 18",
-    "vehiculos": [
-      "Mazda"
-    ],
-    "caracteristicas": [
-      "LARGO 252 mm",
-      "ANCHO 203 mm",
-      "ALTURA 60 mm",
-      "SH01-12-3A0A",
-      "ORIGINALES PY8W-13-3A0",
-      "SH01-13-A0A"
-    ],
-    "id": "filtros-31-02",
-    "imagen": "/static/images/productos/filtros-31-02.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 31
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "PY8W-13-3A0 / SH0113-3A0A",
-    "marca": "",
-    "descripcion": "CX-5 SH 2.2L 11 17 CX-9 PY 2.5L17 19 Mazda 6 SH 2.2L 12 18",
-    "vehiculos": [
-      "Mazda"
-    ],
-    "caracteristicas": [
-      "LARGO 252 mm",
-      "ANCHO 203 mm",
-      "ALTURA 60 mm",
-      "SH01-13-3A0A",
-      "ORIGINALES PY8W-13-3A0",
-      "SH01-13-A0A"
-    ],
-    "id": "filtros-31-03",
-    "imagen": "/static/images/productos/filtros-31-03.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 31
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "RFAF-13-Z40",
-    "marca": "",
-    "descripcion": "Mazda 6 626 2003 2008 Cherry Tigo 5 2016 17",
-    "vehiculos": [
-      "Chery",
-      "Mazda"
-    ],
-    "caracteristicas": [
-      "LARGO 321 mm",
-      "ANCHO 176 mm",
-      "ALTURA 47,5 mm",
-      "0K2A5-13-Z40",
-      "ORIGINALES",
-      "0K2A5-13-Z40A"
-    ],
-    "id": "filtros-31-04",
-    "imagen": "/static/images/productos/filtros-31-04.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 31
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "B33G-13-Z40",
-    "marca": "",
-    "descripcion": "Familia B3 1.3L 98 03 Toyota Yaris M15 1.5L 20",
-    "vehiculos": [
-      "Toyota"
-    ],
-    "caracteristicas": [
-      "LARGO 239 mm",
-      "ANCHO 148 mm",
-      "ALTURA 42 mm",
-      "ORIGINALES B33G-13-Z40"
-    ],
-    "id": "filtros-31-05",
-    "imagen": "/static/images/productos/filtros-31-05.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 31
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "Y401-13-Z40 / 17801-0L050",
-    "marca": "",
-    "descripcion": "Filtro de aire Mazda Ford",
-    "vehiculos": [
-      "Ford",
-      "Mazda"
-    ],
-    "caracteristicas": [
-      "LARGO 383 mm",
-      "ANCHO 140 mm",
-      "ALTURA 50 mm",
-      "ORIGINALES 17801-0L050"
-    ],
-    "id": "filtros-31-06",
-    "imagen": "/static/images/productos/filtros-31-06.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 31
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "Z6E6-13-3A0",
-    "marca": "",
-    "descripcion": "3 ZM 1.6L 13 18",
-    "vehiculos": [
-      "Mazda"
-    ],
-    "caracteristicas": [
-      "LARGO 232 mm",
-      "ANCHO 155 mm",
-      "ALTURA 48 mm",
-      "ORIGINALES Z6E6-13-3A0"
-    ],
-    "id": "filtros-32-01",
-    "imagen": "/static/images/productos/filtros-32-01.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 32
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "60209-40104",
-    "marca": "",
-    "descripcion": "Mercedes Benz",
-    "vehiculos": [
-      "Mercedes-Benz"
-    ],
-    "caracteristicas": [
-      "LARGO 381 mm",
-      "ANCHO 169 mm",
-      "ALTURA 50 mm",
-      "ORIGINALES 60209-40204"
-    ],
-    "id": "filtros-32-02",
-    "imagen": "/static/images/productos/filtros-32-02.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 32
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "10377350",
-    "marca": "",
-    "descripcion": "MG 3",
-    "vehiculos": [
-      "MG"
-    ],
-    "caracteristicas": [
-      "LARGO -",
-      "ANCHO -",
-      "ALTURA -",
-      "ORIGINALES -"
-    ],
-    "id": "filtros-32-03",
-    "imagen": "/static/images/productos/filtros-32-03.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 32
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "30005099",
-    "marca": "",
-    "descripcion": "MG 3 11 19 (Saic)5 1.5 12",
-    "vehiculos": [
-      "MG"
-    ],
-    "caracteristicas": [
-      "LARGO 377 mm",
-      "ANCHO 180 mm",
-      "ALTURA 34,5 mm",
-      "ORIGINALES 30005099"
-    ],
-    "id": "filtros-32-04",
-    "imagen": "/static/images/productos/filtros-32-04.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 32
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "AHP-003 / MHELX4935",
-    "marca": "",
-    "descripcion": "MG SOQUEST DX3 MOD. 16-",
-    "vehiculos": [
-      "MG"
-    ],
-    "caracteristicas": [
-      "LARGO -",
-      "ANCHO -",
-      "ALTURA -",
-      "ORIGINALES -"
-    ],
-    "id": "filtros-33-01",
-    "imagen": "",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 33
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "1500A023 / 1500A086",
-    "marca": "",
-    "descripcion": "Galant Fortis 4B 2.0L 08 15 Lancer 4A1.5L 07 14 4B 2.0L 06 14 Citroen",
-    "vehiculos": [
-      "Citroën"
-    ],
-    "caracteristicas": [
-      "LARGO 270 mm",
-      "ANCHO 185 mm",
-      "ALTURA 53 mm",
-      "1500A086",
-      "ORIGINALES MZ690445",
-      "MZ690446"
-    ],
-    "id": "filtros-33-02",
-    "imagen": "/static/images/productos/filtros-33-02.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 33
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
     "codigo": "1500A098 / 1500A358",
     "marca": "",
     "descripcion": "Mitsubishi L200 Pick Up",
@@ -11478,10 +7438,7 @@
     "caracteristicas": [
       "LARGO 240,5 mm",
       "ANCHO 240,5 mm",
-      "ALTURA 54 mm",
-      "1500A098",
-      "ORIGINALES AFL-098",
-      "DA-2098"
+      "ALTURA 54 mm"
     ],
     "id": "filtros-33-03",
     "imagen": "/static/images/productos/filtros-33-03.webp",
@@ -11492,138 +7449,7 @@
     "categoria": "Filtros de aire",
     "nombre": "Filtro de aire",
     "subcategoria": "",
-    "codigo": "1500A687",
-    "marca": "",
-    "descripcion": "X-Pander 17",
-    "vehiculos": [
-      "MG"
-    ],
-    "caracteristicas": [
-      "LARGO 253 mm",
-      "ANCHO 123 mm",
-      "ALTURA 60 mm",
-      "ORIGINALES 1500A687"
-    ],
-    "id": "filtros-33-04",
-    "imagen": "/static/images/productos/filtros-33-04.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 33
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "16546-V0100M",
-    "marca": "",
-    "descripcion": "NISSAN AD WAGON 2.0 10  SUNNY CD17 (AFL462) C/MALLA",
-    "vehiculos": [
-      "Nissan"
-    ],
-    "caracteristicas": [
-      "LARGO -",
-      "ANCHO -",
-      "ALTURA -",
-      "ORIGINALES -"
-    ],
-    "id": "filtros-33-05",
-    "imagen": "",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 33
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "16546-3TA0A",
-    "marca": "",
-    "descripcion": "ALTIMAQR25 2.5L 12 18",
-    "vehiculos": [
-      "Nissan"
-    ],
-    "caracteristicas": [
-      "LARGO 290 mm",
-      "ANCHO 285 mm",
-      "ALTURA 28 mm",
-      "16546-3TA0B",
-      "ORIGINALES 16546-3TA1B",
-      "16546-3TA2A"
-    ],
-    "id": "filtros-33-06",
-    "imagen": "/static/images/productos/filtros-33-06.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 33
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "16546-6CB0A",
-    "marca": "",
-    "descripcion": "ALTIMA 2.0L 18  2.5L18",
-    "vehiculos": [
-      "Nissan"
-    ],
-    "caracteristicas": [
-      "LARGO 242 mm",
-      "ANCHO 225 mm",
-      "ALTURA 45 mm",
-      "ORIGINALES 16546-6CA0A",
-      "16546-6CA0B"
-    ],
-    "id": "filtros-34-01",
-    "imagen": "/static/images/productos/filtros-34-01.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 34
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "16546-5FN1A",
-    "marca": "",
-    "descripcion": "March 19 Clio 19  Renault Clio V Hatchback 19",
-    "vehiculos": [
-      "Renault"
-    ],
-    "caracteristicas": [
-      "LARGO 233 mm",
-      "ANCHO 128 mm",
-      "ALTURA 55 mm",
-      "ORIGINALES 16546-5FN1A"
-    ],
-    "id": "filtros-34-02",
-    "imagen": "/static/images/productos/filtros-34-02.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 34
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "16546-41B00",
-    "marca": "",
-    "descripcion": "March CR14 1.4L 02 10 CR12 1.2L 06 16 Mazda Familia CR12 1.2L 07 17",
-    "vehiculos": [
-      "Mazda"
-    ],
-    "caracteristicas": [
-      "LARGO 170,4 mm",
-      "ANCHO 158,4 mm",
-      "ALTURA 33,5 mm",
-      "ORIGINALES 16546-OU800",
-      "PUROLATOR FA-4641",
-      "SAKURA A1832"
-    ],
-    "id": "filtros-34-03",
-    "imagen": "/static/images/productos/filtros-34-03.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 34
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "16546-73C10 / AFL20",
+    "codigo": "16546-73C10",
     "marca": "",
     "descripcion": "NISSAN SANNY 1.3 MOD. 2001-2015, SENTRA 1.6 MOD. 2009- 2014, S-TRAIL S/MALLA AFL20",
     "vehiculos": [
@@ -11632,589 +7458,12 @@
     "caracteristicas": [
       "LARGO -",
       "ANCHO -",
-      "ALTURA -",
-      "ORIGINALES -"
+      "ALTURA -"
     ],
     "id": "filtros-34-04",
     "imagen": "/static/images/productos/filtros-34-04.webp",
     "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
     "pagina": 34
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "16546-JD20A",
-    "marca": "",
-    "descripcion": "Qashgai HR16DE 1.6L 06 17 Renault Koleos HYOK 2.0L 07 16",
-    "vehiculos": [
-      "Renault"
-    ],
-    "caracteristicas": [
-      "LARGO 235 mm",
-      "ANCHO 165 mm",
-      "ALTURA 58 mm",
-      "16500JD200",
-      "16546-JD20B",
-      "ORIGINALES 16546-JG70A",
-      "165468850R"
-    ],
-    "id": "filtros-34-05",
-    "imagen": "/static/images/productos/filtros-34-05.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 34
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "16546-ED500",
-    "marca": "",
-    "descripcion": "March HR15DE 1.5L 13  Tiida SC11X 1.6L 07 17 con malla y metal",
-    "vehiculos": [
-      "Nissan"
-    ],
-    "caracteristicas": [
-      "LARGO 231 mm",
-      "ANCHO 135 mm",
-      "ALTURA 33,5 mm",
-      "ORIGINALES 1N0813Z40",
-      "PUROLATOR FA-500",
-      "SAKURA A1878"
-    ],
-    "id": "filtros-34-06",
-    "imagen": "/static/images/productos/filtros-34-06.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 34
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "IHA-LA0A-O / 16546-6LA0A",
-    "marca": "",
-    "descripcion": "16546-6LA0A Nissan Versa 20 Material tipo original",
-    "vehiculos": [
-      "Nissan"
-    ],
-    "caracteristicas": [
-      "LARGO 210 mm",
-      "ANCHO 174 mm",
-      "ALTURA 37 mm",
-      "ORIGINALES 16546-6LA0A"
-    ],
-    "id": "filtros-35-01",
-    "imagen": "/static/images/productos/filtros-35-01.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 35
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "16546-00QAK / 1654-600Q0E / 16546-BN7001654600Q1F",
-    "marca": "",
-    "descripcion": "RENAULT CLIO II 1.5 10 07 LOGAN 1.5 08",
-    "vehiculos": [
-      "Renault"
-    ],
-    "caracteristicas": [
-      "LARGO 377 mm",
-      "ANCHO 82 mm",
-      "ALTURA 57 mm",
-      "1654-600Q0E",
-      "ORIGINALES 16546-BN700",
-      "1654600Q1F"
-    ],
-    "id": "filtros-35-02",
-    "imagen": "/static/images/productos/filtros-35-02.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 35
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "IHA-6RA0A",
-    "marca": "",
-    "descripcion": "16546-6RA0A NISSAN X-TRAIL23",
-    "vehiculos": [
-      "Nissan"
-    ],
-    "caracteristicas": [
-      "LARGO 195 mm",
-      "ANCHO 170 mm",
-      "ALTURA 59 mm",
-      "16546-6RA0A",
-      "ORIGINALES 16546-6RC1A"
-    ],
-    "id": "filtros-35-03",
-    "imagen": "/static/images/productos/filtros-35-03.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 35
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "IHA-6859R",
-    "marca": "",
-    "descripcion": "Nissan Renault Kaptur 20",
-    "vehiculos": [
-      "Nissan",
-      "Renault"
-    ],
-    "caracteristicas": [
-      "LARGO 223 mm",
-      "ANCHO 124 mm",
-      "ALTURA 64 mm",
-      "ORIGINALES 16 54 668 59R"
-    ],
-    "id": "filtros-35-04",
-    "imagen": "/static/images/productos/filtros-35-04.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 35
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "16546-7674R / 16546-00Q3D",
-    "marca": "",
-    "descripcion": "Renault Duster Captur 16  Clio IV Furgon Logan II Familia",
-    "vehiculos": [
-      "Renault"
-    ],
-    "caracteristicas": [
-      "LARGO 270 mm",
-      "ANCHO 124/144 mm",
-      "ALTURA 61 mm",
-      "ORIGINALES 16546-00Q3D"
-    ],
-    "id": "filtros-35-05",
-    "imagen": "/static/images/productos/filtros-35-05.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 35
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "1444-P1",
-    "marca": "",
-    "descripcion": "Citroen Xantia Peugeot 306 1,8 00.005 Renault Clio II 1.4",
-    "vehiculos": [
-      "Citroën",
-      "Peugeot",
-      "Renault"
-    ],
-    "caracteristicas": [
-      "LARGO 302 mm",
-      "ANCHO 103 mm",
-      "ALTURA 50 mm",
-      "ORIGINALES 1444-P1"
-    ],
-    "id": "filtros-36-01",
-    "imagen": "/static/images/productos/filtros-36-01.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 36
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "16546-0509R",
-    "marca": "",
-    "descripcion": "Renault Clio Furgon 1.4  Meganne 16",
-    "vehiculos": [
-      "Renault"
-    ],
-    "caracteristicas": [
-      "LARGO 272 mm",
-      "ANCHO 124 mm",
-      "ALTURA 79 mm",
-      "ORIGINALES 16546-0509R"
-    ],
-    "id": "filtros-36-02",
-    "imagen": "/static/images/productos/filtros-36-02.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 36
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "77010-42841",
-    "marca": "",
-    "descripcion": "Renault Clio II 1.6 98 05",
-    "vehiculos": [
-      "Renault"
-    ],
-    "caracteristicas": [
-      "LARGO 295 mm",
-      "ANCHO 102 mm",
-      "ALTURA 50 mm",
-      "ORIGINALES 77 01 042 841"
-    ],
-    "id": "filtros-36-03",
-    "imagen": "/static/images/productos/filtros-36-03.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 36
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "77010-45724",
-    "marca": "",
-    "descripcion": "Renault Duster 11 15 Kangoo 07 13 Clio II 1.6 10 16 Megane II 1.4 02 12 Logan I 1.6 07",
-    "vehiculos": [
-      "Renault"
-    ],
-    "caracteristicas": [
-      "LARGO 176 mm",
-      "ANCHO 140 mm",
-      "ALTURA 78 mm",
-      "ORIGINALES 16546-00Q3G",
-      "16546-00QAA",
-      "PUROLATOR FA-45724",
-      "SAKURA A25440"
-    ],
-    "id": "filtros-36-04",
-    "imagen": "/static/images/productos/filtros-36-04.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 36
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "16546-9466R",
-    "marca": "",
-    "descripcion": "Renault Logan I 1.6 12 14 Sandero 1.4 08 14",
-    "vehiculos": [
-      "Renault"
-    ],
-    "caracteristicas": [
-      "LARGO 326 mm",
-      "ANCHO 97 mm",
-      "ALTURA 59 mm",
-      "ORIGINALES 16546-9466R",
-      "PUROLATOR FA-9466",
-      "SAKURA A25990"
-    ],
-    "id": "filtros-36-05",
-    "imagen": "/static/images/productos/filtros-36-05.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 36
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "16546-8558R",
-    "marca": "",
-    "descripcion": "Nissan Renault 2020",
-    "vehiculos": [
-      "Nissan",
-      "Renault"
-    ],
-    "caracteristicas": [
-      "LARGO 248 mm",
-      "ANCHO 174 mm",
-      "ALTURA 34 mm",
-      "ORIGINALES 16546-8558R"
-    ],
-    "id": "filtros-36-06",
-    "imagen": "/static/images/productos/filtros-36-06.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 36
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "23140-34101",
-    "marca": "",
-    "descripcion": "Korando 2.0 12  New Action 2.0 13",
-    "vehiculos": [
-      "SsangYong"
-    ],
-    "caracteristicas": [
-      "LARGO 220 mm",
-      "ANCHO 145 mm",
-      "ALTURA 55 mm",
-      "2311334100",
-      "ORIGINALES 2314034100",
-      "2311334101"
-    ],
-    "id": "filtros-37-01",
-    "imagen": "/static/images/productos/filtros-37-01.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 37
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "23150-35300",
-    "marca": "",
-    "descripcion": "Ssangyong Rexton 17",
-    "vehiculos": [
-      "SsangYong"
-    ],
-    "caracteristicas": [
-      "LARGO 302.5 mm",
-      "ANCHO 250 mm",
-      "ALTURA 56 mm",
-      "ORIGINALES 2314036300"
-    ],
-    "id": "filtros-37-02",
-    "imagen": "/static/images/productos/filtros-37-02.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 37
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "IHA-08040 / 23190-08040",
-    "marca": "",
-    "descripcion": "23190.37300 Filtro aire Ssangyong Tivoli 19",
-    "vehiculos": [
-      "SsangYong"
-    ],
-    "caracteristicas": [
-      "LARGO 267 mm",
-      "ANCHO 189 mm",
-      "ALTURA 51 mm",
-      "ORIGINALES 23190.37300"
-    ],
-    "id": "filtros-37-03",
-    "imagen": "/static/images/productos/filtros-37-03.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 37
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "23190-08400 / 23190-08021 / 23190-08040 / 23190-08403",
-    "marca": "",
-    "descripcion": "Ssangyong Rexton",
-    "vehiculos": [
-      "SsangYong"
-    ],
-    "caracteristicas": [
-      "LARGO 362 mm",
-      "ANCHO 206 mm",
-      "ALTURA 58 mm",
-      "ORIGINALES 23190-08040"
-    ],
-    "id": "filtros-37-04",
-    "imagen": "/static/images/productos/filtros-37-04.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 37
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "IHA-37300 / 23190-37300",
-    "marca": "",
-    "descripcion": "Tivoli 1.6L 15  4x4 15  XLV-SUV 16",
-    "vehiculos": [
-      "SsangYong"
-    ],
-    "caracteristicas": [
-      "LARGO 243 mm",
-      "ANCHO 188 mm",
-      "ALTURA 37 mm",
-      "ORIGINALES 23150-35300"
-    ],
-    "id": "filtros-37-05",
-    "imagen": "/static/images/productos/filtros-37-05.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 37
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "16546-AA150",
-    "marca": "",
-    "descripcion": "SUBARU FORESTA 2.0L 2018 - UP, IMPRESA 1.6L 2016-UP",
-    "vehiculos": [
-      "Subaru"
-    ],
-    "caracteristicas": [
-      "LARGO -",
-      "ANCHO -",
-      "ALTURA -",
-      "ORIGINALES -"
-    ],
-    "id": "filtros-38-01",
-    "imagen": "/static/images/productos/filtros-38-01.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 38
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "13780-85K00 / 13720-85K00",
-    "marca": "",
-    "descripcion": "Alto K6S 09 14 Mazda",
-    "vehiculos": [
-      "Mazda"
-    ],
-    "caracteristicas": [
-      "LARGO 255.2 mm",
-      "ANCHO 179.5 mm",
-      "ALTURA 55 mm",
-      "ORIGINALES 13780-85K00"
-    ],
-    "id": "filtros-38-02",
-    "imagen": "/static/images/productos/filtros-38-02.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 38
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "13780-53M00",
-    "marca": "",
-    "descripcion": "Maruti Alto 800 12 16 (253.5*263.5*91)",
-    "vehiculos": [
-      "Suzuki"
-    ],
-    "caracteristicas": [
-      "LARGO 263.5 mm",
-      "ANCHO 91 mm",
-      "ALTURA 51 mm",
-      "ORIGINALES 13780M53M00",
-      "13870M53M00",
-      "PUROLATOR FA-530"
-    ],
-    "id": "filtros-38-03",
-    "imagen": "/static/images/productos/filtros-38-03.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 38
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "13780-53M30",
-    "marca": "",
-    "descripcion": "Alto 13  Maruti Alto 17",
-    "vehiculos": [
-      "Suzuki"
-    ],
-    "caracteristicas": [
-      "LARGO 191mm",
-      "ANCHO 159 mm",
-      "ALTURA 37 mm",
-      "ORIGINALES 13780-53M30"
-    ],
-    "id": "filtros-38-04",
-    "imagen": "/static/images/productos/filtros-38-04.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 38
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "13780-68P00",
-    "marca": "",
-    "descripcion": "Suzuki Baleno 17 18",
-    "vehiculos": [
-      "Suzuki"
-    ],
-    "caracteristicas": [
-      "LARGO 354 mm",
-      "ANCHO 174 mm",
-      "ALTURA 25 mm",
-      "13780-68PA0",
-      "ORIGINALES 13780-M68P00",
-      "13780-M68PA0",
-      "PUROLATOR FA-68180"
-    ],
-    "id": "filtros-38-05",
-    "imagen": "/static/images/productos/filtros-38-05.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 38
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "13780-77A00",
-    "marca": "",
-    "descripcion": "Minivan Changhe Suzuki Jimny c/malla",
-    "vehiculos": [
-      "Changhe",
-      "Suzuki"
-    ],
-    "caracteristicas": [
-      "LARGO 240 mm",
-      "ANCHO 144 mm",
-      "ALTURA 52 mm",
-      "ORIGINALES 13780-81AA0",
-      "LYS AFL3780",
-      "PUROLATOR FA-7710",
-      "SAKURA A1426"
-    ],
-    "id": "filtros-39-01",
-    "imagen": "/static/images/productos/filtros-39-01.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 39
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "IHA-81R10",
-    "marca": "",
-    "descripcion": "13780.81R10 Filtro aire Suzuki Celerio 22",
-    "vehiculos": [
-      "Suzuki"
-    ],
-    "caracteristicas": [
-      "LARGO 265 mm",
-      "ANCHO 224/125 mm",
-      "ALTURA 27 mm",
-      "ORIGINALES IHA-81R10"
-    ],
-    "id": "filtros-39-02",
-    "imagen": "/static/images/productos/filtros-39-02.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 39
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "13780-C3100",
-    "marca": "",
-    "descripcion": "Changhe Frada MInivan Chino Suzuki",
-    "vehiculos": [
-      "Changhe",
-      "Suzuki"
-    ],
-    "caracteristicas": [
-      "LARGO 220 mm",
-      "ANCHO 142 mm",
-      "ALTURA 49.5 mm",
-      "ORIGINALES 13780-C3100",
-      "PUROLATOR FA-33100"
-    ],
-    "id": "filtros-39-03",
-    "imagen": "/static/images/productos/filtros-39-03.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 39
   },
   {
     "categoria": "Filtros de aire",
@@ -12229,120 +7478,12 @@
     "caracteristicas": [
       "LARGO 223 mm",
       "ANCHO 173 mm",
-      "ALTURA 38 mm",
-      "ORIGINALES 13780-73R00-000",
-      "PUROLATOR FA-73200",
-      "SAKURA A14600"
+      "ALTURA 38 mm"
     ],
     "id": "filtros-39-04",
     "imagen": "/static/images/productos/filtros-39-04.webp",
     "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
     "pagina": 39
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "IHA-776SA0",
-    "marca": "",
-    "descripcion": "SUZUKI GRAN VITARA 2022 - UP 1.5L",
-    "vehiculos": [
-      "Suzuki"
-    ],
-    "caracteristicas": [
-      "LARGO -",
-      "ANCHO -",
-      "ALTURA -",
-      "ORIGINALES -"
-    ],
-    "id": "filtros-39-05",
-    "imagen": "/static/images/productos/filtros-39-05.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 39
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "IHA-78R00",
-    "marca": "",
-    "descripcion": "13780-78R00 Suzuki Jimny Moderno",
-    "vehiculos": [
-      "Suzuki"
-    ],
-    "caracteristicas": [
-      "LARGO 249 mm",
-      "ANCHO 214 mm",
-      "ALTURA 31 mm",
-      "ORIGINALES 13780-78R00-000"
-    ],
-    "id": "filtros-39-06",
-    "imagen": "/static/images/productos/filtros-39-06.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 39
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "IHA-53T50",
-    "marca": "",
-    "descripcion": "SUZUKI NEW S-PRESSO 2022-UP",
-    "vehiculos": [
-      "Suzuki"
-    ],
-    "caracteristicas": [
-      "LARGO -",
-      "ANCHO -",
-      "ALTURA -",
-      "ORIGINALES -"
-    ],
-    "id": "filtros-40-01",
-    "imagen": "/static/images/productos/filtros-40-01.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 40
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "13780-61J00",
-    "marca": "",
-    "descripcion": "Suzuki APV GD 1.6 05 06",
-    "vehiculos": [
-      "Suzuki"
-    ],
-    "caracteristicas": [
-      "LARGO -",
-      "ANCHO -",
-      "ALTURA -",
-      "ORIGINALES -"
-    ],
-    "id": "filtros-40-02",
-    "imagen": "/static/images/productos/filtros-40-02.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 40
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "13780-68M00",
-    "marca": "",
-    "descripcion": "Suzuki SX4 S-Cross 1.4L 16",
-    "vehiculos": [
-      "Suzuki"
-    ],
-    "caracteristicas": [
-      "LARGO 306 mm",
-      "ANCHO 273 mm",
-      "ALTURA 23 mm",
-      "ORIGINALES 13780-68M00-000"
-    ],
-    "id": "filtros-40-03",
-    "imagen": "/static/images/productos/filtros-40-03.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 40
   },
   {
     "categoria": "Filtros de aire",
@@ -12357,79 +7498,12 @@
     "caracteristicas": [
       "LARGO 236 mm",
       "ANCHO 146 mm",
-      "ALTURA 33 mm",
-      "ORIGINALES 13780-74L00-000",
-      "PUROLATOR FA-740",
-      "SAKURA A14490"
+      "ALTURA 33 mm"
     ],
     "id": "filtros-40-04",
     "imagen": "/static/images/productos/filtros-40-04.webp",
     "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
     "pagina": 40
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "13780-M62S00",
-    "marca": "",
-    "descripcion": "Suzuki S-Pressu",
-    "vehiculos": [
-      "Suzuki"
-    ],
-    "caracteristicas": [
-      "LARGO 210 mm",
-      "ANCHO 140 mm",
-      "ALTURA 45 mm",
-      "ORIGINALES 13780-62S00"
-    ],
-    "id": "filtros-40-05",
-    "imagen": "/static/images/productos/filtros-40-05.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 40
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "1109101-D01",
-    "marca": "",
-    "descripcion": "Filtro de Aire Shineray X7",
-    "vehiculos": [
-      "Shineray"
-    ],
-    "caracteristicas": [
-      "LARGO 256 mm",
-      "ANCHO 43 mm",
-      "ALTURA 197 mm",
-      "ORIGINALES OEM: 1109101-D01"
-    ],
-    "id": "filtros-41-01",
-    "imagen": "/static/images/productos/filtros-41-01.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 41
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "IHA-01E01/ 1109101-E01",
-    "marca": "",
-    "descripcion": "Shineray SWM G01",
-    "vehiculos": [
-      "SWM",
-      "Shineray"
-    ],
-    "caracteristicas": [
-      "LARGO 272 mm",
-      "ANCHO 208 mm",
-      "ALTURA 41 mm",
-      "ORIGINALES IHA-01E01"
-    ],
-    "id": "filtros-41-02",
-    "imagen": "/static/images/productos/filtros-41-02.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 41
   },
   {
     "categoria": "Filtros de aire",
@@ -12444,11 +7518,7 @@
     "caracteristicas": [
       "LARGO 226 mm",
       "ANCHO 167 mm",
-      "ALTURA 42 mm",
-      "ORIGINALES V91120013",
-      "LYS AFL2058",
-      "PUROLATOR FA-5136",
-      "SAKURA A1138"
+      "ALTURA 42 mm"
     ],
     "id": "filtros-41-03",
     "imagen": "/static/images/productos/filtros-41-03.webp",
@@ -12468,8 +7538,7 @@
     "caracteristicas": [
       "LARGO 268 mm",
       "ANCHO 171 mm",
-      "ALTURA 42 mm",
-      "ORIGINALES 17801-02030"
+      "ALTURA 42 mm"
     ],
     "id": "filtros-41-04",
     "imagen": "/static/images/productos/filtros-41-04.webp",
@@ -12489,11 +7558,7 @@
     "caracteristicas": [
       "LARGO 319 mm",
       "ANCHO 194 mm",
-      "ALTURA 40 mm",
-      "ORIGINALES 17801-08010",
-      "LYS AFL2013",
-      "PUROLATOR A-24645",
-      "SAKURA A1139"
+      "ALTURA 40 mm"
     ],
     "id": "filtros-42-01",
     "imagen": "/static/images/productos/filtros-42-01.webp",
@@ -12513,34 +7578,10 @@
     "caracteristicas": [
       "LARGO 309 mm",
       "ANCHO 155 mm",
-      "ALTURA 42 mm",
-      "ORIGINALES 17801-02030"
+      "ALTURA 42 mm"
     ],
     "id": "filtros-42-02",
     "imagen": "/static/images/productos/filtros-42-02.webp",
-    "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
-    "pagina": 42
-  },
-  {
-    "categoria": "Filtros de aire",
-    "nombre": "Filtro de aire",
-    "subcategoria": "",
-    "codigo": "17801-31130/17801-0P050/17801-0P501",
-    "marca": "",
-    "descripcion": "Donge Durango 3.6 11  Toyota Camry 3.0 11",
-    "vehiculos": [
-      "Toyota"
-    ],
-    "caracteristicas": [
-      "LARGO 245 mm",
-      "ANCHO 223 mm",
-      "ALTURA 55 mm",
-      "17801-0P050",
-      "ORIGINALES 17801-0P051",
-      "17801-31130"
-    ],
-    "id": "filtros-42-03",
-    "imagen": "/static/images/productos/filtros-42-03.webp",
     "archivo": "MAZA catálogo FILTROS octubre 7.pdf",
     "pagina": 42
   },
@@ -12996,11 +8037,11 @@
   },
   {
     "categoria": "Productos varios",
-    "nombre": "Prefiltro",
-    "subcategoria": "Prefiltros",
-    "codigo": "IH-36001/0906010-0541",
+    "nombre": "Kit de reparación de aceite 3L",
+    "subcategoria": "Kits de reparación de aceite",
+    "codigo": "IH-36001",
     "marca": "",
-    "descripcion": "",
+    "descripcion": "KIT DE REPARACIÓN DE ACEITE 3L",
     "vehiculos": [],
     "caracteristicas": [],
     "id": "varios-07-02",
@@ -13014,13 +8055,16 @@
     "subcategoria": "Mangueras",
     "codigo": "IH-30002A",
     "marca": "",
-    "descripcion": "MANGUERA DE GASOLINA PEQUEÑO (LARGO 14.95 CM) MEDIDA:  14.95 CM",
+    "descripcion": "MANGUERA DE GASOLINA PEQUEÑO",
     "vehiculos": [],
-    "caracteristicas": [],
+    "caracteristicas": [
+      "Largo: 14,95 cm",
+      "Diámetro interno: 0,8 cm"
+    ],
     "id": "varios-08-01",
-    "imagen": "/static/images/productos/varios-08-01.webp",
-    "archivo": "Catálogo PRODUCTOS VARIOS 11 de sep.pdf",
-    "pagina": 8
+    "imagen": "/static/images/productos/varios-08-01.svg",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 58
   },
   {
     "categoria": "Productos varios",
@@ -13028,13 +8072,16 @@
     "subcategoria": "Mangueras",
     "codigo": "IH-30005A",
     "marca": "",
-    "descripcion": "MANGUERA DE GASOLINA MEDIANO DELGADO (LARGO 24.55 CM) MEDIDA:  24.55 CM",
+    "descripcion": "MANGUERA DE GASOLINA MEDIANO DELGADO",
     "vehiculos": [],
-    "caracteristicas": [],
+    "caracteristicas": [
+      "Largo: 24,55 cm",
+      "Diámetro interno: 0,8 cm"
+    ],
     "id": "varios-08-02",
-    "imagen": "",
-    "archivo": "Catálogo PRODUCTOS VARIOS 11 de sep.pdf",
-    "pagina": 8
+    "imagen": "/static/images/productos/varios-08-02.svg",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 58
   },
   {
     "categoria": "Productos varios",
@@ -13042,13 +8089,16 @@
     "subcategoria": "Mangueras",
     "codigo": "IH-30008A",
     "marca": "",
-    "descripcion": "MANGUERA DE GASOLINA MEDIANO GRUESO (LARGO 23 CM) MEDIDA:  9*200",
+    "descripcion": "MANGUERA DE GASOLINA MEDIANO GRUESO",
     "vehiculos": [],
-    "caracteristicas": [],
+    "caracteristicas": [
+      "Largo: 23 cm",
+      "Diámetro interno: 0,9 cm"
+    ],
     "id": "varios-08-03",
     "imagen": "/static/images/productos/varios-08-03.webp",
-    "archivo": "Catálogo PRODUCTOS VARIOS 11 de sep.pdf",
-    "pagina": 8
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 58
   },
   {
     "categoria": "Productos varios",
@@ -13056,13 +8106,16 @@
     "subcategoria": "Mangueras",
     "codigo": "IH-30011A",
     "marca": "",
-    "descripcion": "MANGUERA DE GASOLINA GRANDE DELGADO (LARGO 30 CM) MEDIDA:  7*300 NEGRO",
+    "descripcion": "MANGUERA DE GASOLINA GRANDE DELGADO",
     "vehiculos": [],
-    "caracteristicas": [],
+    "caracteristicas": [
+      "Largo: 30 cm",
+      "Diámetro interno: 0,7 cm"
+    ],
     "id": "varios-08-04",
     "imagen": "/static/images/productos/varios-08-04.webp",
-    "archivo": "Catálogo PRODUCTOS VARIOS 11 de sep.pdf",
-    "pagina": 8
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 58
   },
   {
     "categoria": "Productos varios",
@@ -13070,27 +8123,16 @@
     "subcategoria": "Mangueras",
     "codigo": "IH-30012A",
     "marca": "",
-    "descripcion": "MANGUERA DE GASOLINA NEGRO GRUESO (LARGO 30 CM) MEDIDA:  8*300 NEGRO",
+    "descripcion": "MANGUERA DE GASOLINA NEGRO GRUESO",
     "vehiculos": [],
-    "caracteristicas": [],
+    "caracteristicas": [
+      "Largo: 30 cm",
+      "Diámetro interno: 0,8 cm"
+    ],
     "id": "varios-08-05",
     "imagen": "/static/images/productos/varios-08-05.webp",
-    "archivo": "Catálogo PRODUCTOS VARIOS 11 de sep.pdf",
-    "pagina": 8
-  },
-  {
-    "categoria": "Productos varios",
-    "nombre": "Manguera",
-    "subcategoria": "Mangueras",
-    "codigo": "IH-30012B",
-    "marca": "",
-    "descripcion": "MANGUERA DE GASOLINA BLANCO GRUESO (LARGO 30 CM) MEDIDA:  8*300 BLANCO",
-    "vehiculos": [],
-    "caracteristicas": [],
-    "id": "varios-08-06",
-    "imagen": "/static/images/productos/varios-08-06.webp",
-    "archivo": "Catálogo PRODUCTOS VARIOS 11 de sep.pdf",
-    "pagina": 8
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 58
   },
   {
     "categoria": "Productos varios",
@@ -13098,58 +8140,2139 @@
     "subcategoria": "Mangueras",
     "codigo": "SIN CODIGO",
     "marca": "",
-    "descripcion": "MANGUERA MEDIANA DELGADO (LARGO 20CM) MEDIDA:  200",
+    "descripcion": "MANGUERA MEDIANA DELGADO",
     "vehiculos": [],
-    "caracteristicas": [],
+    "caracteristicas": [
+      "Largo: 20 cm",
+      "Diámetro interno: No indicado"
+    ],
     "id": "varios-09-01",
     "imagen": "/static/images/productos/varios-09-01.webp",
-    "archivo": "Catálogo PRODUCTOS VARIOS 11 de sep.pdf",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 58
+  },
+  {
+    "categoria": "Bobinas",
+    "nombre": "Bobina de encendido",
+    "subcategoria": "",
+    "codigo": "F01R00A027",
+    "marca": "",
+    "descripcion": "CHEVROLET N300",
+    "vehiculos": [
+      "Chevrolet"
+    ],
+    "caracteristicas": [
+      "SECA"
+    ],
+    "id": "sep26-05-01",
+    "imagen": "/static/images/productos/sep26-05-01.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 5
+  },
+  {
+    "categoria": "Bobinas",
+    "nombre": "Bobina de encendido",
+    "subcategoria": "",
+    "codigo": "F01R00A042",
+    "marca": "",
+    "descripcion": "FAW, B50, B70, B90 y X80",
+    "vehiculos": [
+      "FAW"
+    ],
+    "caracteristicas": [
+      "3 PINES"
+    ],
+    "id": "sep26-05-02",
+    "imagen": "/static/images/productos/sep26-05-02.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 5
+  },
+  {
+    "categoria": "Bobinas",
+    "nombre": "Bobina de encendido",
+    "subcategoria": "",
+    "codigo": "F01R00A093",
+    "marca": "",
+    "descripcion": "CHERY A3, TIGGO Y ARRIZO",
+    "vehiculos": [
+      "Chery"
+    ],
+    "caracteristicas": [
+      "2 PINES"
+    ],
+    "id": "sep26-05-14",
+    "imagen": "/static/images/productos/sep26-05-14.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 5
+  },
+  {
+    "categoria": "Bobinas",
+    "nombre": "Bobina de encendido",
+    "subcategoria": "",
+    "codigo": "F01R00A102",
+    "marca": "",
+    "descripcion": "GAC GS3, GS4, GS5, M6, GM6, GA6",
+    "vehiculos": [
+      "GAC"
+    ],
+    "caracteristicas": [
+      "2 PINES"
+    ],
+    "id": "sep26-06-02",
+    "imagen": "/static/images/productos/sep26-06-02.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 6
+  },
+  {
+    "categoria": "Bobinas",
+    "nombre": "Bobina de encendido",
+    "subcategoria": "",
+    "codigo": "96350585",
+    "marca": "",
+    "descripcion": "CHEVROLET AVEO, SPARK",
+    "vehiculos": [
+      "Chevrolet"
+    ],
+    "caracteristicas": [
+      "4 PINES"
+    ],
+    "id": "sep26-08-14",
+    "imagen": "/static/images/productos/sep26-08-14.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 8
+  },
+  {
+    "categoria": "Bobinas",
+    "nombre": "Bobina de encendido",
+    "subcategoria": "",
+    "codigo": "4609095A",
+    "marca": "",
+    "descripcion": "CHRYSLER 300 CONCORDE SEBRING 1998-2005",
+    "vehiculos": [
+      "Chrysler"
+    ],
+    "caracteristicas": [
+      "2 PINES"
+    ],
+    "id": "sep26-08-16",
+    "imagen": "/static/images/productos/sep26-08-16.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 8
+  },
+  {
+    "categoria": "Bobinas",
+    "nombre": "Bobina de encendido",
+    "subcategoria": "",
+    "codigo": "GN1G-12A36-AA",
+    "marca": "",
+    "descripcion": "FORD ECOSPORT",
+    "vehiculos": [
+      "Ford"
+    ],
+    "caracteristicas": [
+      "2 PINES"
+    ],
+    "id": "sep26-09-15",
+    "imagen": "/static/images/productos/sep26-09-15.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
     "pagina": 9
   },
   {
-    "categoria": "Productos varios",
-    "nombre": "Empaque de múltiple",
-    "subcategoria": "Múltiples",
-    "codigo": "MU38581EL",
-    "marca": "AMC",
-    "descripcion": "EMPAQUE DE MULTIPLE DE ESCAPE NISSAN HR16DE 16 VALV. MOD. 2013",
+    "categoria": "Bobinas",
+    "nombre": "Bobina de encendido",
+    "subcategoria": "",
+    "codigo": "22433-6695R",
+    "marca": "",
+    "descripcion": "RENAULT DUSTER, SANDERO, OROCH, LOGAN",
+    "vehiculos": [
+      "Renault"
+    ],
+    "caracteristicas": [
+      "3 PINES"
+    ],
+    "id": "sep26-15-06",
+    "imagen": "/static/images/productos/sep26-15-06.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 15
+  },
+  {
+    "categoria": "Bobinas",
+    "nombre": "Bobina de encendido",
+    "subcategoria": "",
+    "codigo": "22433AA430",
+    "marca": "",
+    "descripcion": "SUBARU LEGACY, FORESTER, IMPREZA MOD. 2005",
+    "vehiculos": [
+      "Subaru"
+    ],
+    "caracteristicas": [
+      "SECA"
+    ],
+    "id": "sep26-15-11",
+    "imagen": "/static/images/productos/sep26-15-11.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 15
+  },
+  {
+    "categoria": "Bobinas",
+    "nombre": "Bobina de encendido",
+    "subcategoria": "",
+    "codigo": "90919-02244",
+    "marca": "",
+    "descripcion": "TOYOTA CAMRY COROLLA HIGHLANDER RAV4 MATRIX SOLARA, PARA LEXUS HS250H",
+    "vehiculos": [
+      "Lexus",
+      "Toyota"
+    ],
+    "caracteristicas": [
+      "4 PINES"
+    ],
+    "id": "sep26-18-02",
+    "imagen": "/static/images/productos/sep26-18-02.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 18
+  },
+  {
+    "categoria": "Bujías",
+    "nombre": "Bujía",
+    "subcategoria": "",
+    "codigo": "IW16",
+    "marca": "DENSO",
+    "descripcion": "IW16 BUJÍA ROSCA CORTA",
+    "vehiculos": [],
+    "caracteristicas": [
+      "LLAVE: 21",
+      "ROSCA: 14",
+      "ELECTRODOS: IRIDIUM"
+    ],
+    "id": "sep26-21-01",
+    "imagen": "/static/images/productos/sep26-21-01.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 21
+  },
+  {
+    "categoria": "Capuchones",
+    "nombre": "Capuchón de bobina",
+    "subcategoria": "",
+    "codigo": "CBCH-023",
+    "marca": "",
+    "descripcion": "GA3/GA3S/GA4/ GS4/GA5/GS5/GA6 1.3L 1,5T",
+    "vehiculos": [],
+    "caracteristicas": [
+      "LARGO: 9,5 CM"
+    ],
+    "id": "sep26-24-08",
+    "imagen": "/static/images/productos/sep26-24-08.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 24
+  },
+  {
+    "categoria": "Capuchones",
+    "nombre": "Capuchón de bobina",
+    "subcategoria": "",
+    "codigo": "CBCH-024",
+    "marca": "",
+    "descripcion": "ROEWE 350 1.5/1.5L",
+    "vehiculos": [
+      "Roewe"
+    ],
+    "caracteristicas": [
+      "LARGO: 8,6 CM"
+    ],
+    "id": "sep26-24-09",
+    "imagen": "/static/images/productos/sep26-24-09.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 24
+  },
+  {
+    "categoria": "Capuchones",
+    "nombre": "Capuchón de bobina",
+    "subcategoria": "",
+    "codigo": "CBCHE-004",
+    "marca": "",
+    "descripcion": "CAPUCHON DE CHEVROLET: CAPTIVA, ORLANDO MHW, SATURN ION, CHEVY COBALT",
+    "vehiculos": [
+      "Chevrolet",
+      "Saturn"
+    ],
+    "caracteristicas": [],
+    "id": "sep26-25-01",
+    "imagen": "/static/images/productos/sep26-25-01.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 25
+  },
+  {
+    "categoria": "Capuchones",
+    "nombre": "Capuchón de bobina",
+    "subcategoria": "",
+    "codigo": "CBMZ-005",
+    "marca": "",
+    "descripcion": "MAZDA 3,6, CX5 12-15",
+    "vehiculos": [
+      "Mazda"
+    ],
+    "caracteristicas": [
+      "LARGO: 10,6 CM"
+    ],
+    "id": "sep26-27-14",
+    "imagen": "/static/images/productos/sep26-27-14.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 27
+  },
+  {
+    "categoria": "Capuchones",
+    "nombre": "Capuchón de bobina",
+    "subcategoria": "",
+    "codigo": "CBN-011",
+    "marca": "",
+    "descripcion": "NISSAN: JUKE, ROGUE, VERSA, QASHQAI MOD. 2017",
+    "vehiculos": [
+      "Nissan"
+    ],
+    "caracteristicas": [
+      "LARGO: 12 CM"
+    ],
+    "id": "sep26-29-08",
+    "imagen": "",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 29
+  },
+  {
+    "categoria": "Capuchones",
+    "nombre": "Capuchón de bobina",
+    "subcategoria": "",
+    "codigo": "CBR-004",
+    "marca": "",
+    "descripcion": "RENAULT: CLIO KANGOO MEGANE SCENIC B7",
+    "vehiculos": [
+      "Renault"
+    ],
+    "caracteristicas": [
+      "LARGO: 7,1 CM"
+    ],
+    "id": "sep26-29-13",
+    "imagen": "/static/images/productos/sep26-29-13.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 29
+  },
+  {
+    "categoria": "Capuchones",
+    "nombre": "Capuchón de bobina",
+    "subcategoria": "",
+    "codigo": "CBT-009",
+    "marca": "",
+    "descripcion": "TOYOTA: YARIS, ETIOS MODERNOS, CAMRY SIENNA HIGHLANDER 2017-2018",
+    "vehiculos": [
+      "Toyota"
+    ],
+    "caracteristicas": [
+      "LARGO: 14,9 CM"
+    ],
+    "id": "sep26-31-10",
+    "imagen": "/static/images/productos/sep26-31-10.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 31
+  },
+  {
+    "categoria": "Capuchones",
+    "nombre": "Capuchón de bobina",
+    "subcategoria": "",
+    "codigo": "CBT-010",
+    "marca": "",
+    "descripcion": "TOYOTA: RUSH, AVAZAN 2NR (JUEGO DE 4 PZAS)",
+    "vehiculos": [
+      "Toyota"
+    ],
+    "caracteristicas": [
+      "LARGO: 5,1 CM"
+    ],
+    "id": "sep26-31-11",
+    "imagen": "/static/images/productos/sep26-31-11.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 31
+  },
+  {
+    "categoria": "Filtros de aire",
+    "nombre": "Filtro de aire",
+    "subcategoria": "",
+    "codigo": "MD-620472",
+    "marca": "MAZA",
+    "descripcion": "MITSUBISHI 6G72/3/SPORT 92-",
+    "vehiculos": [
+      "Mitsubishi"
+    ],
+    "caracteristicas": [
+      "LARGO 225 mm",
+      "ANCHO 225 mm",
+      "ALTURA 36 mm"
+    ],
+    "id": "sep26-33-01",
+    "imagen": "/static/images/productos/sep26-33-01.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 33
+  },
+  {
+    "categoria": "Filtros de aire",
+    "nombre": "Filtro de aire",
+    "subcategoria": "",
+    "codigo": "16546-V0100",
+    "marca": "MAZA",
+    "descripcion": "NISSAN LD20/VG30/3 CD17 MURANO PATHFINDER 2000- 350Z SENTRA X TRAIL",
+    "vehiculos": [
+      "Nissan"
+    ],
+    "caracteristicas": [
+      "LARGO 279 mm",
+      "ANCHO 167 mm",
+      "ALTURA 34 mm"
+    ],
+    "id": "sep26-33-04",
+    "imagen": "/static/images/productos/sep26-33-04.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 33
+  },
+  {
+    "categoria": "Filtros de aire",
+    "nombre": "Filtro de aire",
+    "subcategoria": "",
+    "codigo": "16546-EB300",
+    "marca": "MAZA",
+    "descripcion": "NISSAN PATROL DIESEL 05- / CAMINONETA NAVARA 05-",
+    "vehiculos": [
+      "Nissan"
+    ],
+    "caracteristicas": [
+      "LARGO 284 mm",
+      "ANCHO 180 mm",
+      "ALTURA 57 mm"
+    ],
+    "id": "sep26-33-05",
+    "imagen": "/static/images/productos/sep26-33-05.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 33
+  },
+  {
+    "categoria": "Filtros de aire",
+    "nombre": "Filtro de aire",
+    "subcategoria": "",
+    "codigo": "16546-4JM1A",
+    "marca": "MAZA",
+    "descripcion": "NISSAN NAVARA NP300",
+    "vehiculos": [
+      "Nissan"
+    ],
+    "caracteristicas": [
+      "LARGO 257 mm",
+      "ANCHO 204 mm",
+      "ALTURA 49 mm"
+    ],
+    "id": "sep26-33-06",
+    "imagen": "/static/images/productos/sep26-33-06.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 33
+  },
+  {
+    "categoria": "Filtros de aire",
+    "nombre": "Filtro de aire",
+    "subcategoria": "",
+    "codigo": "13780-77E00",
+    "marca": "MAZA",
+    "descripcion": "SUZUKI SUPER CARRY / JIMNY / IGNIS II 98-",
+    "vehiculos": [
+      "Suzuki"
+    ],
+    "caracteristicas": [
+      "LARGO 230 mm",
+      "ANCHO 201 mm",
+      "ALTURA 55 mm"
+    ],
+    "id": "sep26-33-07",
+    "imagen": "/static/images/productos/sep26-33-07.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 33
+  },
+  {
+    "categoria": "Filtros de aire",
+    "nombre": "Filtro de aire",
+    "subcategoria": "",
+    "codigo": "13780-60G00",
+    "marca": "MAZA",
+    "descripcion": "SUZUKI BALENO G13A / SWIFT",
+    "vehiculos": [
+      "Suzuki"
+    ],
+    "caracteristicas": [
+      "LARGO 245 mm",
+      "ANCHO 206 mm",
+      "ALTURA 50 mm"
+    ],
+    "id": "sep26-33-08",
+    "imagen": "/static/images/productos/sep26-33-08.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 33
+  },
+  {
+    "categoria": "Filtros de aire",
+    "nombre": "Filtro de aire",
+    "subcategoria": "",
+    "codigo": "13780-65J00",
+    "marca": "MAZA",
+    "descripcion": "SUZUKI GRAND VITARA, 05-08 J20 III GENERACION",
+    "vehiculos": [
+      "Suzuki"
+    ],
+    "caracteristicas": [
+      "LARGO 225 mm",
+      "ANCHO 175 mm",
+      "ALTURA 45 mm"
+    ],
+    "id": "sep26-33-09",
+    "imagen": "/static/images/productos/sep26-33-09.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 33
+  },
+  {
+    "categoria": "Filtros de aire",
+    "nombre": "Filtro de aire",
+    "subcategoria": "",
+    "codigo": "13780-76M00",
+    "marca": "MAZA",
+    "descripcion": "SUZUKI NEW ALTO CELERIO MARUTI 02-14",
+    "vehiculos": [
+      "Suzuki"
+    ],
+    "caracteristicas": [
+      "LARGO 260 mm",
+      "ANCHO 95 mm",
+      "ALTURA 55 mm"
+    ],
+    "id": "sep26-33-10",
+    "imagen": "/static/images/productos/sep26-33-10.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 33
+  },
+  {
+    "categoria": "Filtros de aire",
+    "nombre": "Filtro de aire",
+    "subcategoria": "",
+    "codigo": "13780-81PA0",
+    "marca": "MAZA",
+    "descripcion": "SUZUKI IGNIS III 16… /MSWIFT",
+    "vehiculos": [
+      "Suzuki"
+    ],
+    "caracteristicas": [
+      "LARGO 255.5 mm",
+      "ANCHO 164.5 mm",
+      "ALTURA 35,5 mm"
+    ],
+    "id": "sep26-33-12",
+    "imagen": "/static/images/productos/sep26-33-12.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 33
+  },
+  {
+    "categoria": "Filtros de aire",
+    "nombre": "Filtro de aire",
+    "subcategoria": "",
+    "codigo": "13780-61M00",
+    "marca": "MAZA",
+    "descripcion": "SUZUKI SX4, SUZUKI VITARA 15-UP / CHEVROLET CROSS 2018",
+    "vehiculos": [
+      "Chevrolet",
+      "Suzuki"
+    ],
+    "caracteristicas": [
+      "LARGO 280 mm",
+      "ANCHO 168 mm",
+      "ALTURA 33 mm"
+    ],
+    "id": "sep26-33-14",
+    "imagen": "/static/images/productos/sep26-33-14.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 33
+  },
+  {
+    "categoria": "Filtros de aire",
+    "nombre": "Filtro de aire",
+    "subcategoria": "",
+    "codigo": "17801-22020",
+    "marca": "MAZA",
+    "descripcion": "TOYOTA COROLLA AVENSIS 3Z / BYD F3",
+    "vehiculos": [
+      "BYD",
+      "Toyota"
+    ],
+    "caracteristicas": [
+      "LARGO 290 mm",
+      "ANCHO 150 mm",
+      "ALTURA 52 mm"
+    ],
+    "id": "sep26-34-05",
+    "imagen": "/static/images/productos/sep26-34-05.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 34
+  },
+  {
+    "categoria": "Filtros de aire",
+    "nombre": "Filtro de aire",
+    "subcategoria": "",
+    "codigo": "17801-21030",
+    "marca": "MAZA",
+    "descripcion": "TOYOTA 1N PROBOX / 1N SUBARU TREZIA",
+    "vehiculos": [
+      "Subaru",
+      "Toyota"
+    ],
+    "caracteristicas": [
+      "LARGO 250 mm",
+      "ANCHO 120 mm",
+      "ALTURA 51 mm"
+    ],
+    "id": "sep26-34-06",
+    "imagen": "/static/images/productos/sep26-34-06.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 34
+  },
+  {
+    "categoria": "Filtros de aire",
+    "nombre": "Filtro de aire",
+    "subcategoria": "",
+    "codigo": "17801-23030",
+    "marca": "MAZA",
+    "descripcion": "TOYOTA YARIS 1NR, 08-11 / BYD F3 11-",
+    "vehiculos": [
+      "BYD",
+      "Toyota"
+    ],
+    "caracteristicas": [
+      "LARGO 260 mm",
+      "ANCHO 116 mm",
+      "ALTURA 43 mm"
+    ],
+    "id": "sep26-34-07",
+    "imagen": "/static/images/productos/sep26-34-07.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 34
+  },
+  {
+    "categoria": "Filtros de aire",
+    "nombre": "Filtro de aire",
+    "subcategoria": "",
+    "codigo": "17801-0L040",
+    "marca": "MAZA",
+    "descripcion": "TOYOTA FORTUNER 16- / HILUX 15- , C/MALLA",
+    "vehiculos": [
+      "Toyota"
+    ],
+    "caracteristicas": [
+      "LARGO 324 mm",
+      "ANCHO 241 mm",
+      "ALTURA 58 mm"
+    ],
+    "id": "sep26-34-08",
+    "imagen": "/static/images/productos/sep26-34-08.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 34
+  },
+  {
+    "categoria": "Filtros de aire",
+    "nombre": "Filtro de aire",
+    "subcategoria": "",
+    "codigo": "17801-11050",
+    "marca": "MAZA",
+    "descripcion": "TOYOTA STARLET 4E-FE 90-99 TERCEL",
+    "vehiculos": [
+      "Toyota"
+    ],
+    "caracteristicas": [
+      "LARGO 186 mm",
+      "ANCHO 174 mm",
+      "ALTURA 53 mm"
+    ],
+    "id": "sep26-34-09",
+    "imagen": "/static/images/productos/sep26-34-09.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 34
+  },
+  {
+    "categoria": "Filtros de aire",
+    "nombre": "Filtro de aire",
+    "subcategoria": "",
+    "codigo": "17801-21050",
+    "marca": "MAZA",
+    "descripcion": "TOYOTA PROBOX 1NZ",
+    "vehiculos": [
+      "Toyota"
+    ],
+    "caracteristicas": [
+      "LARGO 242 mm",
+      "ANCHO 177 mm",
+      "ALTURA 50 mm"
+    ],
+    "id": "sep26-34-10",
+    "imagen": "/static/images/productos/sep26-34-10.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 34
+  },
+  {
+    "categoria": "Filtros de aire",
+    "nombre": "Filtro de aire",
+    "subcategoria": "",
+    "codigo": "17801-31120",
+    "marca": "MAZA",
+    "descripcion": "TOYOTA 1AZ / 2AZ-FE / RAV-4 05-",
+    "vehiculos": [
+      "Toyota"
+    ],
+    "caracteristicas": [
+      "LARGO 252 mm",
+      "ANCHO 238 mm",
+      "ALTURA 56 mm"
+    ],
+    "id": "sep26-34-11",
+    "imagen": "/static/images/productos/sep26-34-11.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 34
+  },
+  {
+    "categoria": "Filtros de aire",
+    "nombre": "Filtro de aire",
+    "subcategoria": "",
+    "codigo": "17801-46060",
+    "marca": "MAZA",
+    "descripcion": "TOYOTA 1UZ-FE / 2JZ-G / TACOMA / 4RUNNER 95-2000",
+    "vehiculos": [
+      "Toyota"
+    ],
+    "caracteristicas": [
+      "LARGO 245 mm",
+      "ANCHO 208 mm",
+      "ALTURA 53 mm"
+    ],
+    "id": "sep26-34-12",
+    "imagen": "/static/images/productos/sep26-34-12.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 34
+  },
+  {
+    "categoria": "Filtros de aire",
+    "nombre": "Filtro de aire",
+    "subcategoria": "",
+    "codigo": "17801-0C010",
+    "marca": "MAZA",
+    "descripcion": "TOYOTA HILUX 2TR / FORTUNER",
+    "vehiculos": [
+      "Toyota"
+    ],
+    "caracteristicas": [
+      "LARGO 172 mm",
+      "ANCHO 220 mm",
+      "ALTURA 120 mm"
+    ],
+    "id": "sep26-34-13",
+    "imagen": "/static/images/productos/sep26-34-13.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 34
+  },
+  {
+    "categoria": "Muñones",
+    "nombre": "Muñón de dirección",
+    "subcategoria": "Muñones de dirección",
+    "codigo": "SE-M083 RH / UC2N-32-280 · SE-M083 LH / UC2N-32-290",
+    "marca": "",
+    "descripcion": "MAZDA BT50 13-.., FORD RANGER 12-.. (DERECHO)",
+    "vehiculos": [
+      "Ford",
+      "Mazda"
+    ],
+    "caracteristicas": [
+      "CONO: 12",
+      "ROSCA: 8",
+      "INTERNO: 10",
+      "LARGO: 220"
+    ],
+    "id": "sep26-36-07",
+    "imagen": "/static/images/productos/sep26-36-07.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 36
+  },
+  {
+    "categoria": "Muñones",
+    "nombre": "Muñón de dirección",
+    "subcategoria": "Muñones de dirección",
+    "codigo": "SE-2950LX / 45040-69095X",
+    "marca": "",
+    "descripcion": "TOYOTA LAND CRUISER FZJ80, 90-98, JUEGO DE TERMINALES (4 PIEZAS)",
+    "vehiculos": [
+      "Toyota"
+    ],
+    "caracteristicas": [
+      "CONO: 13 / 12 / 12",
+      "ROSCA: 10 / 10 / 10",
+      "LARGO: 121/163/205"
+    ],
+    "id": "sep26-38-07",
+    "imagen": "/static/images/productos/sep26-38-07.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 38
+  },
+  {
+    "categoria": "Muñones",
+    "nombre": "Muñón de suspensión",
+    "subcategoria": "Muñones de suspensión",
+    "codigo": "AB313395AA",
+    "marca": "",
+    "descripcion": "MAZDA BT50, FORD RANGER 06-19 (INFERIOR)",
+    "vehiculos": [
+      "Ford",
+      "Mazda"
+    ],
+    "caracteristicas": [
+      "CONO: 20",
+      "ROSCA: 12",
+      "CUERPO: 27",
+      "DISTANCIA AL SEGURO: 17"
+    ],
+    "id": "sep26-40-18",
+    "imagen": "/static/images/productos/sep26-40-18.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 40
+  },
+  {
+    "categoria": "Muñones",
+    "nombre": "Muñón de suspensión",
+    "subcategoria": "Muñones de suspensión",
+    "codigo": "SB-7252 / MB176308",
+    "marca": "",
+    "descripcion": "MITSUBISHI TRITON L200, DELICA L300, MONTERO PAJERO / HYUNDAI H100 (INFERIOR)",
+    "vehiculos": [
+      "Hyundai",
+      "Mitsubishi"
+    ],
+    "caracteristicas": [
+      "CONO: 18",
+      "ROSCA: 12",
+      "Nº DE PERNOS: 4"
+    ],
+    "id": "sep26-41-09",
+    "imagen": "/static/images/productos/sep26-41-09.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 41
+  },
+  {
+    "categoria": "Muñones",
+    "nombre": "Muñón de suspensión",
+    "subcategoria": "Muñones de suspensión",
+    "codigo": "SB-4742 / 40160-50Y00",
+    "marca": "",
+    "descripcion": "NISSAN SUNNY, ALMERA (INFERIOR DELANTERO)",
+    "vehiculos": [
+      "Nissan"
+    ],
+    "caracteristicas": [
+      "CONO: 13",
+      "ROSCA: 10",
+      "CUERPO: 31",
+      "DISTANCIA AL SEGURO: 14"
+    ],
+    "id": "sep26-42-03",
+    "imagen": "/static/images/productos/sep26-42-03.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 42
+  },
+  {
+    "categoria": "Muñones",
+    "nombre": "Muñón de suspensión",
+    "subcategoria": "Muñones de suspensión",
+    "codigo": "SB-4592 / 40160-50A00",
+    "marca": "",
+    "descripcion": "NISSAN SENTRAS 2001- 2006, ALTIMA, ALMERA INFERIOR",
+    "vehiculos": [
+      "Nissan"
+    ],
+    "caracteristicas": [
+      "CONO: 14",
+      "ROSCA: 9",
+      "CUERPO: 29",
+      "DISTANCIA AL SEGURO: 13"
+    ],
+    "id": "sep26-42-04",
+    "imagen": "/static/images/productos/sep26-42-04.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 42
+  },
+  {
+    "categoria": "Muñones",
+    "nombre": "Muñón de suspensión",
+    "subcategoria": "Muñones de suspensión",
+    "codigo": "SB-4391 / 1954430",
+    "marca": "",
+    "descripcion": "NISSAN URBAN, VANETTE, TERRANO 80-90, PATHFINDER (SUPERIOR)",
+    "vehiculos": [
+      "Nissan"
+    ],
+    "caracteristicas": [
+      "CONO: 14",
+      "ROSCA: 9",
+      "Nº DE PERNOS: 4"
+    ],
+    "id": "sep26-42-05",
+    "imagen": "/static/images/productos/sep26-42-05.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 42
+  },
+  {
+    "categoria": "Muñones",
+    "nombre": "Muñón de suspensión",
+    "subcategoria": "Muñones de suspensión",
+    "codigo": "SB-4562 / 40160-0F000",
+    "marca": "",
+    "descripcion": "NISSAN VANETTE 80-90, TERRANO 86-98, PATHFINDER 87-95 (INFERIOR)",
     "vehiculos": [
       "Nissan"
     ],
     "caracteristicas": [],
-    "id": "varios-10-01",
-    "imagen": "/static/images/productos/varios-10-01.webp",
-    "archivo": "Catálogo PRODUCTOS VARIOS 11 de sep.pdf",
-    "pagina": 10
+    "id": "sep26-42-06",
+    "imagen": "/static/images/productos/sep26-42-06.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 42
   },
   {
-    "categoria": "Productos varios",
-    "nombre": "Empaque de múltiple",
-    "subcategoria": "Múltiples",
-    "codigo": "MU38710E",
-    "marca": "AMC",
-    "descripcion": "EMPAQUE DE MULTIPLE DE ESCAPE NISSAN FE6 12 VALV. DIESEL MOD. 1990-",
+    "categoria": "Muñones",
+    "nombre": "Muñón de suspensión",
+    "subcategoria": "Muñones de suspensión",
+    "codigo": "40160-7F000",
+    "marca": "",
+    "descripcion": "NISSAN TERRANO 92-... (INFERIOR)",
     "vehiculos": [
       "Nissan"
     ],
     "caracteristicas": [],
-    "id": "varios-10-02",
-    "imagen": "/static/images/productos/varios-10-02.webp",
-    "archivo": "Catálogo PRODUCTOS VARIOS 11 de sep.pdf",
-    "pagina": 10
+    "id": "sep26-42-07",
+    "imagen": "/static/images/productos/sep26-42-07.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 42
+  },
+  {
+    "categoria": "Muñones",
+    "nombre": "Muñón de suspensión",
+    "subcategoria": "Muñones de suspensión",
+    "codigo": "SB-6642 / 21067-GA050",
+    "marca": "",
+    "descripcion": "SUBARU FORESTER 97-19, IMPRESA 93-16, LEGACY 90-19 (INFERIOR)",
+    "vehiculos": [
+      "Subaru"
+    ],
+    "caracteristicas": [],
+    "id": "sep26-42-08",
+    "imagen": "/static/images/productos/sep26-42-08.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 42
+  },
+  {
+    "categoria": "Muñones",
+    "nombre": "Muñón de suspensión",
+    "subcategoria": "Muñones de suspensión",
+    "codigo": "SB-3804 RH / 43330-39415 / SB-3802 / SB-3806 · SB-3804 LH / 43340-39465 / SB-3802 / SB-3806",
+    "marca": "",
+    "descripcion": "TOYOTA PRADO, 4RUNNER DERECHO (INFERIOR - DERECHO) (INFERIOR - IZQUIERDO)",
+    "vehiculos": [
+      "Toyota"
+    ],
+    "caracteristicas": [
+      "CONO: 16",
+      "ROSCA: 12",
+      "Nº DE PERNOS: 5"
+    ],
+    "id": "sep26-43-13",
+    "imagen": "/static/images/productos/sep26-43-13.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 43
+  },
+  {
+    "categoria": "Muñones",
+    "nombre": "Muñón estabilizador",
+    "subcategoria": "Muñones estabilizadores",
+    "codigo": "SL-N130R / 54618-EA010 RH · SL-N130L / 54618-EA010 LH",
+    "marca": "",
+    "descripcion": "NISSAN FRONTIER, XTERRA, PATHFINDER (DERECHO) (IZQUIERDO)",
+    "vehiculos": [
+      "Nissan"
+    ],
+    "caracteristicas": [
+      "ROSCA: 9",
+      "LARGO: 101",
+      "POSICIÓN: ARRIBA - ABAJO"
+    ],
+    "id": "sep26-45-08",
+    "imagen": "/static/images/productos/sep26-45-08.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 45
+  },
+  {
+    "categoria": "Muñones",
+    "nombre": "Muñón estabilizador",
+    "subcategoria": "Muñones estabilizadores",
+    "codigo": "SL-7630 / 42420-59J00",
+    "marca": "",
+    "descripcion": "SUZUKI SWIFT, SUZUKI BALENO 03-07, SUZUKI S-CROSS 06-UP, SUZUKI VITARA",
+    "vehiculos": [
+      "Suzuki"
+    ],
+    "caracteristicas": [
+      "ROSCA: 7",
+      "LARGO: 305",
+      "POSICIÓN: ARRIBA - ABAJO"
+    ],
+    "id": "sep26-45-16",
+    "imagen": "/static/images/productos/sep26-45-16.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 45
+  },
+  {
+    "categoria": "Muñones",
+    "nombre": "Muñón estabilizador",
+    "subcategoria": "Muñones estabilizadores",
+    "codigo": "SL-7560-M / 42420-63J00",
+    "marca": "",
+    "descripcion": "SUZUKI SWIFT 04-12",
+    "vehiculos": [
+      "Suzuki"
+    ],
+    "caracteristicas": [
+      "POSICIÓN: ARRIBA - ABAJO"
+    ],
+    "id": "sep26-45-17",
+    "imagen": "",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 45
+  },
+  {
+    "categoria": "Muñones",
+    "nombre": "Muñón estabilizador",
+    "subcategoria": "Muñones estabilizadores",
+    "codigo": "42420-80J00 / SL-S040",
+    "marca": "",
+    "descripcion": "SUZUKI MARUTI, SUZUKI SX4, S-CROSS",
+    "vehiculos": [
+      "Suzuki"
+    ],
+    "caracteristicas": [
+      "ROSCA: 7",
+      "LARGO: 304",
+      "POSICIÓN: ARRIBA - ABAJO"
+    ],
+    "id": "sep26-45-18",
+    "imagen": "/static/images/productos/sep26-45-18.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 45
   },
   {
     "categoria": "Productos varios",
-    "nombre": "Empaque de múltiple",
-    "subcategoria": "Múltiples",
-    "codigo": "EM 66037 GR/PF38141G V",
-    "marca": "TEMDO",
-    "descripcion": "EMPAQUE DE MULTIPLE NIS GA13DS, GA15DS, GA16DS",
+    "nombre": "Prefiltro de bomba",
+    "subcategoria": "Prefiltros",
+    "codigo": "IH-10047",
+    "marca": "AKTION",
+    "descripcion": "PREFILTRO DE BOMBA",
+    "vehiculos": [],
+    "caracteristicas": [
+      "92X62MM Φ11MM"
+    ],
+    "id": "sep26-50-02",
+    "imagen": "/static/images/productos/sep26-50-02.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 50
+  },
+  {
+    "categoria": "Productos varios",
+    "nombre": "Prefiltro de bomba",
+    "subcategoria": "Prefiltros",
+    "codigo": "IH-10526",
+    "marca": "AKTION",
+    "descripcion": "PREFILTRO DE BOMBA",
+    "vehiculos": [],
+    "caracteristicas": [
+      "92X62MM Φ11MM"
+    ],
+    "id": "sep26-51-02",
+    "imagen": "/static/images/productos/sep26-51-02.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 51
+  },
+  {
+    "categoria": "Productos varios",
+    "nombre": "Prefiltro de bomba",
+    "subcategoria": "Prefiltros",
+    "codigo": "IH-10529",
+    "marca": "AKTION",
+    "descripcion": "PREFILTRO DE BOMBA",
+    "vehiculos": [],
+    "caracteristicas": [
+      "78X58MM 11MM"
+    ],
+    "id": "sep26-51-04",
+    "imagen": "/static/images/productos/sep26-51-04.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 51
+  },
+  {
+    "categoria": "Retenes",
+    "nombre": "Retén de válvula 4.5*9*9.5",
+    "subcategoria": "Retenes de válvula",
+    "codigo": "RT18010RV V",
+    "marca": "",
+    "descripcion": "SUZUKI SPLASH, SWIFT, DZIRE, SWIFT IV, ALTO, ESTEEM, BALENO, WAGON, IGNIS, JIMNY, VITARA K12M/K12B/K14B/K10A/ F10D/ G13BB/ M13A/ M16A MOD. 09- // CHANGAN CM5 BENNI // SHINERAY CHAVI",
+    "vehiculos": [
+      "Changan",
+      "Shineray",
+      "Suzuki"
+    ],
+    "caracteristicas": [
+      "Nº DE VÁLVULAS: 16",
+      "MEDIDA: 4.5*9*9.5"
+    ],
+    "id": "sep26-53-01",
+    "imagen": "/static/images/productos/sep26-53-01.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 53
+  },
+  {
+    "categoria": "Retenes",
+    "nombre": "Retén de válvula",
+    "subcategoria": "Retenes de válvula",
+    "codigo": "RT18451RV V",
+    "marca": "",
+    "descripcion": "DAE X20SED LEGANZA",
+    "vehiculos": [],
+    "caracteristicas": [
+      "Nº DE VÁLVULAS: 16",
+      "MEDIDA: 5*8.5*9.7"
+    ],
+    "id": "sep26-53-02",
+    "imagen": "/static/images/productos/sep26-53-02.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 53
+  },
+  {
+    "categoria": "Retenes",
+    "nombre": "Retén de válvula",
+    "subcategoria": "Retenes de válvula",
+    "codigo": "RT19250RV V",
+    "marca": "",
+    "descripcion": "DAIHATSU HD 1.3-1.6 FEROZA",
+    "vehiculos": [
+      "Daihatsu"
+    ],
+    "caracteristicas": [
+      "Nº DE VÁLVULAS: 16",
+      "MEDIDA: 6*11.9*10"
+    ],
+    "id": "sep26-53-03",
+    "imagen": "/static/images/productos/sep26-53-03.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 53
+  },
+  {
+    "categoria": "Retenes",
+    "nombre": "Retén de válvula 5x10.9x10",
+    "subcategoria": "Retenes de válvula",
+    "codigo": "RT18010RV V",
+    "marca": "",
+    "descripcion": "VITON ACCORD CIVIC HONDA B16A",
+    "vehiculos": [
+      "Honda"
+    ],
+    "caracteristicas": [
+      "Nº DE VÁLVULAS: 16",
+      "MEDIDA: 5x10.9x10"
+    ],
+    "id": "sep26-53-04",
+    "imagen": "/static/images/productos/sep26-53-04.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 53
+  },
+  {
+    "categoria": "Retenes",
+    "nombre": "Retén de válvula",
+    "subcategoria": "Retenes de válvula",
+    "codigo": "RT29572RV",
+    "marca": "",
+    "descripcion": "HONDA, PILOT EX , LX, ODYSSEY VTEC, SHUTTLE VTEC, J32A1, J35A4, MOD. 00 - 04. PILOT V6 ACCORD COUPE, ACCORD CROSSTOUR ACCORD SEDAN, J35Z4, J35Z2, MOD. 09 - UP. SUZUKI GRAN VITARA, JLX, JS PLUS, H25 24 VALV. MOD. 89 - 01. SUZUKI GRAND ESCUDO H27A, MOD. 01 - 05. TOYOTA SUPRA TWIN TURBO, SUPRA, 2JZ-GE MOD. 93 - 97.",
+    "vehiculos": [
+      "Honda",
+      "Suzuki",
+      "Toyota"
+    ],
+    "caracteristicas": [
+      "Nº DE VÁLVULAS: 12"
+    ],
+    "id": "sep26-53-05",
+    "imagen": "/static/images/productos/sep26-53-05.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 53
+  },
+  {
+    "categoria": "Retenes",
+    "nombre": "Retén de válvula",
+    "subcategoria": "Retenes de válvula",
+    "codigo": "RT29680RV V / MD115472 / MD016490 / MD306079",
+    "marca": "",
+    "descripcion": "MITSUBISHI 4G63/4G64/6G72/4G15 // HONDA CR-V B20B MOD. 99-",
+    "vehiculos": [
+      "Honda",
+      "Mitsubishi"
+    ],
+    "caracteristicas": [
+      "Nº DE VÁLVULAS: 16",
+      "MEDIDA: 6*11.8*10"
+    ],
+    "id": "sep26-53-06",
+    "imagen": "/static/images/productos/sep26-53-06.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 53
+  },
+  {
+    "categoria": "Retenes",
+    "nombre": "Retén de válvula",
+    "subcategoria": "Retenes de válvula",
+    "codigo": "RT34000RV V",
+    "marca": "",
+    "descripcion": "E3, E5 E5T",
+    "vehiculos": [],
+    "caracteristicas": [
+      "Nº DE VÁLVULAS: 8",
+      "MEDIDA: 7*13.9*12.5"
+    ],
+    "id": "sep26-53-07",
+    "imagen": "/static/images/productos/sep26-53-07.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 53
+  },
+  {
+    "categoria": "Retenes",
+    "nombre": "Retén de válvula",
+    "subcategoria": "Retenes de válvula",
+    "codigo": "RT34181RV V",
+    "marca": "",
+    "descripcion": "MAZ FE FE 5.8X11.95X13 (12PCS/BLISTER)",
+    "vehiculos": [],
+    "caracteristicas": [
+      "Nº DE VÁLVULAS: 12",
+      "MEDIDA: 6*11.95*13",
+      "Medidas distintas en el catálogo. Confirmar antes de cotizar."
+    ],
+    "id": "sep26-53-08",
+    "imagen": "/static/images/productos/sep26-53-08.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 53
+  },
+  {
+    "categoria": "Retenes",
+    "nombre": "Retén de válvula",
+    "subcategoria": "Retenes de válvula",
+    "codigo": "RT34340RV V",
+    "marca": "",
+    "descripcion": "KIA SORENTO, CERATO, H1 D4CB 16 VALV. MOD. 12-",
+    "vehiculos": [
+      "Kia"
+    ],
+    "caracteristicas": [
+      "Nº DE VÁLVULAS: 16",
+      "MEDIDA: 5.8*11.75*19.2"
+    ],
+    "id": "sep26-53-09",
+    "imagen": "/static/images/productos/sep26-53-09.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 53
+  },
+  {
+    "categoria": "Retenes",
+    "nombre": "Retén de válvula",
+    "subcategoria": "Retenes de válvula",
+    "codigo": "RT34810RV V",
+    "marca": "",
+    "descripcion": "MAZ.L3-LF",
+    "vehiculos": [],
+    "caracteristicas": [
+      "Nº DE VÁLVULAS: 16",
+      "MEDIDA: 4.5*11*17.5"
+    ],
+    "id": "sep26-53-10",
+    "imagen": "/static/images/productos/sep26-53-10.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 53
+  },
+  {
+    "categoria": "Retenes",
+    "nombre": "Retén de válvula",
+    "subcategoria": "Retenes de válvula",
+    "codigo": "RT34830RV V",
+    "marca": "",
+    "descripcion": "MAZDA 2, 3 ZY/LF/ZJ",
+    "vehiculos": [
+      "Mazda"
+    ],
+    "caracteristicas": [
+      "Nº DE VÁLVULAS: 16",
+      "MEDIDA: 4.5*10.8*18"
+    ],
+    "id": "sep26-53-11",
+    "imagen": "/static/images/productos/sep26-53-11.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 53
+  },
+  {
+    "categoria": "Retenes",
+    "nombre": "Retén de válvula",
+    "subcategoria": "Retenes de válvula",
+    "codigo": "MD000508 / RT37000RV V",
+    "marca": "",
+    "descripcion": "MITSUBISHI LANCER, MONTERO, PAJERO, GALANT, ECLIPSE,MIRAGE, SPACE WAGON 4D55/4D55T/4D56T/4G33/4G36/G32B/ G37B/4G37/G64B/4G64/G62B/4D65/G54B/ 8 VALV. // HYUNDAI SONATA, PONY, GALANT, H1, 4G64/4G32/G63B/G64B/G4C/D4BH/ D4BF 8 VALV. // FOTON CAMIONETA",
+    "vehiculos": [
+      "Foton",
+      "Hyundai",
+      "Mitsubishi"
+    ],
+    "caracteristicas": [
+      "Nº DE VÁLVULAS: 8",
+      "MEDIDA: 7*12.9*13"
+    ],
+    "id": "sep26-53-12",
+    "imagen": "/static/images/productos/sep26-53-12.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 53
+  },
+  {
+    "categoria": "Retenes",
+    "nombre": "Retén de válvula",
+    "subcategoria": "Retenes de válvula",
+    "codigo": "RT37210RV V/ 13207-53Y00",
+    "marca": "",
+    "descripcion": "MITSUBISHI LANCER, COLT, MIRAGE, 4G13/4G15/4G18/4G19 16 VALV. // NISSAN JUKE, TIIDA, TILDA, SENTRA, QASHQAI, X-TRAIL MR16DDT/ MR18DE/ MR20DE 16 VALV. // SUZUKI BALENO, ESCUDO, SWIFT, VITARA G16A/G16B 16 VALV. // JAC A CLASS, CHANA 4G13 16 VALV.// CHANA HONOR DIESEL 4G15",
+    "vehiculos": [
+      "Chana",
+      "JAC",
+      "Mitsubishi",
+      "Nissan",
+      "Suzuki"
+    ],
+    "caracteristicas": [
+      "Nº DE VÁLVULAS: 16",
+      "MEDIDA: 4.5*9*11.5"
+    ],
+    "id": "sep26-53-13",
+    "imagen": "/static/images/productos/sep26-53-13.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 53
+  },
+  {
+    "categoria": "Retenes",
+    "nombre": "Retén de válvula",
+    "subcategoria": "Retenes de válvula",
+    "codigo": "22224-25000 / RT37960RV V",
+    "marca": "",
+    "descripcion": "MITSUBISHI ASX, LANCER 4N13/4B10/4B11 MOD. 2010",
+    "vehiculos": [
+      "Mitsubishi"
+    ],
+    "caracteristicas": [
+      "Nº DE VÁLVULAS: 16",
+      "MEDIDA: 4.7*10.8*20"
+    ],
+    "id": "sep26-53-14",
+    "imagen": "/static/images/productos/sep26-53-14.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 53
+  },
+  {
+    "categoria": "Retenes",
+    "nombre": "Retén de válvula",
+    "subcategoria": "Retenes de válvula",
+    "codigo": "13207-01M00 / RT38100RV V",
+    "marca": "",
+    "descripcion": "MAZDA F8/ NISSAN SUNNY, SENTRA, DATSUN E13,E15,E16,B12",
+    "vehiculos": [
+      "Mazda",
+      "Nissan"
+    ],
+    "caracteristicas": [
+      "Nº DE VÁLVULAS: 8",
+      "MEDIDA: 4.5*9.3*11.5"
+    ],
+    "id": "sep26-53-15",
+    "imagen": "/static/images/productos/sep26-53-15.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 53
+  },
+  {
+    "categoria": "Retenes",
+    "nombre": "Retén de válvula",
+    "subcategoria": "Retenes de válvula",
+    "codigo": "13207-53Y10/ RT38140RV V",
+    "marca": "",
+    "descripcion": "NISSAN SUNNY, ALMERA, BLUEBIRD, PULSAR, SENTRA QG13DE/QG15DE/ QG16DE/QG18DE/GA13DS/GA15DS/GA16DS/ GA16DE // NISSAN MARCH, MICRA CG10/ CG12DE/CR12DE/CG13DE",
+    "vehiculos": [
+      "Nissan"
+    ],
+    "caracteristicas": [
+      "Nº DE VÁLVULAS: 8",
+      "MEDIDA: 6*11.75*15"
+    ],
+    "id": "sep26-53-16",
+    "imagen": "/static/images/productos/sep26-53-16.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 53
+  },
+  {
+    "categoria": "Retenes",
+    "nombre": "Retén de válvula",
+    "subcategoria": "Retenes de válvula",
+    "codigo": "13207-5L300 / 13207-D4200 / RT38150RV V",
+    "marca": "",
+    "descripcion": "NISSAN PRIMERA,SUNNY, NAVARA, PATHFINDER, NAVARA, MURANO, NP300, FONTIER, XTRAIL, YD22/YD25/ QR20/QR25/ QR26/QR25DR/QR25DE/ VQ40/VQ35/SR28/ SR20/SR20DET/ VK56",
+    "vehiculos": [
+      "Nissan"
+    ],
+    "caracteristicas": [
+      "Nº DE VÁLVULAS: 16",
+      "MEDIDA: 5*9.7*11.5"
+    ],
+    "id": "sep26-54-01",
+    "imagen": "/static/images/productos/sep26-54-01.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 54
+  },
+  {
+    "categoria": "Retenes",
+    "nombre": "Retén de válvula",
+    "subcategoria": "Retenes de válvula",
+    "codigo": "MD307341 / RT38580RV V",
+    "marca": "",
+    "descripcion": "NISSAN TIIDA, TILDA, MICRA, QASHQAI,VERSA, HR15/HR16 // SUZUKI WAGON K10A/K12A // MITSUBISHI LANCER, COLT, MINI PAJERO, 4G13/4A31",
+    "vehiculos": [
+      "Mitsubishi",
+      "Nissan",
+      "Suzuki"
+    ],
+    "caracteristicas": [
+      "Nº DE VÁLVULAS: 16",
+      "MEDIDA: 4*8.8*11.4"
+    ],
+    "id": "sep26-54-02",
+    "imagen": "/static/images/productos/sep26-54-02.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 54
+  },
+  {
+    "categoria": "Retenes",
+    "nombre": "Retén de válvula",
+    "subcategoria": "Retenes de válvula",
+    "codigo": "RT38650RV V",
+    "marca": "",
+    "descripcion": "NI SD23-TD23-TD25-TD27",
+    "vehiculos": [],
+    "caracteristicas": [
+      "Nº DE VÁLVULAS: 8",
+      "MEDIDA: 7*12*13"
+    ],
+    "id": "sep26-54-03",
+    "imagen": "/static/images/productos/sep26-54-03.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 54
+  },
+  {
+    "categoria": "Retenes",
+    "nombre": "Retén de válvula",
+    "subcategoria": "Retenes de válvula",
+    "codigo": "RT38700RV V",
+    "marca": "",
+    "descripcion": "NISS ED33 FD35 FD6",
+    "vehiculos": [],
+    "caracteristicas": [
+      "Nº DE VÁLVULAS: 16",
+      "MEDIDA: 8*13.8*14.5"
+    ],
+    "id": "sep26-54-04",
+    "imagen": "/static/images/productos/sep26-54-04.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 54
+  },
+  {
+    "categoria": "Retenes",
+    "nombre": "Retén de válvula",
+    "subcategoria": "Retenes de válvula",
+    "codigo": "RT38701RV V",
+    "marca": "",
+    "descripcion": "NIS. ED33 FD35 FD7 7.8X13.8X14.5 (12PCS/ BLISTER)",
+    "vehiculos": [],
+    "caracteristicas": [
+      "Nº DE VÁLVULAS: 12",
+      "MEDIDA: 8*13.8*14.5",
+      "Medidas distintas en el catálogo. Confirmar antes de cotizar."
+    ],
+    "id": "sep26-54-05",
+    "imagen": "/static/images/productos/sep26-54-05.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 54
+  },
+  {
+    "categoria": "Retenes",
+    "nombre": "Retén de válvula",
+    "subcategoria": "Retenes de válvula",
+    "codigo": "RT38771RV V",
+    "marca": "",
+    "descripcion": "NISSAN URBAN,ALTIMA, TERRANO, PATROL,URVAN, KA20/KA24/ZD30DDTI",
+    "vehiculos": [
+      "Nissan"
+    ],
+    "caracteristicas": [
+      "Nº DE VÁLVULAS: 16",
+      "MEDIDA: 6*10.7*11.5"
+    ],
+    "id": "sep26-54-06",
+    "imagen": "/static/images/productos/sep26-54-06.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 54
+  },
+  {
+    "categoria": "Retenes",
+    "nombre": "Retén de válvula",
+    "subcategoria": "Retenes de válvula",
+    "codigo": "RT38993RV V",
+    "marca": "",
+    "descripcion": "NISSAN FRONTIER, PATHFINDER, MURANO VQ20/VQ25/VQ30/VQ35/VQ40",
+    "vehiculos": [
+      "Nissan"
+    ],
+    "caracteristicas": [
+      "Nº DE VÁLVULAS: 24",
+      "MEDIDA: 5*9.7*11.5"
+    ],
+    "id": "sep26-54-07",
+    "imagen": "/static/images/productos/sep26-54-07.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 54
+  },
+  {
+    "categoria": "Retenes",
+    "nombre": "Retén de válvula",
+    "subcategoria": "Retenes de válvula",
+    "codigo": "RT44700RV V",
+    "marca": "",
+    "descripcion": "RENAULT CLIO, MEGANE, DUSTER F4R/ F4P/K4M",
+    "vehiculos": [
+      "Renault"
+    ],
+    "caracteristicas": [
+      "Nº DE VÁLVULAS: 16",
+      "MEDIDA: 4.5*10.6*16.5"
+    ],
+    "id": "sep26-54-08",
+    "imagen": "/static/images/productos/sep26-54-08.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 54
+  },
+  {
+    "categoria": "Retenes",
+    "nombre": "Retén de válvula",
+    "subcategoria": "Retenes de válvula",
+    "codigo": "09289-07002 / RT47000RV V",
+    "marca": "",
+    "descripcion": "SUZUKI JINMY, CARRY, MARUTI, ALTO, SWIFT F8A/ F8CV /F10A/ AB51/F8B/ SS80FG/ G10/G13A/ G13B",
+    "vehiculos": [
+      "Suzuki"
+    ],
+    "caracteristicas": [
+      "Nº DE VÁLVULAS: 8",
+      "MEDIDA: 4.5*10.6*16.5"
+    ],
+    "id": "sep26-54-09",
+    "imagen": "/static/images/productos/sep26-54-09.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 54
+  },
+  {
+    "categoria": "Retenes",
+    "nombre": "Retén de válvula",
+    "subcategoria": "Retenes de válvula",
+    "codigo": "90913-02111/ RT48150RV V",
+    "marca": "",
+    "descripcion": "TOYOTA HILUX, FORTUNER, URVAN, CELICA, COROLLA, RAV4, CAMRY, NOAH /2TR/1NR/1ZZ-FE/2ZZ-GE/3ZZ/1AZ- FE/2AZ-FE/1AR/2AR/1ZR/2ZR/3ZR // GEELY EMGRAND EC7/GC7/SC7/X7/1TR",
+    "vehiculos": [
+      "Geely",
+      "Toyota"
+    ],
+    "caracteristicas": [
+      "Nº DE VÁLVULAS: 16",
+      "MEDIDA: 5*10*10"
+    ],
+    "id": "sep26-54-10",
+    "imagen": "/static/images/productos/sep26-54-10.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 54
+  },
+  {
+    "categoria": "Retenes",
+    "nombre": "Retén de válvula",
+    "subcategoria": "Retenes de válvula",
+    "codigo": "90913-02062 / RT48260RV V",
+    "marca": "",
+    "descripcion": "TOYOTA YARIS, VITZ, AVANZA 1SZ/ 2SZ/3SZ 16 VALV. // DAIHATSU TERIOS K3-VE 16 VALV.// MAZDA B3/B6 16VAL. // HONDA D15B",
+    "vehiculos": [
+      "Daihatsu",
+      "Honda",
+      "Mazda",
+      "Toyota"
+    ],
+    "caracteristicas": [
+      "Nº DE VÁLVULAS: 16",
+      "MEDIDA: 5*10.8*10"
+    ],
+    "id": "sep26-54-11",
+    "imagen": "/static/images/productos/sep26-54-11.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 54
+  },
+  {
+    "categoria": "Retenes",
+    "nombre": "Retén de válvula",
+    "subcategoria": "Retenes de válvula",
+    "codigo": "RT48261RV V",
+    "marca": "",
+    "descripcion": "TOYOTA YARIS, PROBOX 1NZ/2NZ // GREAT WALL 4G15B // HAVAL H6/M4",
+    "vehiculos": [
+      "Great Wall",
+      "Haval",
+      "Toyota"
+    ],
+    "caracteristicas": [
+      "Nº DE VÁLVULAS: 16",
+      "MEDIDA: 4.5*9.5*10.2"
+    ],
+    "id": "sep26-54-12",
+    "imagen": "/static/images/productos/sep26-54-12.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 54
+  },
+  {
+    "categoria": "Retenes",
+    "nombre": "Retén de válvula",
+    "subcategoria": "Retenes de válvula",
+    "codigo": "90913-02093/ RT48262RV V",
+    "marca": "",
+    "descripcion": "DAIHATSU SIRION EJ-DE/ EJ-VE 12 VALV. // TOYOTA YARIS, PASSO 1KR 12 VALV. // BYD 371QA/ FO",
+    "vehiculos": [
+      "BYD",
+      "Daihatsu",
+      "Toyota"
+    ],
+    "caracteristicas": [
+      "Nº DE VÁLVULAS: 12",
+      "MEDIDA: 4.2*9.5*10"
+    ],
+    "id": "sep26-54-13",
+    "imagen": "/static/images/productos/sep26-54-13.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 54
+  },
+  {
+    "categoria": "Retenes",
+    "nombre": "Retén de válvula",
+    "subcategoria": "Retenes de válvula",
+    "codigo": "90913-02067/ RT48620RV",
+    "marca": "",
+    "descripcion": "TOYOTA COROLLA 4A/5A/7A/2E/4E/5E/ 4AG/ 3S-FE/4S-FE/1KD/2KD // MAZDA CRONOS, 323, MX-3 , FAMILIA, DEMIO, PROTEGE FS/B3/ B6/B6ZE/ZM/ZL/BJL/BP/Z5 16 VALVULAS // HONDA D15B // MITSUBISHI GALANT, CHARIOT, MONTERO, L200, LANCER.",
+    "vehiculos": [
+      "Honda",
+      "Mazda",
+      "Mitsubishi",
+      "Toyota"
+    ],
+    "caracteristicas": [
+      "Nº DE VÁLVULAS: 16",
+      "MEDIDA: 5.2*10.8*10"
+    ],
+    "id": "sep26-54-14",
+    "imagen": "/static/images/productos/sep26-54-14.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 54
+  },
+  {
+    "categoria": "Retenes",
+    "nombre": "Retén de válvula",
+    "subcategoria": "Retenes de válvula",
+    "codigo": "90913-02053/ RT48630RV V",
+    "marca": "",
+    "descripcion": "TOYOTA HIACE, LITE ACE,DYNA, COROLLA, SPRINTER,CORONA, CRESIDA, CAMRY, TOWNACE, IPSUM, PRADO, LAND CRUISER 2Y/3Y/4Y/2RZ/2T/3T/3K/4K/5K/21R/22R/1S- LU/2S-ELU/1C/2C/2C-T/3C-T/1KZ-TE/ 2LT/ 3L/5L // FOTON PICK UP 4X2 BJ491EQ4",
+    "vehiculos": [
+      "Foton",
+      "Toyota"
+    ],
+    "caracteristicas": [
+      "Nº DE VÁLVULAS: 8",
+      "MEDIDA: 7*12.8*10"
+    ],
+    "id": "sep26-54-15",
+    "imagen": "/static/images/productos/sep26-54-15.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 54
+  },
+  {
+    "categoria": "Retenes",
+    "nombre": "Retén de válvula",
+    "subcategoria": "Retenes de válvula",
+    "codigo": "RT48820RV V",
+    "marca": "",
+    "descripcion": "TOYOTA LANDCRUISER 2F (12 VALV.) MOD. 1975-1987",
+    "vehiculos": [
+      "Toyota"
+    ],
+    "caracteristicas": [
+      "Nº DE VÁLVULAS: 12",
+      "MEDIDA: 7*18.5*18"
+    ],
+    "id": "sep26-54-16",
+    "imagen": "/static/images/productos/sep26-54-16.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 54
+  },
+  {
+    "categoria": "Retenes",
+    "nombre": "Retén de válvula",
+    "subcategoria": "Retenes de válvula",
+    "codigo": "RT48830RV V",
+    "marca": "",
+    "descripcion": "TOYOTA LANDCRUISER 3F (12 VALV.) MOD. 1984-1985",
+    "vehiculos": [
+      "Toyota"
+    ],
+    "caracteristicas": [
+      "Nº DE VÁLVULAS: 12",
+      "MEDIDA: 6.5*14*24"
+    ],
+    "id": "sep26-55-01",
+    "imagen": "/static/images/productos/sep26-55-01.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 55
+  },
+  {
+    "categoria": "Retenes",
+    "nombre": "Retén de válvula",
+    "subcategoria": "Retenes de válvula",
+    "codigo": "RT55100RV V",
+    "marca": "",
+    "descripcion": "HYUNDAI LANTRA, EXCEL, PONY G15B// AG15 MOD. 1986-1995// TRAGET, SANTA FE G4JP/ G43P MOD. 1993-UP// MITSUBISHI LANCER TURBO 4G63T MOD. 1991-2003// SPACE RUNNER, GALANT 4G64 MOD. 1994-2006",
+    "vehiculos": [
+      "Hyundai",
+      "Mitsubishi"
+    ],
+    "caracteristicas": [
+      "Nº DE VÁLVULAS: 8",
+      "MEDIDA: 5.5*11.9*12"
+    ],
+    "id": "sep26-55-02",
+    "imagen": "/static/images/productos/sep26-55-02.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 55
+  },
+  {
+    "categoria": "Retenes",
+    "nombre": "Retén de válvula",
+    "subcategoria": "Retenes de válvula",
+    "codigo": "RT55101RV V",
+    "marca": "",
+    "descripcion": "HYUNDAI MIRAGE, LANCER 4G15 MOD. 1990-1996// MITSUBISHI GALANT ETERNA, SIGMA, DIAMANTE 6G72-D4 MOD. 1995- 2000// SUBARU JUSTY, SUMO EF10 MOD. 1985-1993",
+    "vehiculos": [
+      "Hyundai",
+      "Mitsubishi",
+      "Subaru"
+    ],
+    "caracteristicas": [
+      "Nº DE VÁLVULAS: 12",
+      "MEDIDA: 5.5*11.9*12"
+    ],
+    "id": "sep26-55-03",
+    "imagen": "/static/images/productos/sep26-55-03.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 55
+  },
+  {
+    "categoria": "Retenes",
+    "nombre": "Retén de válvula",
+    "subcategoria": "Retenes de válvula",
+    "codigo": "RT55102RV V",
+    "marca": "",
+    "descripcion": "SONATA, SANTAMO G4CP/ G4CP-D MOD. 1994-2003// OPTIMA LX, MAGENTIS G4JS MOS. 1989-1994// TRAJET, SANTA FE G4JP/ 4G63K MOD. 2000-2005// G4CN/ G461/ 4GA1/ 4G61/ 4G61T/ 4M41",
+    "vehiculos": [],
+    "caracteristicas": [
+      "Nº DE VÁLVULAS: 16",
+      "MEDIDA: 5.5*11.9*12"
+    ],
+    "id": "sep26-55-04",
+    "imagen": "/static/images/productos/sep26-55-04.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 55
+  },
+  {
+    "categoria": "Retenes",
+    "nombre": "Retén de válvula",
+    "subcategoria": "Retenes de válvula",
+    "codigo": "RT55480RV V",
+    "marca": "",
+    "descripcion": "HYUNDAI ELANTRA, LANTRA G4DR MOD. 1996-2000// COUPE, TIBURON G4GM/ G4GF MOD. 1996-2000// TOYOTA ESTAMA, PREVIA 2TZ-FE MOD. 1990-1999",
+    "vehiculos": [
+      "Hyundai",
+      "Toyota"
+    ],
+    "caracteristicas": [
+      "Nº DE VÁLVULAS: 16",
+      "MEDIDA: 4.85x10.75x10.2"
+    ],
+    "id": "sep26-55-05",
+    "imagen": "/static/images/productos/sep26-55-05.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 55
+  },
+  {
+    "categoria": "Retenes",
+    "nombre": "Retén de válvula",
+    "subcategoria": "Retenes de válvula",
+    "codigo": "RT55700RV V",
+    "marca": "",
+    "descripcion": "KIA CERATO,SPORTAGE,RIO, SOUL, SORENTO G4NA/ G4NC/G4NE/G4FN/G4NA/ G4NB/ G4KA/ G4KD /G4KH / G4KE / G4KJ // HYUNDAI ELANTRA, TUCSON, SONATA, SANTA FE, H1 G4NC/G4NB/G4NA/N20/ G4KD/G4KA/G4KC/G4KE/ G4KG",
+    "vehiculos": [
+      "Hyundai",
+      "Kia"
+    ],
+    "caracteristicas": [
+      "Nº DE VÁLVULAS: 16",
+      "MEDIDA: 4.5*10.8*19.8"
+    ],
+    "id": "sep26-55-06",
+    "imagen": "/static/images/productos/sep26-55-06.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 55
+  },
+  {
+    "categoria": "Retenes",
+    "nombre": "Retén de válvula",
+    "subcategoria": "Retenes de válvula",
+    "codigo": "RT55751RV V",
+    "marca": "",
+    "descripcion": "HYUNDAI EON G3LA MOD. 2013-UP// KIA G3HA MOD. 2012-UP// PICANTO FLEX B3LA/ G3LA MOD. 2011-2012",
+    "vehiculos": [
+      "Hyundai",
+      "Kia"
+    ],
+    "caracteristicas": [
+      "Nº DE VÁLVULAS: 12",
+      "MEDIDA: 4.5*9.7*11.8"
+    ],
+    "id": "sep26-55-07",
+    "imagen": "/static/images/productos/sep26-55-07.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 55
+  },
+  {
+    "categoria": "Retenes",
+    "nombre": "Retén de válvula",
+    "subcategoria": "Retenes de válvula",
+    "codigo": "RT81500RV V",
+    "marca": "",
+    "descripcion": "MITSUBISHI MINI PAJERO, TURBO 4A30/ 4A30T MOD. 1994-2012// JAC ACLASS VVT, J3 4GB1/ 4GB2 MOD. 2009-2011",
+    "vehiculos": [
+      "JAC",
+      "Mitsubishi"
+    ],
+    "caracteristicas": [
+      "Nº DE VÁLVULAS: 16",
+      "MEDIDA: 4*9*11.5"
+    ],
+    "id": "sep26-55-08",
+    "imagen": "/static/images/productos/sep26-55-08.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 55
+  },
+  {
+    "categoria": "Retenes",
+    "nombre": "Retén de válvula",
+    "subcategoria": "Retenes de válvula",
+    "codigo": "RT81700RV V",
+    "marca": "",
+    "descripcion": "CHERY COWIN FULWIN SQR477F MOD. 2011",
+    "vehiculos": [
+      "Chery"
+    ],
+    "caracteristicas": [
+      "Nº DE VÁLVULAS: 16",
+      "MEDIDA: 5*8.5*9.5"
+    ],
+    "id": "sep26-55-09",
+    "imagen": "/static/images/productos/sep26-55-09.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 55
+  },
+  {
+    "categoria": "Retenes",
+    "nombre": "Retén de válvula",
+    "subcategoria": "Retenes de válvula",
+    "codigo": "RT86120RV V",
+    "marca": "",
+    "descripcion": "CHANGAN JL486ZQ MOD. 2015// DONGFENG CARGO EQ474 MOS. 2010-2016// SHINERAY X30 CG12 MOD. 2002-2009",
+    "vehiculos": [
+      "Changan",
+      "Dongfeng",
+      "Shineray"
+    ],
+    "caracteristicas": [
+      "Nº DE VÁLVULAS: 16",
+      "MEDIDA: 4.7*9.1*9.5"
+    ],
+    "id": "sep26-55-10",
+    "imagen": "/static/images/productos/sep26-55-10.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 55
+  },
+  {
+    "categoria": "Productos varios",
+    "nombre": "Brazo de cremallera 16X14",
+    "subcategoria": "Brazos de cremallera",
+    "codigo": "Sin código",
+    "marca": "",
+    "descripcion": "BRAZO DE CREMALLERA UNIVERSAL",
+    "vehiculos": [],
+    "caracteristicas": [
+      "MEDIDA: 16X14"
+    ],
+    "id": "sep26-57-01",
+    "imagen": "/static/images/productos/sep26-57-01.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 57
+  },
+  {
+    "categoria": "Productos varios",
+    "nombre": "Brazo de cremallera 14X14",
+    "subcategoria": "Brazos de cremallera",
+    "codigo": "Sin código",
+    "marca": "",
+    "descripcion": "BRAZO DE CREMALLERA UNIVERSAL",
+    "vehiculos": [],
+    "caracteristicas": [
+      "MEDIDA: 14X14"
+    ],
+    "id": "sep26-57-02",
+    "imagen": "/static/images/productos/sep26-57-02.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 57
+  },
+  {
+    "categoria": "Productos varios",
+    "nombre": "Buje de tijeral",
+    "subcategoria": "Bujes de tijeral",
+    "codigo": "48061-26010",
+    "marca": "",
+    "descripcion": "TOYOTA HIACE 4Y",
+    "vehiculos": [
+      "Toyota"
+    ],
+    "caracteristicas": [],
+    "id": "sep26-57-04",
+    "imagen": "/static/images/productos/sep26-57-04.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 57
+  },
+  {
+    "categoria": "Productos varios",
+    "nombre": "Buje de tijeral",
+    "subcategoria": "Bujes de tijeral",
+    "codigo": "48632-0K040",
+    "marca": "",
+    "descripcion": "BUJE TIJERAL TOYOTA HILUX VIGO - PEQUEÑO SUPERIOR 2006-2015",
+    "vehiculos": [
+      "Toyota"
+    ],
+    "caracteristicas": [],
+    "id": "sep26-57-05",
+    "imagen": "/static/images/productos/sep26-57-05.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 57
+  },
+  {
+    "categoria": "Productos varios",
+    "nombre": "Buje de tijeral",
+    "subcategoria": "Bujes de tijeral",
+    "codigo": "48654-0K040",
+    "marca": "",
+    "descripcion": "BUJE TIJERAL TOYOTA HILUX VIGO - MEDIANO INFERIOR 2006-2015",
+    "vehiculos": [
+      "Toyota"
+    ],
+    "caracteristicas": [],
+    "id": "sep26-57-06",
+    "imagen": "/static/images/productos/sep26-57-06.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 57
+  },
+  {
+    "categoria": "Productos varios",
+    "nombre": "Buje de tijeral",
+    "subcategoria": "Bujes de tijeral",
+    "codigo": "48655-0K040",
+    "marca": "",
+    "descripcion": "BUJE TIJERAL TOYOTA HILUX VIGO - GRANDE INFERIOR 2006-2015",
+    "vehiculos": [
+      "Toyota"
+    ],
+    "caracteristicas": [],
+    "id": "sep26-57-07",
+    "imagen": "/static/images/productos/sep26-57-07.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 57
+  },
+  {
+    "categoria": "Productos varios",
+    "nombre": "Buje de tijeral",
+    "subcategoria": "Bujes de tijeral",
+    "codigo": "48655-0K080",
+    "marca": "",
+    "descripcion": "BUJE TIJERAL TOYOTA HILUX REVO FORTUNER- GRANDE INFERIOR",
+    "vehiculos": [
+      "Toyota"
+    ],
+    "caracteristicas": [],
+    "id": "sep26-57-08",
+    "imagen": "",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 57
+  },
+  {
+    "categoria": "Productos varios",
+    "nombre": "Microfiltro de inyector",
+    "subcategoria": "Microfiltros",
+    "codigo": "IH-11001",
+    "marca": "",
+    "descripcion": "FILTRO DE INYECTOR BOSCH UNIVERSAL",
     "vehiculos": [],
     "caracteristicas": [],
-    "id": "varios-10-03",
-    "imagen": "/static/images/productos/varios-10-03.webp",
-    "archivo": "Catálogo PRODUCTOS VARIOS 11 de sep.pdf",
-    "pagina": 10
+    "id": "sep26-58-07",
+    "imagen": "/static/images/productos/sep26-58-07.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 58
+  },
+  {
+    "categoria": "Productos varios",
+    "nombre": "Empaque de múltiple de admisión",
+    "subcategoria": "Múltiples",
+    "codigo": "MU48200AL",
+    "marca": "",
+    "descripcion": "EMP.MULTIPLE TO 2Y-3Y 4Y HI ACE",
+    "vehiculos": [],
+    "caracteristicas": [
+      "MATERIAL: LAMINADO"
+    ],
+    "id": "sep26-59-01",
+    "imagen": "/static/images/productos/sep26-59-01.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 59
+  },
+  {
+    "categoria": "Productos varios",
+    "nombre": "Sello de inyector",
+    "subcategoria": "Sellos de inyector",
+    "codigo": "IH-14050",
+    "marca": "",
+    "descripcion": "SELLO DE INYECTOR TOYOTA PROBOX, YARIS",
+    "vehiculos": [
+      "Toyota"
+    ],
+    "caracteristicas": [],
+    "id": "sep26-59-04",
+    "imagen": "/static/images/productos/sep26-59-04.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 59
+  },
+  {
+    "categoria": "Retenes",
+    "nombre": "Retén de bujía",
+    "subcategoria": "Retenes de bujía",
+    "codigo": "SBT-001/ 11213-37020",
+    "marca": "",
+    "descripcion": "TOYOTA COROLLA, SCION 1ZR/2ZR (KIT DE 4 PZAS)",
+    "vehiculos": [
+      "Scion",
+      "Toyota"
+    ],
+    "caracteristicas": [],
+    "id": "sep26-59-07",
+    "imagen": "/static/images/productos/sep26-59-07.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 59
+  },
+  {
+    "categoria": "Retenes",
+    "nombre": "Retén de bujía",
+    "subcategoria": "Retenes de bujía",
+    "codigo": "SP 66095 N4",
+    "marca": "",
+    "descripcion": "NAVARA DCI 4WD 16V",
+    "vehiculos": [],
+    "caracteristicas": [
+      "MEDIDA: 25*46.5/49*9.5/13.8"
+    ],
+    "id": "sep26-59-08",
+    "imagen": "/static/images/productos/sep26-59-08.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 59
+  },
+  {
+    "categoria": "Retenes",
+    "nombre": "Retén de bujía",
+    "subcategoria": "Retenes de bujía",
+    "codigo": "SP 65040",
+    "marca": "",
+    "descripcion": "RETEN BUJ. MIT 4G63, 4G92-93 MONTERO 16V",
+    "vehiculos": [],
+    "caracteristicas": [
+      "MEDIDA: 25*43*16.3"
+    ],
+    "id": "sep26-59-09",
+    "imagen": "/static/images/productos/sep26-59-09.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 59
+  },
+  {
+    "categoria": "Productos varios",
+    "nombre": "O-ring de inyector",
+    "subcategoria": "O-rings",
+    "codigo": "IH-14001A",
+    "marca": "",
+    "descripcion": "O-RING DE INYECTOR TOYOTA UNIVERSAL NEGRO",
+    "vehiculos": [
+      "Toyota"
+    ],
+    "caracteristicas": [],
+    "id": "sep26-59-10",
+    "imagen": "/static/images/productos/sep26-59-10.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 59
+  },
+  {
+    "categoria": "Productos varios",
+    "nombre": "Varilla de metales",
+    "subcategoria": "Varillas",
+    "codigo": "Sin código",
+    "marca": "",
+    "descripcion": "VARILLA METALES TOYOTA 4Y.",
+    "vehiculos": [
+      "Toyota"
+    ],
+    "caracteristicas": [
+      "MEDIDA: 17 CM"
+    ],
+    "id": "sep26-60-01",
+    "imagen": "/static/images/productos/sep26-60-01.webp",
+    "archivo": "MAZA catálogo SEPT 2026.pdf",
+    "pagina": 60
   }
 ]

@@ -1,5 +1,6 @@
 """Reconstruye el catálogo a partir de las seis ediciones originales."""
 import io
+import base64
 import json
 import re
 import unicodedata
@@ -7,6 +8,10 @@ from collections import defaultdict
 from pathlib import Path
 
 import pymupdf
+if __package__:
+    from .vigencia_septiembre import vigente
+else:
+    from vigencia_septiembre import vigente
 from PIL import Image, ImageChops
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -30,9 +35,56 @@ def norm(s):
     return ''.join(c for c in unicodedata.normalize('NFD', s.lower()) if not unicodedata.combining(c))
 
 
+def medidas_manguera(record):
+    # Página física 58 del catálogo de septiembre de 2026, en centímetros.
+    medidas = {
+        'IH-30002A': ('14,95', '0,8'),
+        'IH-30005A': ('24,55', '0,8'),
+        'IH-30008A': ('23', '0,9'),
+        'IH-30011A': ('30', '0,7'),
+        'IH-30012A': ('30', '0,8'),
+        'SIN CODIGO': ('20', None),
+    }
+    if record['subcategoria'] != 'Mangueras' or record['codigo'] not in medidas:
+        return
+    largo, interno = medidas[record['codigo']]
+    record['descripcion'] = record['descripcion'].split(' (LARGO')[0]
+    record['caracteristicas'] = [
+        f'Largo: {largo} cm',
+        'Diámetro interno: ' + (f'{interno} cm' if interno else 'No indicado'),
+    ]
+    record.update(archivo=next((ROOT/'catalogos/archivos_pdf').glob('*SEPT 2026.pdf')).name, pagina=58)
+
+
 def photo(parts, uid):
+    if uid == 'varios-08-02':
+        # La foto de IH-30005A se incorporó en septiembre de 2026.
+        with pymupdf.open(next((ROOT/'catalogos/archivos_pdf').glob('*SEPT 2026.pdf'))) as pdf:
+            page = pdf[57]
+            code, = page.search_for('IH-30005A')
+            block, = [b for b in page.get_text('dict')['blocks'] if b['type']
+                      and abs(b['bbox'][0]-code.x0)<20 and 0<b['bbox'][1]-code.y0<25]
+            x,y,r,h = block['bbox']
+            a,b,c,d,e,f = block['transform']
+            data = base64.b64encode(block['image']).decode('ascii')
+            svg = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{x} {y} {r-x} {h-y}">'
+                   f'<image width="1" height="1" preserveAspectRatio="none" '
+                   f'transform="matrix({a} {b} {c} {d} {e} {f})" '
+                   f'href="data:image/jpeg;base64,{data}"/></svg>')
+            (OUT / (uid+'.svg')).write_text(svg, encoding='utf8')
+            return '/static/images/productos/'+uid+'.svg'
     if not parts:
         return ''
+    if uid == 'varios-08-01':
+        # Conservar el JPEG original de IH-30002A y orientarlo sin deformarlo.
+        block, = parts
+        w, h = block['width'], block['height']
+        data = base64.b64encode(block['image']).decode('ascii')
+        svg = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {h} {w}">'
+               f'<image width="{w}" height="{h}" transform="translate({h} 0) rotate(90)" '
+               f'href="data:image/jpeg;base64,{data}"/></svg>')
+        (OUT / (uid+'.svg')).write_text(svg, encoding='utf8')
+        return '/static/images/productos/'+uid+'.svg'
     canvas = Image.new('RGB', (1200, 1200), 'white')
     left, top = (min(b['bbox'][i] for b in parts) for i in (0, 1))
     for b in parts:
@@ -40,6 +92,13 @@ def photo(parts, uid):
         im = Image.open(io.BytesIO(b['image'])).convert('RGB')
         if b.get('mask'):
             im.putalpha(Image.open(io.BytesIO(b['mask'])).convert('L').resize(im.size))
+        if uid.startswith('sep26-'):
+            # El PDF gira algunas fotos dentro de la ficha.
+            a, b_y, *_ = b['transform']
+            if abs(b_y)>1:
+                im = im.transpose(Image.Transpose.ROTATE_270 if b_y>0 else Image.Transpose.ROTATE_90)
+            elif a<0:
+                im = im.transpose(Image.Transpose.ROTATE_180)
         im = im.resize((round((r-x)*4), round((d-y)*4)), Image.Resampling.LANCZOS)
         canvas.paste(im, (round((x-left)*4), round((y-top)*4)), im if im.mode=='RGBA' else None)
     box = ImageChops.invert(canvas.convert('L')).point(lambda v: 255 if v>20 else 0).getbbox()
@@ -167,6 +226,8 @@ def main():
                                  for l in b['lines'] for s in l['spans'] if 'Eurose' in s['font'] and s['bbox'][1]<780)
                 for n,items,parts in groups(page,cat):
                     record = parse(cat,j,items)
+                    if record and record["codigo"] == "KL6RTC":  # Baja del catálogo web
+                        continue
                     if not record or (cat=='varios' and j==2 and n==5):  # plantilla repetida sin datos ni foto
                         continue
                     if cat=='filtros':
@@ -178,9 +239,17 @@ def main():
                         if not record['vehiculos'] and make:
                             record['vehiculos'] = [next((m for m in MAKES if m.upper()==make),make)]
                     uid = f'{cat}-{j+1:02}-{n+1:02}'
+                    record['id'] = uid
+                    if not vigente(record):
+                        continue
                     record.update(id=uid,imagen=photo(parts,uid),archivo=path.name,pagina=j+1)
+                    medidas_manguera(record)
                     products.append(record)
                     duplicates[norm(record['codigo'])].append(uid)
+    current = ROOT/'data/productos.json'
+    if current.exists():
+        ids = {p['id'] for p in products}
+        products.extend(p for p in json.loads(current.read_text('utf8')) if p['id'] not in ids)
     for name,value in [('productos',products),('revision',dict(
             repetidos={k:v for k,v in duplicates.items() if len(v)>1},
             incompletos=[p['id'] for p in products if not all(p[k] for k in ('imagen','codigo','descripcion'))]))]:

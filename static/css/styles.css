@@ -83,7 +83,11 @@ h3{font-size:19px;margin-bottom:14px}
 .more i{margin-left:7px}
 .more:hover{text-decoration:underline;color:#a9000e}
 .grid{display:grid;gap:20px}
-.categories{grid-template-columns:repeat(6,1fr);gap:15px}
+.categories{grid-template-columns:repeat(7,minmax(0,1fr));gap:12px}
+@media(min-width:1101px) and (max-width:1350px){
+  .categories .tile{padding:12px 9px}
+  .categories .tile span{font-size:12px;overflow-wrap:anywhere}
+}
 .tile,.panel,dialog{background:white;border-radius:12px;border:1px solid var(--line);padding:28px;box-shadow:0 5px 18px #10182808}
 .tile{padding:18px 15px;display:flex;flex-direction:column;justify-content:space-between;gap:18px;font-weight:750;line-height:1.25}
 .tile span{display:flex;justify-content:space-between;align-items:center;gap:6px}

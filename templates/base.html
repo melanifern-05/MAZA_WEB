@@ -19,7 +19,8 @@
 <meta name="description" content="Repuestos automotrices por mayor y menor en Cochabamba y Santa Cruz. Busca por código o vehículo y solicita tu cotización con MAZA.">
 <link rel="icon" href="/static/images/logo/maza.png">
 {% for css in ['bootstrap.min','all.min','styles'] %}<link rel="stylesheet" href="/static/css/{{css}}.css?v=6">{% endfor %}
-<script src="/static/js/main.js?v=6" defer></script>
+<script id="active-products" type="application/json">{{product_ids|tojson}}</script>
+<script src="/static/js/main.js?v=7" defer></script>
 </head>
 <body>
 <header><div class="wrap bar">
